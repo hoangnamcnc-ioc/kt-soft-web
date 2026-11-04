@@ -39,6 +39,7 @@ $ldApps = [
     'san-pham-qlnh-soft.php' => ['QLNH-SOFT', 'BusinessApplication', 'Windows'],
     'san-pham-qlcv.php' => ['QLCV', 'BusinessApplication', 'Windows'],
     'san-pham-ke-toan.php' => ['KT-SOFT Kế toán', 'FinanceApplication', 'Windows'],
+    'san-pham-hkd.php' => ['Kế toán HKD', 'FinanceApplication', 'Web'],
 ];
 if ($currentPage === 'index.php') {
     $ld = ['@context' => 'https://schema.org', '@type' => 'Organization', 'name' => 'KT-SOFT', 'url' => 'https://kt-soft.vn/',
@@ -70,6 +71,7 @@ if (!empty($ld)): ?>
       <a href="san-pham-qlnh-soft.php">QLNH-SOFT</a>
       <a href="san-pham-qlcv.php">QLCV</a>
       <a href="san-pham-ke-toan.php">Kế toán</a>
+      <a href="san-pham-hkd.php">Kế toán HKD</a>
       <a href="bang-gia.php">Bảng giá</a>
       <a href="lien-he.php">Liên hệ</a>
       <a href="https://app.kt-soft.vn/dang-ky.php" class="btn btn-sm nav-cta-mobile" target="_blank" rel="noopener">Dùng thử QLBH-CLOUD</a>

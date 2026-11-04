@@ -23,6 +23,7 @@ require_once __DIR__ . '/inc_header.php';
       <a href="san-pham-qlnh-soft.php" class="pill-tab" style="--pill-accent:#fda4af;"><span class="ico">🍽️</span>QLNH-SOFT</a>
       <a href="san-pham-qlcv.php" class="pill-tab" style="--pill-accent:#d8b4fe;"><span class="ico">📋</span>QLCV</a>
       <a href="san-pham-ke-toan.php" class="pill-tab" style="--pill-accent:#fcd34d;"><span class="ico">🧾</span>Kế toán</a>
+      <a href="san-pham-hkd.php" class="pill-tab" style="--pill-accent:#5eead4;"><span class="ico">📒</span>Kế toán HKD</a>
     </div>
     <div class="stats">
       <div class="stat"><b>5</b><span>phần mềm đang vận hành</span></div>
@@ -117,6 +118,19 @@ require_once __DIR__ . '/inc_header.php';
         </p>
         <div class="status"><b>Xem thêm</b> tại hocketoanthue.vn</div>
         <a href="san-pham-ke-toan.php" class="card-link">Xem chi tiết →</a>
+      </div>
+
+      <div class="product-card" style="--card-accent: #0f766e; --card-bg: #f0fdfa;">
+        <a href="san-pham-hkd.php" class="card-shot-link" tabindex="-1" aria-hidden="true"><img class="card-shot" src="assets/img/shots/hkd-tong-quan.jpg" alt="Màn hình Kế toán HKD" width="1366" height="800" loading="lazy"></a>
+        <div class="icon-blob">📒</div>
+        <span class="tag">📒 Web · Sổ S2a–S2e · Thuế theo quý</span>
+        <h3>Kế toán HKD — Hộ kinh doanh</h3>
+        <p>
+          Sổ sách kế toán và thuế cho hộ kinh doanh chạy trên trình duyệt: ghi sổ tự động từ bán hàng,
+          mua hàng, chi phí; tính thuế GTGT, TNCN theo quý và nhắc hạn kê khai.
+        </p>
+        <div class="status"><b>Đang vận hành</b> tại hkd.kt-soft.vn, dùng thử bằng dữ liệu mẫu</div>
+        <a href="san-pham-hkd.php" class="card-link">Xem chi tiết →</a>
       </div>
     </div>
   </div>

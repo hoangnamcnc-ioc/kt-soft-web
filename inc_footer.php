@@ -19,6 +19,7 @@
           <li><a href="san-pham-qlnh-soft.php">QLNH-SOFT — Nhà hàng, quán ăn</a></li>
           <li><a href="san-pham-qlcv.php">QLCV — Quản lý công việc</a></li>
           <li><a href="san-pham-ke-toan.php">KT-SOFT Kế toán</a></li>
+          <li><a href="san-pham-hkd.php">Kế toán HKD — Hộ kinh doanh</a></li>
         </ul>
       </div>
       <div>
