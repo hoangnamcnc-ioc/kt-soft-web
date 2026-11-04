@@ -106,8 +106,18 @@ require_once __DIR__ . '/inc_header.php';
 
     <div class="changelog-item" style="border-left:3px solid var(--qlbh2); padding-left:16px; margin-bottom:22px;">
       <div style="display:flex; align-items:baseline; gap:10px; flex-wrap:wrap;">
-        <h3 style="margin:0;">Cập nhật 30/10/2026</h3>
+        <h3 style="margin:0;">Cập nhật 04/11/2026</h3>
       </div>
+      <p style="font-weight:600; margin:8px 0 4px;">Cài QLBH-CLOUD như một ứng dụng</p>
+      <ul class="feature-list" style="--card-accent: var(--qlbh2);">
+        <li>Trang "Cài ứng dụng" mới, vào từ Cấu hình hoặc menu Chức năng: hướng dẫn từng bước cài lên máy tính Windows/macOS, điện thoại Android và iPhone/iPad, có nút cài nhanh trên Chrome, Edge</li>
+        <li>Nhận ra thiết bị đang dùng và làm nổi bật đúng phần hướng dẫn; kèm ô sao chép link để gửi cho nhân viên cài trên máy của họ</li>
+        <li>Gỡ nút cài nổi ở góc màn hình để không vướng khi bán hàng</li>
+      </ul>
+    </div>
+
+    <details class="changelog-item" style="border-left:3px solid var(--qlbh2); padding-left:16px; margin-bottom:22px;">
+      <summary><strong>Cập nhật 30/10/2026</strong></summary>
       <p style="font-weight:600; margin:8px 0 4px;">Ít phải chuyển màn hình hơn</p>
       <ul class="feature-list" style="--card-accent: var(--qlbh2);">
         <li>Thêm sản phẩm, thêm khách hàng, tạo chiến dịch: thêm nhanh danh mục, nhãn hiệu, nhóm khách hàng ngay tại ô chọn, không mất dữ liệu đang nhập</li>
@@ -115,7 +125,7 @@ require_once __DIR__ . '/inc_header.php';
         <li>Trang Công nợ: thu nợ khách và trả nợ nhà cung cấp ngay trên từng dòng, tự ghi sổ quỹ</li>
         <li>Menu gọn hơn: các màn hình cùng nghiệp vụ (đơn hàng – trả hàng – vận chuyển, báo cáo – phân tích, kiểm soát số liệu, kho – lô hạn – xuất hủy, khuyến mại – mã giảm giá – chiến dịch...) gộp thành một mục có thanh tab chuyển nhanh</li>
       </ul>
-    </div>
+    </details>
 
     <details class="changelog-item" style="border-left:3px solid var(--qlbh2); padding-left:16px; margin-bottom:22px;">
       <summary><strong>Cập nhật 29/10/2026</strong></summary>
