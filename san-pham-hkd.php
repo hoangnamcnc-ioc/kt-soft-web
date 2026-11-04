@@ -138,11 +138,14 @@ $hkdBg = '#f0fdfa';
       <div style="display:flex; align-items:baseline; gap:10px; flex-wrap:wrap;">
         <h3 style="margin:0;">Cập nhật 04/11/2026</h3>
       </div>
-      <p style="font-weight:600; margin:8px 0 4px;">Nhân sự đầy đủ hơn, cài thành ứng dụng</p>
+      <p style="font-weight:600; margin:8px 0 4px;">Quét mã bằng camera, kiểm tra chứng từ chặt hơn, cài thành ứng dụng</p>
       <ul class="feature-list" style="--card-accent: <?= $hkd ?>;">
-        <li>Tổng quan nhân sự: cảnh báo hợp đồng sắp hết hạn, sinh nhật, người đến hạn xét lương</li>
-        <li>Thuế thu nhập cá nhân của người lao động, thông tin cá nhân nhân viên, nhập dữ liệu từ Excel gọn hơn</li>
-        <li>Sơ đồ chức năng và hướng dẫn sử dụng cập nhật theo menu mới; trang Cài ứng dụng cho máy tính, Android, iPhone/iPad</li>
+        <li>Quét mã vạch, mã QR bằng camera điện thoại hoặc máy tính ngay ở ô chọn hàng, bán hàng nhanh, kiểm kê kho, phiếu mua, xuất hủy; quét liên tiếp nhiều mã</li>
+        <li>Cảnh báo đầu vào: trả nợ nhà cung cấp bằng tiền mặt từ 5 triệu, chia nhỏ khoản chi tiền mặt trong ngày, phiếu mua và chi phí còn thiếu chứng từ đính kèm</li>
+        <li>In phiếu nhập kho, phiếu xuất kho có nhà cung cấp, kho và chỗ ký; gửi chứng từ qua email</li>
+        <li>Các danh sách chi phí, thu chi, đặt hàng, tài sản, kho dùng chung nút "Thao tác" gọn hơn; thông báo lỗi nhập liệu bằng tiếng Việt</li>
+        <li>Nhân sự: tổng quan hợp đồng, sinh nhật, xét lương; thuế TNCN và chứng nhận khấu trừ thuế cho người lao động</li>
+        <li>Trang Cài ứng dụng cho máy tính, Android, iPhone/iPad; sơ đồ chức năng và hướng dẫn cập nhật theo menu mới</li>
       </ul>
     </div>
 
