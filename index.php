@@ -26,7 +26,7 @@ require_once __DIR__ . '/inc_header.php';
       <a href="san-pham-hkd.php" class="pill-tab" style="--pill-accent:#5eead4;"><span class="ico">📒</span>Kế toán HKD</a>
     </div>
     <div class="stats">
-      <div class="stat"><b>5</b><span>phần mềm đang vận hành</span></div>
+      <div class="stat"><b>6</b><span>phần mềm đang vận hành</span></div>
       <div class="stat"><b>100%</b><span>tiếng Việt, hỗ trợ trực tiếp</span></div>
       <div class="stat"><b>Cloud &amp; Local</b><span>tùy nhu cầu triển khai</span></div>
     </div>
