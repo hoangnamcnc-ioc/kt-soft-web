@@ -126,6 +126,81 @@ $hkdBg = '#f0fdfa';
   </div>
 </section>
 
+<section class="section" style="border-top:1px solid #eee;">
+  <div class="container">
+    <h2 style="margin-bottom:6px;">Lịch sử cập nhật</h2>
+    <p class="desc" style="margin-top:0;margin-bottom:24px;">
+      Kế toán HKD chạy hoàn toàn trên trình duyệt: mọi bản cập nhật được áp dụng tự động
+      ngay trên hkd.kt-soft.vn, bạn không cần cài đặt hay làm gì thêm.
+    </p>
+
+    <div class="changelog-item" style="border-left:3px solid <?= $hkd ?>; padding-left:16px; margin-bottom:22px;">
+      <div style="display:flex; align-items:baseline; gap:10px; flex-wrap:wrap;">
+        <h3 style="margin:0;">Cập nhật 04/11/2026</h3>
+      </div>
+      <p style="font-weight:600; margin:8px 0 4px;">Nhân sự đầy đủ hơn, cài thành ứng dụng</p>
+      <ul class="feature-list" style="--card-accent: <?= $hkd ?>;">
+        <li>Tổng quan nhân sự: cảnh báo hợp đồng sắp hết hạn, sinh nhật, người đến hạn xét lương</li>
+        <li>Thuế thu nhập cá nhân của người lao động, thông tin cá nhân nhân viên, nhập dữ liệu từ Excel gọn hơn</li>
+        <li>Sơ đồ chức năng và hướng dẫn sử dụng cập nhật theo menu mới; trang Cài ứng dụng cho máy tính, Android, iPhone/iPad</li>
+      </ul>
+    </div>
+
+    <details class="changelog-item" style="border-left:3px solid <?= $hkd ?>; padding-left:16px; margin-bottom:22px;">
+      <summary><strong>Cập nhật 03/11/2026</strong></summary>
+      <p style="font-weight:600; margin:8px 0 4px;">Quán cà phê, bán hàng nâng cao và hồ sơ nhân sự</p>
+      <ul class="feature-list" style="--card-accent: <?= $hkd ?>;">
+        <li>Quán cà phê, nhà hàng: sơ đồ bàn, mã QR khách tự gọi món, màn hình bếp và pha chế, đặt bàn, khách quen, lịch ca và checklist mở quán</li>
+        <li>Bảng giá theo nhóm khách, mã giảm giá, combo, khách thân thiết theo hạng và tích điểm, mã vạch và nhãn sản phẩm</li>
+        <li>Giao hàng và thu hộ COD, phiếu bảo hành theo số sê-ri, đọc hóa đơn điện tử PDF để lập phiếu mua</li>
+        <li>Hồ sơ nhân viên, khen thưởng kỷ luật, đánh giá, nghỉ việc; nhân viên xem phiếu lương của mình</li>
+        <li>Tìm nhanh, góp ý có phản hồi từ người vận hành, khấu hao tài sản gắn với nhà cung cấp</li>
+      </ul>
+    </details>
+
+    <details class="changelog-item" style="border-left:3px solid <?= $hkd ?>; padding-left:16px; margin-bottom:22px;">
+      <summary><strong>Cập nhật 02/11/2026</strong></summary>
+      <p style="font-weight:600; margin:8px 0 4px;">Chấm công, nghỉ phép, hợp đồng, bảo mật</p>
+      <ul class="feature-list" style="--card-accent: <?= $hkd ?>;">
+        <li>Chấm công, giờ làm thêm, ngày lễ, nghỉ phép và số ngày phép còn lại, hợp đồng lao động</li>
+        <li>Lương tính bảo hiểm, thuế TNCN và làm thêm giờ theo quy định; một tài khoản đăng nhập quản lý nhiều hộ kinh doanh</li>
+        <li>Bảo mật 2 lớp, nhắc việc qua email</li>
+      </ul>
+    </details>
+
+    <details class="changelog-item" style="border-left:3px solid <?= $hkd ?>; padding-left:16px; margin-bottom:22px;">
+      <summary><strong>Cập nhật 29/10/2026</strong></summary>
+      <p style="font-weight:600; margin:8px 0 4px;">Báo giá, chi phí định kỳ, đóng sổ tháng</p>
+      <ul class="feature-list" style="--card-accent: <?= $hkd ?>;">
+        <li>Báo giá và đơn đặt hàng bán, đơn đặt hàng nhập; trả hàng, giảm giá điều chỉnh</li>
+        <li>Chi phí định kỳ tạo cả loạt mỗi tháng, danh sách việc cuối tháng, lưu chứng từ gốc</li>
+        <li>Hỏi nhanh bằng tiếng Việt về doanh thu, công nợ; dự báo doanh thu và phát hiện số liệu bất thường</li>
+      </ul>
+    </details>
+
+    <details class="changelog-item" style="border-left:3px solid <?= $hkd ?>; padding-left:16px; margin-bottom:22px;">
+      <summary><strong>Cập nhật 28/10/2026</strong></summary>
+      <p style="font-weight:600; margin:8px 0 4px;">Ngân hàng, công nợ và kiểm soát</p>
+      <ul class="feature-list" style="--card-accent: <?= $hkd ?>;">
+        <li>Nhận giao dịch ngân hàng tự động, kiểm kê quỹ tiền mặt, bù trừ công nợ</li>
+        <li>Kiểm tra sẵn sàng kê khai, dự báo ngưỡng 1 tỷ, 3 tỷ, 50 tỷ, hồ sơ gói sẵn cho cơ quan thuế</li>
+        <li>Phiếu đã hủy lưu lại bản gốc, xuất hủy hàng, gợi ý nhập hàng và cảnh báo tồn chậm, đăng ký sử dụng và gia hạn</li>
+      </ul>
+    </details>
+
+    <details class="changelog-item" style="border-left:3px solid <?= $hkd ?>; padding-left:16px; margin-bottom:22px;">
+      <summary><strong>Cập nhật 27/10/2026</strong></summary>
+      <p style="font-weight:600; margin:8px 0 4px;">Ra mắt Kế toán HKD</p>
+      <ul class="feature-list" style="--card-accent: <?= $hkd ?>;">
+        <li>Ghi sổ bán hàng, mua hàng, chi phí, thu chi tiền; sổ S2a, S2d, S2e, S3a và tổng hợp thuế theo quý</li>
+        <li>Kho nhiều nơi, kiểm kê, sản xuất và giá thành, công nợ phải thu phải trả, hóa đơn bán ra mua vào</li>
+        <li>Bảng lương, chi phí trả trước, doanh thu nhận trước, khấu hao tài sản cố định, khóa sổ, sao lưu, nhật ký thao tác</li>
+      </ul>
+    </details>
+
+  </div>
+</section>
+
 <section class="section" style="background:#f8fafc;">
   <div class="container" style="display:flex;gap:20px;align-items:center;justify-content:space-between;flex-wrap:wrap;">
     <div>
