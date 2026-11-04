@@ -96,6 +96,7 @@ img { max-width: 100%; display: block; }
 .nav-toggle.open span:nth-child(1) { transform: translateY(6px) rotate(45deg); }
 .nav-toggle.open span:nth-child(2) { opacity: 0; }
 .nav-toggle.open span:nth-child(3) { transform: translateY(-6px) rotate(-45deg); }
+@media (min-width: 1181px) { .site-header .nav { flex: 1; justify-content: space-evenly; margin-left: 36px; gap: 0; } }
 .nav-cta-mobile { display: none; }
 
 /* Hero */
