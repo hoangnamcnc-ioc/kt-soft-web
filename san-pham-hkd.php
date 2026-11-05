@@ -140,8 +140,8 @@ $hkdBg = '#f0fdfa';
       </div>
       <p style="font-weight:600; margin:8px 0 4px;">Hóa đơn điện tử, hóa đơn mua vào từ cổng thuế, xuất nhập Excel</p>
       <ul class="feature-list" style="--card-accent: <?= $hkd ?>;">
-        <li>Kết nối phát hành hóa đơn điện tử qua nhà cung cấp (hiện hỗ trợ Viettel S-Invoice): phát hành từ sổ hóa đơn, nhận số hóa đơn, theo dõi trạng thái, hủy; hóa đơn đã phát hành bị khóa sửa xóa. Mỗi hộ nhập thông tin tài khoản nhà cung cấp của mình</li>
-        <li>Lấy hóa đơn mua vào từ cổng Tổng cục Thuế qua dịch vụ trung gian để đối chiếu và lập phiếu mua</li>
+        <li>Khung kết nối phát hành hóa đơn điện tử qua nhà cung cấp (đã lập trình cho Viettel S-Invoice): phát hành từ sổ hóa đơn, theo dõi trạng thái, hủy; hóa đơn đã phát hành bị khóa sửa xóa. Đang chuẩn bị đưa vào dùng thật: cần đăng ký sử dụng hóa đơn điện tử với nhà cung cấp để có tài khoản kết nối</li>
+        <li>Khung lấy hóa đơn mua vào từ cổng Tổng cục Thuế qua dịch vụ trung gian để đối chiếu và lập phiếu mua (đang chuẩn bị đưa vào dùng thật)</li>
         <li>Nút "Xuất Excel" trên các danh sách (thu chi, chi phí, tài sản, công nợ, kho, danh mục); file xuất ra nhập lại được; file mẫu nhập Excel cho hàng hóa, đối tác, bán, mua, chi phí, thu chi, tài sản, nhân viên</li>
         <li>Quy đổi đơn vị tính: nhập theo thùng, kho và giá vốn tính theo đơn vị nhỏ (1 thùng = 24 lon), phiếu hiện lại đúng đơn vị đã nhập</li>
         <li>Phiếu bán, phiếu mua, phiếu xuất kho in gọn hơn, gửi chứng từ qua email; sao lưu dữ liệu đầy đủ hơn</li>
