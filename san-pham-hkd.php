@@ -136,8 +136,20 @@ $hkdBg = '#f0fdfa';
 
     <div class="changelog-item" style="border-left:3px solid <?= $hkd ?>; padding-left:16px; margin-bottom:22px;">
       <div style="display:flex; align-items:baseline; gap:10px; flex-wrap:wrap;">
-        <h3 style="margin:0;">Cập nhật 04/11/2026</h3>
+        <h3 style="margin:0;">Cập nhật 05/11/2026</h3>
       </div>
+      <p style="font-weight:600; margin:8px 0 4px;">Hóa đơn điện tử, hóa đơn mua vào từ cổng thuế, xuất nhập Excel</p>
+      <ul class="feature-list" style="--card-accent: <?= $hkd ?>;">
+        <li>Kết nối phát hành hóa đơn điện tử qua nhà cung cấp (hiện hỗ trợ Viettel S-Invoice): phát hành từ sổ hóa đơn, nhận số hóa đơn, theo dõi trạng thái, hủy; hóa đơn đã phát hành bị khóa sửa xóa. Mỗi hộ nhập thông tin tài khoản nhà cung cấp của mình</li>
+        <li>Lấy hóa đơn mua vào từ cổng Tổng cục Thuế qua dịch vụ trung gian để đối chiếu và lập phiếu mua</li>
+        <li>Nút "Xuất Excel" trên các danh sách (thu chi, chi phí, tài sản, công nợ, kho, danh mục); file xuất ra nhập lại được; file mẫu nhập Excel cho hàng hóa, đối tác, bán, mua, chi phí, thu chi, tài sản, nhân viên</li>
+        <li>Quy đổi đơn vị tính: nhập theo thùng, kho và giá vốn tính theo đơn vị nhỏ (1 thùng = 24 lon), phiếu hiện lại đúng đơn vị đã nhập</li>
+        <li>Phiếu bán, phiếu mua, phiếu xuất kho in gọn hơn, gửi chứng từ qua email; sao lưu dữ liệu đầy đủ hơn</li>
+      </ul>
+    </div>
+
+    <details class="changelog-item" style="border-left:3px solid <?= $hkd ?>; padding-left:16px; margin-bottom:22px;">
+      <summary><strong>Cập nhật 04/11/2026</strong></summary>
       <p style="font-weight:600; margin:8px 0 4px;">Quét mã bằng camera, kiểm tra chứng từ chặt hơn, cài thành ứng dụng</p>
       <ul class="feature-list" style="--card-accent: <?= $hkd ?>;">
         <li>Quét mã vạch, mã QR bằng camera điện thoại hoặc máy tính ngay ở ô chọn hàng, bán hàng nhanh, kiểm kê kho, phiếu mua, xuất hủy; quét liên tiếp nhiều mã</li>
@@ -147,7 +159,7 @@ $hkdBg = '#f0fdfa';
         <li>Nhân sự: tổng quan hợp đồng, sinh nhật, xét lương; thuế TNCN và chứng nhận khấu trừ thuế cho người lao động</li>
         <li>Trang Cài ứng dụng cho máy tính, Android, iPhone/iPad; sơ đồ chức năng và hướng dẫn cập nhật theo menu mới</li>
       </ul>
-    </div>
+    </details>
 
     <details class="changelog-item" style="border-left:3px solid <?= $hkd ?>; padding-left:16px; margin-bottom:22px;">
       <summary><strong>Cập nhật 03/11/2026</strong></summary>
