@@ -106,15 +106,30 @@ require_once __DIR__ . '/inc_header.php';
 
     <div class="changelog-item" style="border-left:3px solid var(--qlbh2); padding-left:16px; margin-bottom:22px;">
       <div style="display:flex; align-items:baseline; gap:10px; flex-wrap:wrap;">
-        <h3 style="margin:0;">Cập nhật 04/11/2026</h3>
+        <h3 style="margin:0;">Cập nhật 16/11/2026</h3>
       </div>
+      <p style="font-weight:600; margin:8px 0 4px;">Kế toán, thuế và nhân sự đầy đủ hơn</p>
+      <ul class="feature-list" style="--card-accent: var(--qlbh2);">
+        <li>Thuế: sổ Chi phí kinh doanh để phân loại khoản được trừ, cảnh báo chi tiền mặt từ 5 triệu, chia nhỏ khoản chi trong ngày, thiếu chứng từ; tính TNCN theo thu nhập (doanh thu trừ giá vốn trừ chi phí) khi doanh thu trên 3 tỷ và so sánh hai cách tính khi từ 1 đến 3 tỷ</li>
+        <li>Lịch hạn kê khai và nộp thuế theo quý, đánh dấu đã nộp; khóa sổ để không sửa số liệu kỳ đã chốt</li>
+        <li>Sổ doanh thu, chi phí S2c dùng đúng giá vốn và chi phí đã phân loại; thêm sổ nghĩa vụ thuế khác S3a có xuất Excel</li>
+        <li>Tài sản cố định và khấu hao, chi phí trả trước, doanh thu nhận trước phân bổ theo tháng; kiểm kê quỹ tiền mặt theo mệnh giá, so với sổ quỹ</li>
+        <li>Nhân sự: hồ sơ và hợp đồng lao động kèm cảnh báo hết hạn, nghỉ phép có duyệt và ngày phép còn lại, bảng lương trừ bảo hiểm và thuế TNCN theo hồ sơ</li>
+        <li>Báo giá lập và in cho khách, chuyển thành đơn hàng khi khách đồng ý; sản xuất và giá thành: định mức nguyên liệu, phiếu sản xuất trừ kho nguyên liệu, nhập kho thành phẩm theo giá thành</li>
+        <li>Sổ hóa đơn bán ra, mua vào để đối chiếu với đơn hàng, liệt kê đơn chưa có hóa đơn (phần mềm chưa phát hành hóa đơn điện tử, cần lập qua nhà cung cấp rồi ghi số vào sổ)</li>
+        <li>Các màn hình kế toán gộp thành một nhóm tab trong menu cho gọn</li>
+      </ul>
+    </div>
+
+    <details class="changelog-item" style="border-left:3px solid var(--qlbh2); padding-left:16px; margin-bottom:22px;">
+      <summary><strong>Cập nhật 04/11/2026</strong></summary>
       <p style="font-weight:600; margin:8px 0 4px;">Cài QLBH-CLOUD như một ứng dụng</p>
       <ul class="feature-list" style="--card-accent: var(--qlbh2);">
         <li>Trang "Cài ứng dụng" mới, vào từ Cấu hình hoặc menu Chức năng: hướng dẫn từng bước cài lên máy tính Windows/macOS, điện thoại Android và iPhone/iPad, có nút cài nhanh trên Chrome, Edge</li>
         <li>Nhận ra thiết bị đang dùng và làm nổi bật đúng phần hướng dẫn; kèm ô sao chép link để gửi cho nhân viên cài trên máy của họ</li>
         <li>Gỡ nút cài nổi ở góc màn hình để không vướng khi bán hàng</li>
       </ul>
-    </div>
+    </details>
 
     <details class="changelog-item" style="border-left:3px solid var(--qlbh2); padding-left:16px; margin-bottom:22px;">
       <summary><strong>Cập nhật 30/10/2026</strong></summary>
