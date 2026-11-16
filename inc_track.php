@@ -20,7 +20,7 @@ function ghi_luot_xem(): void
 /** Đọc file log và tính thống kê lượt xem hôm nay/7 ngày/30 ngày + top trang xem nhiều (7 ngày qua). */
 function doc_thong_ke_luot_xem(): array
 {
-    $result = ['hom_nay' => 0, 'bay_ngay' => 0, 'ba_muoi_ngay' => 0, 'top_trang' => []];
+    $result = ['hom_nay' => 0, 'bay_ngay' => 0, 'ba_muoi_ngay' => 0, 'tong' => 0, 'tu_ngay' => null, 'top_trang' => []];
     if (!is_file(LUOT_XEM_FILE)) {
         return $result;
     }
@@ -38,6 +38,10 @@ function doc_thong_ke_luot_xem(): array
         [$ngay, $trang] = array_pad(explode("\t", trim($line), 2), 2, '');
         if ($ngay === '' || $trang === '') {
             continue;
+        }
+        $result['tong']++;
+        if ($result['tu_ngay'] === null || $ngay < $result['tu_ngay']) {
+            $result['tu_ngay'] = $ngay;
         }
         if ($ngay === $homNay) {
             $result['hom_nay']++;

@@ -73,7 +73,8 @@ function thong_ke_tai(string $key, int $soNgay): array
     if (!is_file(NHAT_KY_TAI_FILE)) {
         return $kq;
     }
-    $tu = date('Y-m-d', strtotime('-' . ($soNgay - 1) . ' days'));
+    // $soNgay <= 0: tính tổng từ đầu đến nay
+    $tu = $soNgay > 0 ? date('Y-m-d', strtotime('-' . ($soNgay - 1) . ' days')) : '0000-00-00';
     foreach (file(NHAT_KY_TAI_FILE, FILE_IGNORE_NEW_LINES | FILE_SKIP_EMPTY_LINES) ?: [] as $dong) {
         $c = explode("\t", $dong);
         if (count($c) === 3 && $c[1] === $key && $c[0] >= $tu && isset($kq[$c[2]])) {
