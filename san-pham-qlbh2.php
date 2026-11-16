@@ -117,7 +117,7 @@ require_once __DIR__ . '/inc_header.php';
         <li>Nhân sự: hồ sơ và hợp đồng lao động kèm cảnh báo hết hạn, nghỉ phép có duyệt và ngày phép còn lại, bảng lương trừ bảo hiểm và thuế TNCN theo hồ sơ</li>
         <li>Báo giá lập và in cho khách, chuyển thành đơn hàng khi khách đồng ý; sản xuất và giá thành: định mức nguyên liệu, phiếu sản xuất trừ kho nguyên liệu, nhập kho thành phẩm theo giá thành</li>
         <li>Sổ hóa đơn bán ra, mua vào để đối chiếu với đơn hàng, liệt kê đơn chưa có hóa đơn (phần mềm chưa phát hành hóa đơn điện tử, cần lập qua nhà cung cấp rồi ghi số vào sổ)</li>
-        <li>Các màn hình kế toán gộp thành một nhóm tab trong menu cho gọn</li>
+        <li>Các màn hình kế toán gộp thành một nhóm tab trong menu cho gọn; bấm vào tên nhóm ở menu trái (Bán hàng, Sản phẩm, Tài chính, Nhân sự...) mở sơ đồ nghiệp vụ của nhóm, bấm thẳng vào từng ô chức năng để làm việc</li>
       </ul>
     </div>
 
