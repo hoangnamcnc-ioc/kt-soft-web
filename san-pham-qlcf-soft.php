@@ -120,9 +120,22 @@ $daDanhGia = !empty($_COOKIE['danhgia_qlcf-soft']);
 
     <div class="changelog-item" style="border-left:3px solid var(--qlcf, #9a3412); padding-left:16px; margin-bottom:22px;">
       <div style="display:flex; align-items:baseline; gap:10px; flex-wrap:wrap;">
-        <h3 style="margin:0;">Phiên bản 0.4.3 <span style="font-size:12px;font-weight:700;color:var(--qlcf);background:var(--qlcf-bg);padding:2px 8px;border-radius:10px;vertical-align:middle;">Mới nhất</span></h3>
-        <span class="muted" style="font-size:13px;">29/10/2026</span>
+        <h3 style="margin:0;">Phiên bản 0.4.4 <span style="font-size:12px;font-weight:700;color:var(--qlcf);background:var(--qlcf-bg);padding:2px 8px;border-radius:10px;vertical-align:middle;">Mới nhất</span></h3>
+        <span class="muted" style="font-size:13px;">16/11/2026</span>
       </div>
+      <p style="font-weight:600; margin:8px 0 4px;">Sổ sách và thuế hộ kinh doanh, giảm giá an toàn hơn</p>
+      <ul class="feature-list" style="--card-accent: var(--qlcf);">
+        <li>Sổ sách &amp; thuế: dựng tự động 7 sổ kế toán hộ kinh doanh (S1a, S2a, S2b, S2c, S2d, S2e, S3a) từ bán hàng, nhập hàng, kho và sổ quỹ; xuất Excel, in sổ; tổng hợp thuế GTGT, TNCN ước tính theo quý; chi phí chuyển khoản và chi phí định kỳ; hồ sơ thuế của hộ</li>
+        <li>Đổi điểm tích luỹ thành giảm giá khi thanh toán (bán tại quầy và tại bàn), hạng thành viên theo tổng chi tiêu</li>
+        <li>PIN quản lý: nhân viên giảm giá quá mức cho phép thì quản lý nhập PIN để duyệt, có ghi nhật ký</li>
+        <li>Thông báo trong ngày hiện ở đầu màn hình nhân viên; tìm nhanh bằng Ctrl+K (chức năng, khách, đơn, nhà cung cấp, nguyên liệu)</li>
+        <li>Gộp hồ sơ khách hàng, nhà cung cấp bị nhập trùng; chặn trùng mã số thuế nhà cung cấp</li>
+      </ul>
+    </div>
+
+    <details class="changelog-item" style="border-left:3px solid #cbd5e1; padding-left:16px; margin-bottom:22px;">
+      <summary><strong>Phiên bản 0.4.3</strong> <span class="muted" style="font-size:13px;">29/10/2026</span></summary>
+      <div class="changelog-body">
       <p style="font-weight:600; margin:8px 0 4px;">Nhập liệu nhanh hơn, có phiếu xuất kho, menu gọn hơn</p>
       <ul class="feature-list" style="--card-accent: var(--qlcf);">
         <li>Nhập nhanh ngay tại chỗ: thêm nhà cung cấp mới và nguyên liệu mới ngay trong phiếu nhập (kể cả nhập từ Excel), thêm nguyên liệu khi soạn công thức, tự đặt danh mục ở sổ quỹ, thêm nhanh món ở màn bán hàng</li>
@@ -132,7 +145,8 @@ $daDanhGia = !empty($_COOKIE['danhgia_qlcf-soft']);
         <li>Trang Công nợ phải thu / phải trả gom khách còn nợ và nhà cung cấp quán còn nợ vào một chỗ</li>
         <li>Menu gọn hơn: gom nhóm Nhân sự &amp; ca làm, Giá &amp; khuyến mãi, Trợ giúp; có dải tab chuyển nhanh giữa các trang cùng nhóm</li>
       </ul>
-    </div>
+      </div>
+    </details>
 
     <details class="changelog-item" style="border-left:3px solid #cbd5e1; padding-left:16px; margin-bottom:22px;">
       <summary><strong>Phiên bản 0.4.2</strong> <span class="muted" style="font-size:13px;">26/10/2026</span></summary>
@@ -262,7 +276,7 @@ $daDanhGia = !empty($_COOKIE['danhgia_qlcf-soft']);
       </p>
     </div>
     <div class="cta-row">
-      <a href="download.php?p=qlcf-soft" class="btn">⬇️ Tải bản 0.4.3 mới nhất</a>
+      <a href="download.php?p=qlcf-soft" class="btn">⬇️ Tải bản 0.2.0 mới nhất</a>
     </div>
   </div>
 </section>
