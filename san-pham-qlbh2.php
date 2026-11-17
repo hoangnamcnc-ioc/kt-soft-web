@@ -1,6 +1,6 @@
 <?php
 $pageTitle = 'QLBH-CLOUD — Phần mềm quản lý bán hàng đa chi nhánh | KT-SOFT';
-$pageDesc = 'QLBH-CLOUD là phần mềm quản lý bán hàng chạy trên trình duyệt: POS, kho, khách hàng, khuyến mại, bảo hành, sổ quỹ và ước tính thuế hộ kinh doanh, quản lý được nhiều chi nhánh.';
+$pageDesc = 'QLBH-CLOUD là phần mềm quản lý bán hàng chạy trên trình duyệt: POS, kho và kệ hàng, khách hàng, khuyến mại, bảo hành, sổ quỹ, chi phí và thuế hộ kinh doanh, nhân sự và lương, báo giá, sản xuất, quản lý được nhiều chi nhánh.';
 require_once __DIR__ . '/inc_header.php';
 ?>
 
@@ -92,6 +92,60 @@ require_once __DIR__ . '/inc_header.php';
         </div>
       </div>
       <figure class="shot"><div class="shot-bar"><i></i><i></i><i></i></div><img src="assets/img/shots/cloud-bao-cao.jpg" alt="Báo cáo doanh thu, lãi gộp, sản phẩm bán chạy trong QLBH-CLOUD" width="1366" height="800" loading="lazy"><figcaption>Báo cáo doanh thu, lãi gộp, hàng bán chạy</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="product-detail reverse">
+  <div class="container">
+    <div class="grid" style="grid-template-columns:1fr;">
+      <div>
+        <span class="tag" style="--card-accent: var(--qlbh2); --card-bg: var(--qlbh2-bg);">Kế toán, nhân sự &amp; điều hành</span>
+        <h2>Từ quầy bán hàng đến sổ sách thuế, làm trong một phần mềm</h2>
+        <p class="desc">
+          Ngoài bán hàng và kho, QLBH-CLOUD ghi chi phí, tính thuế cho hộ kinh doanh, quản lý nhân viên và theo dõi mục tiêu doanh thu,
+          các màn hình gộp theo nhóm menu và có sơ đồ nghiệp vụ để làm theo từng bước.
+        </p>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin-top:8px;">
+          <div>
+            <h3 style="font-size:16px;margin:0 0 6px;">Kế toán và thuế</h3>
+            <ul class="feature-list" style="--card-accent: var(--qlbh2);">
+              <li>Chi phí kinh doanh phân loại được trừ, cảnh báo chi tiền mặt từ 5 triệu, chia nhỏ khoản chi, thiếu chứng từ</li>
+              <li>Thuế TNCN theo thu nhập khi doanh thu trên 3 tỷ, so sánh hai cách tính; lịch hạn kê khai; khóa sổ</li>
+              <li>Sổ doanh thu và chi phí S2c, sổ thuế khác S3a, sổ hóa đơn bán ra, mua vào, xuất Excel</li>
+              <li>Tài sản cố định và khấu hao, chi phí trả trước, doanh thu nhận trước, kiểm kê quỹ, chi định kỳ</li>
+            </ul>
+          </div>
+          <div>
+            <h3 style="font-size:16px;margin:0 0 6px;">Nhân sự và lương</h3>
+            <ul class="feature-list" style="--card-accent: var(--qlbh2);">
+              <li>Hồ sơ, hợp đồng lao động kèm cảnh báo hết hạn; nghỉ phép có duyệt và ngày phép còn lại</li>
+              <li>Bảng lương trừ bảo hiểm và thuế TNCN theo hồ sơ, giờ công và hoa hồng</li>
+              <li>Mở ca tự chấm công vào, đóng ca tự chấm công ra; biên bản bàn giao ca in được</li>
+              <li>Danh sách mở cửa, đóng cửa có tick và bắt buộc ghi lý do việc chưa làm</li>
+            </ul>
+          </div>
+          <div>
+            <h3 style="font-size:16px;margin:0 0 6px;">Kho, kệ và sản xuất</h3>
+            <ul class="feature-list" style="--card-accent: var(--qlbh2);">
+              <li>Kệ hàng: định mức kệ, cảnh báo sắp hết trên kệ dù kho còn; mã PLU và tem cân điện tử EAN-13</li>
+              <li>Lịch kiểm kho theo nhóm, kiểm hàng dễ mất mỗi ngày, ngừng kinh doanh hàng ế hàng loạt</li>
+              <li>Vật tư tiêu hao và quà tặng theo mốc hóa đơn tự trừ kho</li>
+              <li>Sản xuất và giá thành: định mức nguyên liệu, phiếu sản xuất, giá vốn thành phẩm</li>
+            </ul>
+          </div>
+          <div>
+            <h3 style="font-size:16px;margin:0 0 6px;">Bán hàng và điều hành</h3>
+            <ul class="feature-list" style="--card-accent: var(--qlbh2);">
+              <li>Báo giá lập và in cho khách, chuyển thành đơn hàng khi khách đồng ý</li>
+              <li>Cảnh báo đơn trùng, khách quen kèm hình thức thanh toán hay dùng</li>
+              <li>Mục tiêu doanh thu tháng kèm tiến độ và dự báo; cảnh báo số lượng, đơn giá nhập lệch</li>
+              <li>Bấm tên nhóm ở menu để mở sơ đồ nghiệp vụ của nhóm, bấm thẳng vào chức năng để làm việc</li>
+            </ul>
+          </div>
+        </div>
+        <p class="muted" style="font-size:13px;margin-top:14px;max-width:760px;">Phần mềm chưa phát hành hóa đơn điện tử: hóa đơn lập qua nhà cung cấp hóa đơn điện tử rồi ghi số vào sổ hóa đơn. Số liệu thuế, lương là số ước tính hỗ trợ ghi sổ, cần đối chiếu với kế toán hoặc cơ quan thuế trước khi kê khai.</p>
+      </div>
     </div>
   </div>
 </section>
