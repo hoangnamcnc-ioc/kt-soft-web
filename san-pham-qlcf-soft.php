@@ -128,6 +128,7 @@ $daDanhGia = !empty($_COOKIE['danhgia_qlcf-soft']);
         <li>Sổ sách &amp; thuế: dựng tự động 7 sổ kế toán hộ kinh doanh (S1a, S2a, S2b, S2c, S2d, S2e, S3a) từ bán hàng, nhập hàng, kho và sổ quỹ; xuất Excel, in sổ; tổng hợp thuế GTGT, TNCN ước tính theo quý; chi phí chuyển khoản và chi phí định kỳ; hồ sơ thuế của hộ</li>
         <li>Kế toán đầy đủ hơn: tài sản cố định và khấu hao, kiểm kê quỹ, chi phí nhân công từ chấm công, đóng sổ cuối tháng có danh sách kiểm tra và khoá sổ</li>
         <li>Sơ đồ nghiệp vụ: bấm một nhóm ở menu trái, bên phải hiện các bước làm việc, bấm thẳng vào ô chức năng để thao tác</li>
+        <li>Tiền đặt cọc / trả trước của khách (nhận, hoàn, trừ vào đơn khi thanh toán); sổ hoá đơn bán ra (lập nháp từ đơn, tải Excel để phát hành, ghi số hoá đơn); bảng số liệu kê khai thuế quý kèm mức sẵn sàng</li>
         <li>Đổi điểm tích luỹ thành giảm giá khi thanh toán (bán tại quầy và tại bàn), hạng thành viên theo tổng chi tiêu</li>
         <li>PIN quản lý: nhân viên giảm giá quá mức cho phép thì quản lý nhập PIN để duyệt, có ghi nhật ký</li>
         <li>Thông báo trong ngày hiện ở đầu màn hình nhân viên; tìm nhanh bằng Ctrl+K (chức năng, khách, đơn, nhà cung cấp, nguyên liệu)</li>
