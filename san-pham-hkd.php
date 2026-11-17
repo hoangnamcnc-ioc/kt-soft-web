@@ -136,8 +136,68 @@ $hkdBg = '#f0fdfa';
 
     <div class="changelog-item" style="border-left:3px solid <?= $hkd ?>; padding-left:16px; margin-bottom:22px;">
       <div style="display:flex; align-items:baseline; gap:10px; flex-wrap:wrap;">
-        <h3 style="margin:0;">Cập nhật 05/11/2026</h3>
+        <h3 style="margin:0;">Cập nhật 17/11/2026</h3>
       </div>
+      <p style="font-weight:600; margin:8px 0 4px;">Sơ đồ nghiệp vụ theo nhóm, an toàn đăng ký</p>
+      <ul class="feature-list" style="--card-accent: <?= $hkd ?>;">
+        <li>Bấm vào tên một nhóm ở menu trái (Bán hàng, Mua hàng và kho, Kế toán, Thuế, Nhân sự...) mở sơ đồ nghiệp vụ của nhóm đó, bấm thẳng vào từng ô chức năng để làm việc</li>
+        <li>Trang đăng ký chặn đăng ký tự động của robot (ô bẫy, gửi quá nhanh), người thật đăng ký bình thường</li>
+        <li>Kiểm tra số liệu, đóng sổ kho và báo cáo tài chính chạy nhanh hơn; tự dọn các cửa hàng đăng ký rồi bỏ không dùng</li>
+      </ul>
+    </div>
+
+    <details class="changelog-item" style="border-left:3px solid <?= $hkd ?>; padding-left:16px; margin-bottom:22px;">
+      <summary><strong>Cập nhật 13/11/2026</strong></summary>
+      <p style="font-weight:600; margin:8px 0 4px;">Quán cà phê, nhà hàng linh hoạt hơn</p>
+      <ul class="feature-list" style="--card-accent: <?= $hkd ?>;">
+        <li>Tuỳ chọn món và quy tắc giá (thêm topping, đổi cỡ), bán nhanh tại quầy, thanh toán nhiều hình thức trong một hóa đơn</li>
+        <li>Nhập thực đơn, bàn và tuỳ chọn từ file Excel; quản lý quán có thêm cấu hình riêng trong phần thiết lập</li>
+      </ul>
+    </details>
+
+    <details class="changelog-item" style="border-left:3px solid <?= $hkd ?>; padding-left:16px; margin-bottom:22px;">
+      <summary><strong>Cập nhật 12/11/2026</strong></summary>
+      <p style="font-weight:600; margin:8px 0 4px;">Nhập Excel cho mọi nhóm dữ liệu, tiền đặt cọc, gộp trùng</p>
+      <ul class="feature-list" style="--card-accent: <?= $hkd ?>;">
+        <li>Nhập từ Excel cho hàng hóa, đối tác, chi phí, thu chi, tài sản, nhân viên, hợp đồng, chấm công, nghỉ phép, thực đơn quán...; file mẫu tải về nhập lại được nguyên vẹn</li>
+        <li>Tiền đặt cọc theo từng khách: nhận cọc, hoàn cọc, trừ vào phiếu bán; cọc không ghi tên khách dùng bù cho khách bất kỳ</li>
+        <li>Gộp khách hàng, nhà cung cấp trùng thành một; thu chi gắn được với đối tác</li>
+        <li>Nhật ký thao tác không còn lưu mật khẩu, mã bí mật; sao lưu Excel đủ dữ liệu nhân sự và quán</li>
+      </ul>
+    </details>
+
+    <details class="changelog-item" style="border-left:3px solid <?= $hkd ?>; padding-left:16px; margin-bottom:22px;">
+      <summary><strong>Cập nhật 10/11/2026</strong></summary>
+      <p style="font-weight:600; margin:8px 0 4px;">Tờ khai điền sẵn, thư viện biểu mẫu, nhập nhanh bằng câu</p>
+      <ul class="feature-list" style="--card-accent: <?= $hkd ?>;">
+        <li>Bản điền sẵn Mẫu 01/CNKD (theo quý) và 02/CNKD-TNCN-QTT (quyết toán TNCN) từ số liệu đã ghi sổ</li>
+        <li>Thư viện biểu mẫu Word, Excel hay dùng của hộ kinh doanh: bảng kê, biên bản đối chiếu công nợ, biên bản kiểm kê hàng tồn kho, báo cáo cuối ca, bảng định mức nguyên liệu, cam kết nông sản tự sản xuất...</li>
+        <li>Nhập nhanh bằng câu tiếng Việt, ví dụ "chi 200k tiền điện", "bán 3 cà phê 25k": hiểu số tiền, ngày, hàng, khách, xem trước rồi mới ghi, chống ghi trùng; có một nút duy nhất ở thanh trên cùng</li>
+      </ul>
+    </details>
+
+    <details class="changelog-item" style="border-left:3px solid <?= $hkd ?>; padding-left:16px; margin-bottom:22px;">
+      <summary><strong>Cập nhật 09/11/2026</strong></summary>
+      <p style="font-weight:600; margin:8px 0 4px;">Bảng kê và sổ theo mẫu hộ kinh doanh</p>
+      <ul class="feature-list" style="--card-accent: <?= $hkd ?>;">
+        <li>Bảng kê theo mẫu cho hộ kinh doanh (bảng kê hàng hóa mua vào, bảng kê bán ra), bổ sung các trường theo yêu cầu tuân thủ ở phiếu mua, phiếu bán và xuất kho</li>
+        <li>Số tiền viết bằng chữ trên chứng từ in; thông tin tài khoản ngân hàng của quỹ</li>
+      </ul>
+    </details>
+
+    <details class="changelog-item" style="border-left:3px solid <?= $hkd ?>; padding-left:16px; margin-bottom:22px;">
+      <summary><strong>Cập nhật 06/11/2026</strong></summary>
+      <p style="font-weight:600; margin:8px 0 4px;">Chụp hóa đơn, đối chiếu ngân hàng thông minh, sửa số liệu hàng loạt</p>
+      <ul class="feature-list" style="--card-accent: <?= $hkd ?>;">
+        <li>Chụp ảnh hóa đơn: đọc chữ ngay trên trình duyệt, máy chủ tách thông tin và ghi chi phí kèm ảnh làm chứng từ</li>
+        <li>Quy tắc đối chiếu ngân hàng tự phân loại giao dịch; đối chiếu sao kê khớp với sổ</li>
+        <li>Kiểm tra số liệu có nút sửa hàng loạt các lỗi thường gặp; phát hiện chi tiêu cá nhân lẫn vào chi phí kinh doanh</li>
+        <li>Nhắc việc thuế qua email theo lịch, lịch thuế cập nhật</li>
+      </ul>
+    </details>
+
+    <details class="changelog-item" style="border-left:3px solid <?= $hkd ?>; padding-left:16px; margin-bottom:22px;">
+      <summary><strong>Cập nhật 05/11/2026</strong></summary>
       <p style="font-weight:600; margin:8px 0 4px;">Hóa đơn điện tử, hóa đơn mua vào từ cổng thuế, xuất nhập Excel</p>
       <ul class="feature-list" style="--card-accent: <?= $hkd ?>;">
         <li>Khung kết nối phát hành hóa đơn điện tử qua nhà cung cấp (đã lập trình cho Viettel S-Invoice): phát hành từ sổ hóa đơn, theo dõi trạng thái, hủy; hóa đơn đã phát hành bị khóa sửa xóa. Đang chuẩn bị đưa vào dùng thật: cần đăng ký sử dụng hóa đơn điện tử với nhà cung cấp để có tài khoản kết nối</li>
@@ -146,7 +206,7 @@ $hkdBg = '#f0fdfa';
         <li>Quy đổi đơn vị tính: nhập theo thùng, kho và giá vốn tính theo đơn vị nhỏ (1 thùng = 24 lon), phiếu hiện lại đúng đơn vị đã nhập</li>
         <li>Phiếu bán, phiếu mua, phiếu xuất kho in gọn hơn, gửi chứng từ qua email; sao lưu dữ liệu đầy đủ hơn</li>
       </ul>
-    </div>
+    </details>
 
     <details class="changelog-item" style="border-left:3px solid <?= $hkd ?>; padding-left:16px; margin-bottom:22px;">
       <summary><strong>Cập nhật 04/11/2026</strong></summary>
