@@ -106,8 +106,20 @@ require_once __DIR__ . '/inc_header.php';
 
     <div class="changelog-item" style="border-left:3px solid var(--qlbh2); padding-left:16px; margin-bottom:22px;">
       <div style="display:flex; align-items:baseline; gap:10px; flex-wrap:wrap;">
-        <h3 style="margin:0;">Cập nhật 16/11/2026</h3>
+        <h3 style="margin:0;">Cập nhật 17/11/2026</h3>
       </div>
+      <p style="font-weight:600; margin:8px 0 4px;">Quầy, kho và điều hành chặt chẽ hơn</p>
+      <ul class="feature-list" style="--card-accent: var(--qlbh2);">
+        <li>Quầy bán hàng: danh sách mở cửa, đóng cửa có tick và bắt buộc ghi lý do việc chưa làm; biên bản bàn giao ca (tiền mặt, doanh thu, danh sách đã làm, nội dung bàn giao, chỗ ký) in được; mở ca tự chấm công vào, đóng ca tự chấm công ra</li>
+        <li>Màn hình bán hàng: cảnh báo đơn trùng (cùng hàng, cùng số lượng vừa tạo vài phút trước); khách quen hiện thêm hình thức thanh toán hay dùng và giá trị đơn trung bình</li>
+        <li>Kho: kệ hàng với định mức kệ và cảnh báo sắp hết trên kệ dù kho còn, mã PLU và quét tem cân điện tử EAN-13 tự thêm đúng hàng và khối lượng; lịch kiểm kho theo nhóm hàng, kiểm hàng dễ mất mỗi ngày</li>
+        <li>Vật tư tiêu hao (túi nilon...) và quà tặng theo mốc hóa đơn tự trừ kho khi bán, hoàn kho khi hủy đơn; ngừng kinh doanh hàng loạt các mặt hàng ế</li>
+        <li>Điều hành: mục tiêu doanh thu tháng kèm tiến độ và dự báo; chi định kỳ (tiền điện, thuê mặt bằng) tạo cả loạt mỗi tháng đã gắn nhóm chi phí; cảnh báo số lượng nhập lệch lớn so với các lần trước khi lập phiếu nhập</li>
+      </ul>
+    </div>
+
+    <details class="changelog-item" style="border-left:3px solid var(--qlbh2); padding-left:16px; margin-bottom:22px;">
+      <summary><strong>Cập nhật 16/11/2026</strong></summary>
       <p style="font-weight:600; margin:8px 0 4px;">Kế toán, thuế và nhân sự đầy đủ hơn</p>
       <ul class="feature-list" style="--card-accent: var(--qlbh2);">
         <li>Thuế: sổ Chi phí kinh doanh để phân loại khoản được trừ, cảnh báo chi tiền mặt từ 5 triệu, chia nhỏ khoản chi trong ngày, thiếu chứng từ; tính TNCN theo thu nhập (doanh thu trừ giá vốn trừ chi phí) khi doanh thu trên 3 tỷ và so sánh hai cách tính khi từ 1 đến 3 tỷ</li>
@@ -119,7 +131,7 @@ require_once __DIR__ . '/inc_header.php';
         <li>Sổ hóa đơn bán ra, mua vào để đối chiếu với đơn hàng, liệt kê đơn chưa có hóa đơn (phần mềm chưa phát hành hóa đơn điện tử, cần lập qua nhà cung cấp rồi ghi số vào sổ)</li>
         <li>Các màn hình kế toán gộp thành một nhóm tab trong menu cho gọn; bấm vào tên nhóm ở menu trái (Bán hàng, Sản phẩm, Tài chính, Nhân sự...) mở sơ đồ nghiệp vụ của nhóm, bấm thẳng vào từng ô chức năng để làm việc</li>
       </ul>
-    </div>
+    </details>
 
     <details class="changelog-item" style="border-left:3px solid var(--qlbh2); padding-left:16px; margin-bottom:22px;">
       <summary><strong>Cập nhật 04/11/2026</strong></summary>
