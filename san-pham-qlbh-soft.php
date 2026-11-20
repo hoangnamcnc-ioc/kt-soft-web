@@ -108,9 +108,22 @@ $daDanhGia = !empty($_COOKIE['danhgia_qlbh-soft']);
 
     <div class="changelog-item" style="border-left:3px solid var(--qlbhsoft, #2563eb); padding-left:16px; margin-bottom:22px;">
       <div style="display:flex; align-items:baseline; gap:10px; flex-wrap:wrap;">
-        <h3 style="margin:0;">Phiên bản 1.9.7</h3>
-        <span class="muted" style="font-size:13px;">30/10/2026</span>
+        <h3 style="margin:0;">Phiên bản 1.9.8</h3>
+        <span class="muted" style="font-size:13px;">20/11/2026</span>
       </div>
+      <p style="font-weight:600; margin:8px 0 4px;">Thêm mã giảm giá, báo giá, đặt hàng nhà cung cấp; menu dễ tìm hơn</p>
+      <ul class="feature-list" style="--card-accent: var(--qlbhsoft);">
+        <li><span><b>Bấm tên menu mở trang sơ đồ chức năng</b> của nhóm đó (các ô có biểu tượng và mô tả), rê chuột vẫn xổ danh sách nhanh</span></li>
+        <li><span><b>Mã giảm giá</b>: tạo mã giảm theo % hoặc số tiền, có đơn tối thiểu, hạn dùng, số lần dùng; thu ngân nhập mã ở máy bán hàng, hóa đơn ghi rõ mã đã dùng</span></li>
+        <li><span><b>Báo giá</b>: lập, in báo giá cho khách, theo dõi trạng thái và chuyển thành đơn đặt hàng</span></li>
+        <li><span><b>Đặt hàng nhà cung cấp</b>: lập đơn đặt trước, khi hàng về bấm Nhận hàng để lập phiếu nhập kho tự động từ đơn</span></li>
+        <li><span><b>Điều chỉnh giá vốn</b> có lý do và lịch sử; <b>Kiểm tra dữ liệu</b> tìm giá bán thấp hơn giá vốn, trùng mã, tồn âm</span></li>
+      </ul>
+    </div>
+
+    <details class="changelog-item" style="border-left:3px solid var(--qlbhsoft, #2563eb); padding-left:16px; margin-bottom:22px;">
+      <summary><strong>Phiên bản 1.9.7</strong> <span class="muted" style="font-size:13px;">30/10/2026</span></summary>
+      <div class="changelog-body">
       <p style="font-weight:600; margin:8px 0 4px;">Gọn hơn, ít thao tác hơn</p>
       <ul class="feature-list" style="--card-accent: var(--qlbhsoft);">
         <li><span><b>Nhập hàng theo thùng, lốc</b>: chọn đơn vị lớn, nhập số lượng và đơn giá theo thùng, hệ thống tự quy ra đơn vị cơ bản; khi tạo hàng mới có thể khai báo luôn đơn vị lớn</span></li>
@@ -120,7 +133,8 @@ $daDanhGia = !empty($_COOKIE['danhgia_qlbh-soft']);
         <li><span><b>Mở ca bán hàng tự chấm công vào, đóng ca tự chấm công ra</b></span></li>
         <li><span><b>Soát cuối ngày</b> nằm ngay trong Báo cáo cuối ngày; menu Báo cáo xếp lại theo nhóm; danh sách mở/đóng cửa gọn thành một mục</span></li>
       </ul>
-    </div>
+      </div>
+    </details>
 
     <details class="changelog-item" style="border-left:3px solid var(--qlbhsoft, #2563eb); padding-left:16px; margin-bottom:22px;">
       <summary><strong>Phiên bản 1.9.6</strong> <span class="muted" style="font-size:13px;">29/10/2026</span></summary>
@@ -606,8 +620,8 @@ $daDanhGia = !empty($_COOKIE['danhgia_qlbh-soft']);
       </p>
     </div>
     <div class="cta-row">
-      <a href="download.php?p=qlbh-soft" class="btn">⬇️ Tải bản 1.9.7 mới nhất</a>
-      <p class="muted" style="font-size:12px;margin-top:10px;word-break:break-all;">Mã kiểm tra SHA-256 của bộ cài 1.9.7: <code>ca6fa6942fd324e6fb5df06a59cbd4114ca58f018c1fb5ec45cc945d9923103a</code><br>
+      <a href="download.php?p=qlbh-soft" class="btn">⬇️ Tải bản 1.9.8 mới nhất</a>
+      <p class="muted" style="font-size:12px;margin-top:10px;word-break:break-all;">Mã kiểm tra SHA-256 của bộ cài 1.9.8: <code>d16de275d810dbe795570b9fdebd275eb789d67be34b757939d55497f7ad3142</code><br>
       Nếu Windows Defender báo nhầm (phần mềm chưa ký số nên đôi khi bị đánh dấu "Trojan:Win32/Wacatac" do máy học đoán), bạn có thể đối chiếu mã trên để yên tâm file đúng của KT-SOFT.</p>
     </div>
   </div>
