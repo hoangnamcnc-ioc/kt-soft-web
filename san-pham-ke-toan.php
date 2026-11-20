@@ -113,7 +113,7 @@ $daDanhGia = !empty($_COOKIE['danhgia_ke-toan']);
 
     <div class="changelog-item" style="border-left:3px solid var(--ketoan, #d97706); padding-left:16px; margin-bottom:22px;">
       <div style="display:flex; align-items:baseline; gap:10px; flex-wrap:wrap;">
-        <h3 style="margin:0;">Phiên bản 1.2.18</h3>
+        <h3 style="margin:0;">Phiên bản 1.2.19</h3>
         <span class="muted" style="font-size:13px;">30/10/2026</span>
       </div>
       <p style="font-weight:600; margin:8px 0 4px;">Nhập liệu liền mạch hơn, gọn hơn</p>
@@ -448,7 +448,7 @@ $daDanhGia = !empty($_COOKIE['danhgia_ke-toan']);
       có thêm 1 bản sao lưu tay, phòng trường hợp máy tính gặp sự cố khi đang cài.
     </p>
     <div class="cta-row">
-      <a href="download.php?p=ke-toan" class="btn" style="background:var(--ketoan);">⬇️ Tải bản 1.2.18 mới nhất</a>
+      <a href="download.php?p=ke-toan" class="btn" style="background:var(--ketoan);">⬇️ Tải bản 1.2.19 mới nhất</a>
     </div>
   </div>
 </section>
