@@ -136,15 +136,25 @@ $hkdBg = '#f0fdfa';
 
     <div class="changelog-item" style="border-left:3px solid <?= $hkd ?>; padding-left:16px; margin-bottom:22px;">
       <div style="display:flex; align-items:baseline; gap:10px; flex-wrap:wrap;">
-        <h3 style="margin:0;">Cập nhật 17/11/2026</h3>
+        <h3 style="margin:0;">Cập nhật 18/11/2026</h3>
       </div>
+      <p style="font-weight:600; margin:8px 0 4px;">Tờ khai và bảng kê theo mẫu mới của Thông tư 18/2026/TT-BTC</p>
+      <ul class="feature-list" style="--card-accent: <?= $hkd ?>;">
+        <li>Bảng kê hàng hóa mua vào 01/BK-HTK và bảng kê 01/BK-STK lập theo đúng mẫu: các cột chỉ tiêu, phần I và II, dòng tổng cộng</li>
+        <li>Phần cuối tờ khai, bảng kê có khối người nộp thuế ký và khối nhân viên đại lý thuế (để trống khi hộ tự khai), lời cam đoan theo từng mẫu</li>
+        <li>Xuất Excel các mẫu tờ khai, bảng kê khớp với bản in</li>
+      </ul>
+    </div>
+
+    <details class="changelog-item" style="border-left:3px solid <?= $hkd ?>; padding-left:16px; margin-bottom:22px;">
+      <summary><strong>Cập nhật 17/11/2026</strong></summary>
       <p style="font-weight:600; margin:8px 0 4px;">Sơ đồ nghiệp vụ theo nhóm, an toàn đăng ký</p>
       <ul class="feature-list" style="--card-accent: <?= $hkd ?>;">
         <li>Bấm vào tên một nhóm ở menu trái (Bán hàng, Mua hàng và kho, Kế toán, Thuế, Nhân sự...) mở sơ đồ nghiệp vụ của nhóm đó, bấm thẳng vào từng ô chức năng để làm việc</li>
         <li>Trang đăng ký chặn đăng ký tự động của robot (ô bẫy, gửi quá nhanh), người thật đăng ký bình thường</li>
         <li>Kiểm tra số liệu, đóng sổ kho và báo cáo tài chính chạy nhanh hơn; tự dọn các cửa hàng đăng ký rồi bỏ không dùng</li>
       </ul>
-    </div>
+    </details>
 
     <details class="changelog-item" style="border-left:3px solid <?= $hkd ?>; padding-left:16px; margin-bottom:22px;">
       <summary><strong>Cập nhật 13/11/2026</strong></summary>
