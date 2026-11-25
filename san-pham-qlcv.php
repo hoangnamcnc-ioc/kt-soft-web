@@ -107,6 +107,42 @@ $daDanhGia = !empty($_COOKIE['danhgia_qlcv']);
   </div>
 </section>
 
+<section class="section" style="border-top:1px solid #eee;">
+  <div class="container">
+    <h2 style="margin-bottom:6px;">Lịch sử cập nhật</h2>
+    <p class="desc" style="margin-top:0;margin-bottom:24px;">
+      Cài bản mới đè lên bản cũ (không cần gỡ cài đặt) — việc, nhân sự và lịch sử đánh giá của bạn được giữ nguyên.
+    </p>
+
+    <div class="changelog-item" style="border-left:3px solid var(--qlcv, #7c3aed); padding-left:16px; margin-bottom:22px;">
+      <div style="display:flex; align-items:baseline; gap:10px; flex-wrap:wrap;">
+        <h3 style="margin:0;">Phiên bản 1.1.0 <span style="font-size:12px;font-weight:700;color:var(--qlcv);background:var(--qlcv-bg);padding:2px 8px;border-radius:10px;vertical-align:middle;">Mới nhất</span></h3>
+        <span class="muted" style="font-size:13px;">25/11/2026</span>
+      </div>
+      <p style="font-weight:600; margin:8px 0 4px;">KPI theo khung đơn vị, phiếu xếp loại, nhắc việc lãnh đạo và sao lưu dữ liệu</p>
+      <ul class="feature-list" style="--card-accent: var(--qlcv);">
+        <li>KPI theo khung của đơn vị: danh mục sản phẩm chuẩn có hệ số, điểm tính từ số lượng, tiến độ và chất lượng quy đổi cùng tiêu chí chung, ngưỡng xếp loại 90/70/50; chất lượng kết hợp số lần làm lại với mức nghiệm thu</li>
+        <li>Việc ngoài danh mục (nhóm N1–N5, có đề xuất để duyệt), việc đột xuất, mẫu việc định kỳ gắn sản phẩm chuẩn; việc khác, dự án, hỗ trợ cũng được tính vào KPI theo hệ số</li>
+        <li>Cân bằng khối lượng việc: điểm cộng khối lượng khi xếp hạng (so với trung vị cùng phòng), hiện khối lượng trong tháng ngay lúc giao việc kèm cảnh báo, báo cáo cân bằng khối lượng theo phòng</li>
+        <li>Cấu hình hệ số điểm KPI chỉnh được ở Quản lý nhân sự, áp dụng từ tháng chọn, có lịch sử và xem thử; xếp hạng năm đưa người chưa đủ số tháng vào nhóm tạm tính</li>
+        <li>Phiếu xếp loại chất lượng viên chức theo mẫu đơn vị: đủ 6 mục I–VI, tải Word hoặc in PDF cho từng người, cả phòng hoặc toàn đơn vị; chấm tiêu chí chung từng tiêu chí con</li>
+        <li>Nhắc việc cho lãnh đạo (Trưởng phòng, Ban Giám đốc, Admin) khi đăng nhập: việc chờ duyệt, xin gia hạn, chấm mức, quá hạn, chấm tiêu chí chung, chốt sổ, đề xuất sản phẩm, mẫu định kỳ, cân bằng khối lượng</li>
+        <li>Xử lý việc quá hạn thông minh (cụm "việc quá hạn cần cập nhật", leo thang từ 14 ngày), ẩn việc định kỳ hằng ngày khỏi danh sách để đỡ nhiễu; AI hỗ trợ soạn việc, tóm tắt bình luận và gợi ý hạn chót</li>
+        <li>Email nhắc việc và nhắc lịch trực theo vai trò; cảnh báo khi lịch trực sắp hết; bắt buộc nhập email nhắc việc, mỗi lần mở app và mỗi 30 phút nếu còn thiếu, Giám đốc xem được ai còn thiếu</li>
+        <li>Nhân viên nghỉ việc được đánh dấu thay vì xóa, giữ nguyên lịch sử, khóa tài khoản, cho phép đi làm lại; trưởng phòng đề nghị chuyển hoặc tạm dừng nhiệm vụ thường xuyên</li>
+        <li>Sao lưu và khôi phục toàn bộ dữ liệu ngay trong ứng dụng: xuất JSON (có thể mã hóa), xuất CSV từng bảng, nhập trộn hoặc thay thế, tự lưu bản hiện tại trước khi thay thế</li>
+        <li>Bộ công cụ chuyển hệ thống lên máy chủ riêng (VPS) không phụ thuộc dịch vụ ngoài: cài mới không cần dữ liệu cũ, nạp dữ liệu và tệp đính kèm từ hệ thống đang chạy, có hướng dẫn từng bước</li>
+        <li>Giao diện tiếng Việt toàn bộ (ô chọn ngày tháng, hộp thoại xác nhận, nhập mật khẩu được che); bắt buộc đổi mật khẩu mặc định hoặc yếu khi đăng nhập; vá các lỗ hổng bảo mật mức cao của thư viện, kiểm tra an toàn thư viện không còn cảnh báo</li>
+      </ul>
+      <p class="muted" style="font-size:12px;margin:6px 0 0;">Dung lượng 24,7 MB · SHA-256: <code style="word-break:break-all;">8cebeb774b83cafcdc0ed664a2e19671ac1f99ffb1290206f612062a8c650e6a</code></p>
+    </div>
+
+    <div style="margin-top:18px;">
+      <a href="download.php?p=qlcv" class="btn" style="background:var(--qlcv);">⬇️ Tải bản 1.1.0 mới nhất</a>
+    </div>
+  </div>
+</section>
+
 <section class="section">
   <div class="container">
     <div class="cta-band">
