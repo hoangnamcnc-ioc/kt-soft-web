@@ -614,6 +614,20 @@ $daDanhGia = !empty($_COOKIE['danhgia_qlbh-soft']);
         <li>Windows hiện hộp xanh "Windows protected your PC": bấm <b>More info</b> (Thông tin thêm), rồi bấm <b>Run anyway</b> (Vẫn chạy).</li>
         <li>Nếu phần mềm diệt virus chặn: chọn cho phép/ngoại lệ với file <code>QLBH-SOFT-Setup.exe</code> rồi chạy lại.</li>
       </ol>
+      <details style="margin-top:10px;">
+        <summary style="cursor:pointer;font-weight:600;">Windows Defender xóa hoặc cách ly file? Bấm để xem cách khôi phục</summary>
+        <ol style="margin:8px 0 0; padding-left:20px;">
+          <li>Mở <b>Windows Security</b> (Bảo mật Windows) → <b>Virus &amp; threat protection</b> → <b>Protection history</b> (Lịch sử bảo vệ).</li>
+          <li>Tìm mục nhắc đến <code>QLBH-SOFT-Setup.exe</code>, bấm vào, chọn <b>Actions</b> → <b>Restore</b> (hoặc <b>Allow on device</b>).</li>
+          <li>Nếu file đã biến mất khỏi thư mục Tải xuống, tải lại rồi làm bước trên trước khi chạy.</li>
+        </ol>
+      </details>
+      <details style="margin-top:8px;">
+        <summary style="cursor:pointer;font-weight:600;">Cách kiểm tra file tải về đúng bản của KT-SOFT (mã SHA-256)</summary>
+        <p style="margin:8px 0 4px;">Bấm chuột phải vào nút Start → <b>Terminal</b> (hoặc <b>PowerShell</b>) và gõ (đổi đường dẫn nếu file nằm chỗ khác):</p>
+        <pre style="background:#f1f5f9;padding:8px 10px;border-radius:6px;overflow:auto;margin:0;">Get-FileHash "$env:USERPROFILE\Downloads\QLBH-SOFT-Setup.exe" -Algorithm SHA256</pre>
+        <p style="margin:6px 0 0;">So dòng <b>Hash</b> hiện ra với mã SHA-256 ghi ngay dưới nút tải. Hai mã giống nhau hoàn toàn thì file đúng và nguyên vẹn.</p>
+      </details>
       <p style="margin:8px 0 0; font-size:13px; color:#666;">
         Chỉ tải bộ cài từ trang kt-soft.vn này. Nếu bạn muốn kiểm tra thêm, có thể gửi file lên
         virustotal.com để quét trước khi cài.
