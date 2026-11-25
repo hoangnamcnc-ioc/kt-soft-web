@@ -110,14 +110,58 @@ $daDanhGia = !empty($_COOKIE['danhgia_qlnh-soft']);
     </p>
     <div class="changelog-item" style="border-left:3px solid var(--qlnh, #be123c); padding-left:16px; margin-bottom:22px;">
       <div style="display:flex; align-items:baseline; gap:10px; flex-wrap:wrap;">
-        <h3 style="margin:0;">Phiên bản 1.8.1 <span style="font-size:12px;font-weight:700;color:var(--qlnh);background:var(--qlnh-bg);padding:2px 8px;border-radius:10px;vertical-align:middle;">Mới nhất</span></h3>
-        <span class="muted" style="font-size:13px;">18/11/2026</span>
+        <h3 style="margin:0;">Phiên bản 1.9.4 <span style="font-size:12px;font-weight:700;color:var(--qlnh);background:var(--qlnh-bg);padding:2px 8px;border-radius:10px;vertical-align:middle;">Mới nhất</span></h3>
+        <span class="muted" style="font-size:13px;">25/11/2026</span>
       </div>
+      <p style="font-weight:600; margin:8px 0 4px;">Quyết toán TNCN theo mẫu mới, thêm mẫu thông báo doanh thu vào thư viện</p>
+      <ul class="feature-list" style="--card-accent: var(--qlnh);">
+        <li>Tờ khai quyết toán 02/CNKD-TNCN-QTT lập theo mẫu của Thông tư 18/2026/TT-BTC: phần đầu và phần D (đề nghị xử lý khoản nộp thừa)</li>
+        <li>Thư viện mẫu có thêm bản PDF mẫu 01/TKN-CNKD (Thông tư 89/2026/TT-BTC)</li>
+      </ul>
+    </div>
+
+    <details class="changelog-item" style="border-left:3px solid var(--qlnh, #be123c); padding-left:16px; margin-bottom:22px;">
+      <summary><strong>Phiên bản 1.9.3</strong> <span class="muted" style="font-size:13px;">· 25/11/2026</span></summary>
+      <p style="font-weight:600; margin:8px 0 4px;">Thư viện mẫu trắng</p>
+      <ul class="feature-list" style="--card-accent: var(--qlnh);">
+        <li>Thư viện 31 file mẫu trắng dạng Word ngay trong trang Kê khai thuế: tải về, điền và in</li>
+      </ul>
+    </details>
+
+    <details class="changelog-item" style="border-left:3px solid var(--qlnh, #be123c); padding-left:16px; margin-bottom:22px;">
+      <summary><strong>Phiên bản 1.9.2</strong> <span class="muted" style="font-size:13px;">· 25/11/2026</span></summary>
+      <p style="font-weight:600; margin:8px 0 4px;">Bảng cân đối giản lược, hướng dẫn lưu trữ sổ</p>
+      <ul class="feature-list" style="--card-accent: var(--qlnh);">
+        <li>Bảng cân đối giản lược; hướng dẫn lưu trữ sổ sách 5 năm</li>
+      </ul>
+    </details>
+
+    <details class="changelog-item" style="border-left:3px solid var(--qlnh, #be123c); padding-left:16px; margin-bottom:22px;">
+      <summary><strong>Phiên bản 1.9.1</strong> <span class="muted" style="font-size:13px;">· 25/11/2026</span></summary>
+      <p style="font-weight:600; margin:8px 0 4px;">Đối chiếu sổ theo mẫu Thông tư 152/2025/TT-BTC</p>
+      <ul class="feature-list" style="--card-accent: var(--qlnh);">
+        <li>Các sổ S2d, S2a/S2b, S2c, S2e, S3a đối chiếu lại cột, khối ký tên và căn cứ ban hành theo mẫu của Thông tư 152/2025/TT-BTC</li>
+        <li>Trang Kê khai thuế có mục Căn cứ pháp lý (Nghị định 68/2026, Nghị định 141/2026, Luật 09/2026/QH16, Luật Thuế TNCN 109/2025, Phụ lục I Thông tư 69/2025)</li>
+      </ul>
+    </details>
+
+    <details class="changelog-item" style="border-left:3px solid var(--qlnh, #be123c); padding-left:16px; margin-bottom:22px;">
+      <summary><strong>Phiên bản 1.9.0</strong> <span class="muted" style="font-size:13px;">· 23/11/2026</span></summary>
+      <p style="font-weight:600; margin:8px 0 4px;">Trang Kê khai thuế cho hộ kinh doanh</p>
+      <ul class="feature-list" style="--card-accent: var(--qlnh);">
+        <li>Trang Kê khai thuế mới: lịch hạn nộp, danh sách sẵn sàng kê khai, tổng hợp thuế theo quý, đối chiếu thông báo thuế, dự báo ngưỡng doanh thu</li>
+        <li>Giảm 30% thuế TNCN theo Nghị quyết 43/2026/QH16 (Nghị định 398/2026), sàn giao hàng</li>
+        <li>Tính thuế theo Nghị định 68/2026</li>
+      </ul>
+    </details>
+
+    <details class="changelog-item" style="border-left:3px solid var(--qlnh, #be123c); padding-left:16px; margin-bottom:22px;">
+      <summary><strong>Phiên bản 1.8.1</strong> <span class="muted" style="font-size:13px;">· 18/11/2026</span></summary>
       <p style="font-weight:600; margin:8px 0 4px;">Bảng kê hàng hóa mua vào theo mẫu mới</p>
       <ul class="feature-list" style="--card-accent: var(--qlnh);">
         <li>Mẫu 01/BK-HTK lập theo đúng mẫu của Thông tư 18/2026/TT-BTC: các cột [03] đến [07], phần I và II, dòng tổng cộng</li>
       </ul>
-    </div>
+    </details>
 
     <details class="changelog-item" style="border-left:3px solid var(--qlnh, #be123c); padding-left:16px; margin-bottom:22px;">
       <summary><strong>Phiên bản 1.8.0</strong> <span class="muted" style="font-size:13px;">· 18/11/2026</span></summary>
@@ -249,7 +293,7 @@ $daDanhGia = !empty($_COOKIE['danhgia_qlnh-soft']);
       </p>
     </div>
     <div class="cta-row">
-      <a href="download.php?p=qlnh-soft" class="btn">⬇️ Tải bản 1.8.1 mới nhất</a>
+      <a href="download.php?p=qlnh-soft" class="btn">⬇️ Tải bản 1.9.4 mới nhất</a>
     </div>
   </div>
 </section>

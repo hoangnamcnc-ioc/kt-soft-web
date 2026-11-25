@@ -90,7 +90,7 @@ require_once __DIR__ . '/inc_header.php';
           Sơ đồ bàn theo khu, phòng VIP, đặt bàn có tiền cọc, ra món theo lượt, màn hình bếp và bar,
           kho nguyên liệu, khách quen — cho một nhà hàng hoặc cả chuỗi chi nhánh.
         </p>
-        <div class="status"><b>Bản 1.8.1</b> cho Windows</div>
+        <div class="status"><b>Bản 1.9.4</b> cho Windows</div>
         <a href="san-pham-qlnh-soft.php" class="card-link">Xem chi tiết →</a>
       </div>
 
