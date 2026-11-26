@@ -120,9 +120,22 @@ $daDanhGia = !empty($_COOKIE['danhgia_qlcf-soft']);
 
     <div class="changelog-item" style="border-left:3px solid var(--qlcf, #9a3412); padding-left:16px; margin-bottom:22px;">
       <div style="display:flex; align-items:baseline; gap:10px; flex-wrap:wrap;">
-        <h3 style="margin:0;">Phiên bản 0.4.4 <span style="font-size:12px;font-weight:700;color:var(--qlcf);background:var(--qlcf-bg);padding:2px 8px;border-radius:10px;vertical-align:middle;">Mới nhất</span></h3>
-        <span class="muted" style="font-size:13px;">16/11/2026</span>
+        <h3 style="margin:0;">Phiên bản 0.4.5 <span style="font-size:12px;font-weight:700;color:var(--qlcf);background:var(--qlcf-bg);padding:2px 8px;border-radius:10px;vertical-align:middle;">Mới nhất</span></h3>
+        <span class="muted" style="font-size:13px;">25/11/2026</span>
       </div>
+      <p style="font-weight:600; margin:8px 0 4px;">Kê khai thuế đầy đủ hơn, mẫu sổ đối chiếu theo văn bản</p>
+      <ul class="feature-list" style="--card-accent: var(--qlcf);">
+        <li>Menu Thuế mới với sơ đồ nghiệp vụ 5 bước: xem hạn nộp, kiểm tra sẵn sàng, tổng hợp số liệu, số liệu để kê khai, đối chiếu và lưu hồ sơ</li>
+        <li>Lịch nghĩa vụ thuế: các hạn khai, nộp theo doanh thu, đánh dấu đã nộp, cảnh báo khi gần hoặc vượt các mốc 1 tỷ, 3 tỷ, 50 tỷ và hạn đăng ký hoá đơn điện tử</li>
+        <li>Tờ khai và mẫu biểu điền sẵn từ sổ sách (xem, in, tải Excel): 01/CNKD, 02/CNKD-TNCN-QTT, 01/TKN-CNKD, giảm 30% thuế TNCN (Nghị định 398/2026), bảng kê thu mua không hoá đơn, định mức nguyên liệu, thông báo địa điểm kinh doanh, số tài khoản, bảng kê tồn kho, máy móc. Đây là bản đối chiếu để nhập vào ứng dụng kê khai của cơ quan thuế, không phải bản nộp</li>
+        <li>Đối chiếu số thuế cơ quan thuế thông báo từng quý với sổ; dự báo ngày chạm ngưỡng và so sánh hai cách tính thuế TNCN</li>
+        <li>Sổ kế toán đối chiếu với Thông tư 152/2025: bố cục sổ S2a, tên các khoản chi ở S2c và phần ký đúng mẫu</li>
+      </ul>
+    </div>
+
+    <details class="changelog-item" style="border-left:3px solid #cbd5e1; padding-left:16px; margin-bottom:22px;">
+      <summary><strong>Phiên bản 0.4.4</strong> <span class="muted" style="font-size:13px;">16/11/2026</span></summary>
+      <div class="changelog-body">
       <p style="font-weight:600; margin:8px 0 4px;">Sổ sách và thuế hộ kinh doanh, giảm giá an toàn hơn</p>
       <ul class="feature-list" style="--card-accent: var(--qlcf);">
         <li>Sổ sách &amp; thuế: dựng tự động 7 sổ kế toán hộ kinh doanh (S1a, S2a, S2b, S2c, S2d, S2e, S3a) từ bán hàng, nhập hàng, kho và sổ quỹ; xuất Excel, in sổ; tổng hợp thuế GTGT, TNCN ước tính theo quý; chi phí chuyển khoản và chi phí định kỳ; hồ sơ thuế của hộ</li>
@@ -134,7 +147,8 @@ $daDanhGia = !empty($_COOKIE['danhgia_qlcf-soft']);
         <li>Thông báo trong ngày hiện ở đầu màn hình nhân viên; tìm nhanh bằng Ctrl+K (chức năng, khách, đơn, nhà cung cấp, nguyên liệu)</li>
         <li>Gộp hồ sơ khách hàng, nhà cung cấp bị nhập trùng; chặn trùng mã số thuế nhà cung cấp</li>
       </ul>
-    </div>
+      </div>
+    </details>
 
     <details class="changelog-item" style="border-left:3px solid #cbd5e1; padding-left:16px; margin-bottom:22px;">
       <summary><strong>Phiên bản 0.4.3</strong> <span class="muted" style="font-size:13px;">29/10/2026</span></summary>
@@ -279,7 +293,7 @@ $daDanhGia = !empty($_COOKIE['danhgia_qlcf-soft']);
       </p>
     </div>
     <div class="cta-row">
-      <a href="download.php?p=qlcf-soft" class="btn">⬇️ Tải bản 0.2.0 mới nhất</a>
+      <a href="download.php?p=qlcf-soft" class="btn">⬇️ Tải bản 0.4.5 mới nhất</a>
     </div>
   </div>
 </section>
