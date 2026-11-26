@@ -196,8 +196,12 @@ img { max-width: 100%; display: block; }
 .product-detail h2 { font-size: 28px; font-weight: 800; }
 .product-detail p.desc { color: var(--muted); font-size: 16px; margin-top: 12px; }
 .feature-list { list-style: none; margin: 24px 0 0; padding: 0; display: grid; gap: 11px; }
-.feature-list li { display: flex; gap: 10px; font-size: 14.5px; color: var(--ink-soft); }
-.feature-list li::before { content: "✓"; color: var(--card-accent); font-weight: 700; flex-shrink: 0; }
+.feature-list li { position: relative; padding-left: 26px; font-size: 14.5px; color: var(--ink-soft); }
+.feature-list li::before { content: "✓"; position: absolute; left: 0; top: 0; color: var(--card-accent); font-weight: 700; }
+ol.feature-list { list-style: decimal; padding-left: 22px; }
+ol.feature-list li { padding-left: 6px; }
+ol.feature-list li::before { content: none; }
+ol.feature-list li::marker { color: var(--card-accent, var(--brand)); font-weight: 700; }
 .product-detail .cta-row { margin-top: 26px; display: flex; gap: 12px; flex-wrap: wrap; }
 .mock {
   background: var(--card-bg); border: 1px solid var(--border); border-radius: 16px;
