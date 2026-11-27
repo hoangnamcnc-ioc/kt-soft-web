@@ -120,9 +120,23 @@ $daDanhGia = !empty($_COOKIE['danhgia_qlcf-soft']);
 
     <div class="changelog-item" style="border-left:3px solid var(--qlcf, #9a3412); padding-left:16px; margin-bottom:22px;">
       <div style="display:flex; align-items:baseline; gap:10px; flex-wrap:wrap;">
-        <h3 style="margin:0;">Phiên bản 0.4.5 <span style="font-size:12px;font-weight:700;color:var(--qlcf);background:var(--qlcf-bg);padding:2px 8px;border-radius:10px;vertical-align:middle;">Mới nhất</span></h3>
-        <span class="muted" style="font-size:13px;">25/11/2026</span>
+        <h3 style="margin:0;">Phiên bản 0.4.6 <span style="font-size:12px;font-weight:700;color:var(--qlcf);background:var(--qlcf-bg);padding:2px 8px;border-radius:10px;vertical-align:middle;">Mới nhất</span></h3>
+        <span class="muted" style="font-size:13px;">27/11/2026</span>
       </div>
+      <p style="font-weight:600; margin:8px 0 4px;">Sửa số liệu sổ sách thuế — nên cập nhật và xem lại sổ trước khi kê khai</p>
+      <ul class="feature-list" style="--card-accent: var(--qlcf);">
+        <li>Sổ tiền đủ khoản hơn: trả nhà cung cấp, mua tài sản, nộp thuế, nộp và rút tiền ngân hàng; có số dư đầu kỳ và số chứng từ</li>
+        <li>Chi phí tính đúng hơn: nguyên liệu theo lượng xuất dùng; không tính tiền nộp ngân hàng, chủ rút tiền, tiền phạt; loại khoản tiền mặt từ 5 triệu đồng</li>
+        <li>Sổ kho theo ngày chứng từ, tồn các kỳ nối nhau</li>
+        <li>Khoá sổ chặn cả huỷ đơn đã thu và huỷ, ghi lùi phiếu nhập, xuất trong kỳ đã khoá</li>
+        <li>In phiếu thu, phiếu chi, phiếu nhập kho, phiếu xuất kho</li>
+        <li>Sổ của bản 0.4.4 và 0.4.5 có thể sai số: sau khi cập nhật hãy xem lại các sổ đã in</li>
+      </ul>
+    </div>
+
+    <details class="changelog-item" style="border-left:3px solid #cbd5e1; padding-left:16px; margin-bottom:22px;">
+      <summary><strong>Phiên bản 0.4.5</strong> <span class="muted" style="font-size:13px;">25/11/2026</span></summary>
+      <div class="changelog-body">
       <p style="font-weight:600; margin:8px 0 4px;">Kê khai thuế đầy đủ hơn, mẫu sổ đối chiếu theo văn bản</p>
       <ul class="feature-list" style="--card-accent: var(--qlcf);">
         <li>Menu Thuế mới với sơ đồ nghiệp vụ 5 bước: xem hạn nộp, kiểm tra sẵn sàng, tổng hợp số liệu, số liệu để kê khai, đối chiếu và lưu hồ sơ</li>
@@ -131,7 +145,8 @@ $daDanhGia = !empty($_COOKIE['danhgia_qlcf-soft']);
         <li>Đối chiếu số thuế cơ quan thuế thông báo từng quý với sổ; dự báo ngày chạm ngưỡng và so sánh hai cách tính thuế TNCN</li>
         <li>Sổ kế toán đối chiếu với Thông tư 152/2025: bố cục sổ S2a, tên các khoản chi ở S2c và phần ký đúng mẫu</li>
       </ul>
-    </div>
+      </div>
+    </details>
 
     <details class="changelog-item" style="border-left:3px solid #cbd5e1; padding-left:16px; margin-bottom:22px;">
       <summary><strong>Phiên bản 0.4.4</strong> <span class="muted" style="font-size:13px;">16/11/2026</span></summary>
