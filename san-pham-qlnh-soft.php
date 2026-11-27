@@ -110,15 +110,38 @@ $daDanhGia = !empty($_COOKIE['danhgia_qlnh-soft']);
     </p>
     <div class="changelog-item" style="border-left:3px solid var(--qlnh, #be123c); padding-left:16px; margin-bottom:22px;">
       <div style="display:flex; align-items:baseline; gap:10px; flex-wrap:wrap;">
-        <h3 style="margin:0;">Phiên bản 1.9.4 <span style="font-size:12px;font-weight:700;color:var(--qlnh);background:var(--qlnh-bg);padding:2px 8px;border-radius:10px;vertical-align:middle;">Mới nhất</span></h3>
-        <span class="muted" style="font-size:13px;">25/11/2026</span>
+        <h3 style="margin:0;">Phiên bản 1.11.0 <span style="font-size:12px;font-weight:700;color:var(--qlnh);background:var(--qlnh-bg);padding:2px 8px;border-radius:10px;vertical-align:middle;">Mới nhất</span></h3>
+        <span class="muted" style="font-size:13px;">27/11/2026</span>
       </div>
+      <p style="font-weight:600; margin:8px 0 4px;">Tờ khai 05/KK-TNCN, in phiếu thu chi nhập xuất, tài sản và dụng cụ</p>
+      <ul class="feature-list" style="--card-accent: var(--qlnh);">
+        <li>Tờ khai 05/KK-TNCN (Thông tư 89/2026/TT-BTC) cho thuế thu nhập cá nhân của người lao động</li>
+        <li>In phiếu thu, phiếu chi, phiếu nhập kho, phiếu xuất kho; số tiền ghi bằng chữ</li>
+        <li>Khấu hao tài sản mới tính theo số ngày; tài sản dưới 30 triệu đồng phải xác nhận</li>
+        <li>Tùy chọn không trừ chi phí thiếu số chứng từ; ghi xuất dùng dụng cụ</li>
+      </ul>
+    </div>
+
+    <details class="changelog-item" style="border-left:3px solid var(--qlnh, #be123c); padding-left:16px; margin-bottom:22px;">
+      <summary><strong>Phiên bản 1.10.0</strong> <span class="muted" style="font-size:13px;">· 27/11/2026</span></summary>
+      <p style="font-weight:600; margin:8px 0 4px;">Sửa số liệu sổ sách kế toán</p>
+      <ul class="feature-list" style="--card-accent: var(--qlnh);">
+        <li>Sổ tiền ghi đủ và đúng ngày: khách trả nợ, trả nhà cung cấp, chi phí tiền mặt, nộp thuế, đơn qua sàn, hoàn cọc, chuyển tiền nội bộ</li>
+        <li>Chi phí nguyên liệu tính theo lượng xuất dùng, giá bình quân tháng</li>
+        <li>Không trừ khoản chi tiền mặt từ 5 triệu đồng và lương chủ hộ; bổ sung doanh thu khác</li>
+        <li>Bỏ lệ phí môn bài; hóa đơn in không tách thuế; khóa sổ chặn cả hủy thu chi và hủy phiếu hủy hàng</li>
+        <li>Số liệu sổ lập bằng bản cũ có thể khác: sau khi cập nhật hãy xem lại các sổ đã in trước khi kê khai</li>
+      </ul>
+    </details>
+
+    <details class="changelog-item" style="border-left:3px solid var(--qlnh, #be123c); padding-left:16px; margin-bottom:22px;">
+      <summary><strong>Phiên bản 1.9.4</strong> <span class="muted" style="font-size:13px;">· 25/11/2026</span></summary>
       <p style="font-weight:600; margin:8px 0 4px;">Quyết toán TNCN theo mẫu mới, thêm mẫu thông báo doanh thu vào thư viện</p>
       <ul class="feature-list" style="--card-accent: var(--qlnh);">
         <li>Tờ khai quyết toán 02/CNKD-TNCN-QTT lập theo mẫu của Thông tư 18/2026/TT-BTC: phần đầu và phần D (đề nghị xử lý khoản nộp thừa)</li>
         <li>Thư viện mẫu có thêm bản PDF mẫu 01/TKN-CNKD (Thông tư 89/2026/TT-BTC)</li>
       </ul>
-    </div>
+    </details>
 
     <details class="changelog-item" style="border-left:3px solid var(--qlnh, #be123c); padding-left:16px; margin-bottom:22px;">
       <summary><strong>Phiên bản 1.9.3</strong> <span class="muted" style="font-size:13px;">· 25/11/2026</span></summary>
@@ -293,7 +316,7 @@ $daDanhGia = !empty($_COOKIE['danhgia_qlnh-soft']);
       </p>
     </div>
     <div class="cta-row">
-      <a href="download.php?p=qlnh-soft" class="btn">⬇️ Tải bản 1.9.4 mới nhất</a>
+      <a href="download.php?p=qlnh-soft" class="btn">⬇️ Tải bản 1.11.0 mới nhất</a>
     </div>
   </div>
 </section>
