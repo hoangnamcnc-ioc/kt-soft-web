@@ -120,9 +120,44 @@ $daDanhGia = !empty($_COOKIE['danhgia_qlcf-soft']);
 
     <div class="changelog-item" style="border-left:3px solid var(--qlcf, #9a3412); padding-left:16px; margin-bottom:22px;">
       <div style="display:flex; align-items:baseline; gap:10px; flex-wrap:wrap;">
-        <h3 style="margin:0;">Phiên bản 0.4.6 <span style="font-size:12px;font-weight:700;color:var(--qlcf);background:var(--qlcf-bg);padding:2px 8px;border-radius:10px;vertical-align:middle;">Mới nhất</span></h3>
-        <span class="muted" style="font-size:13px;">27/11/2026</span>
+        <h3 style="margin:0;">Phiên bản 0.5.0 <span style="font-size:12px;font-weight:700;color:var(--qlcf);background:var(--qlcf-bg);padding:2px 8px;border-radius:10px;vertical-align:middle;">Mới nhất</span></h3>
+        <span class="muted" style="font-size:13px;">04/12/2026</span>
       </div>
+      <p style="font-weight:600; margin:8px 0 4px;">Kế toán đầy đủ hơn cho hộ kinh doanh</p>
+      <ul class="feature-list" style="--card-accent: var(--qlcf);">
+        <li>Nhóm thuế suất theo ngành nghề: bán đồ uống và bán hàng đóng gói có tỷ lệ thuế riêng, sổ S2a/S2b và tờ khai tính theo từng nhóm</li>
+        <li>Tách nhiều tài khoản ngân hàng, ví điện tử: sổ tiền S2e có một khối tiền gửi cho từng tài khoản</li>
+        <li>Bảo hiểm bắt buộc và thuế TNCN của nhân viên: bảng lương có cột bảo hiểm, thuế khấu trừ, thực lĩnh; chi phí nhân công gồm cả bảo hiểm hộ đóng thêm</li>
+        <li>Báo lỗi nhập liệu bằng tiếng Việt, hết tràn ngang trên điện thoại, kiểm tra số điện thoại khách; sửa lỗi mở nhầm phần mềm khác ở cổng 3000</li>
+      </ul>
+    </div>
+
+    <details class="changelog-item" style="border-left:3px solid #cbd5e1; padding-left:16px; margin-bottom:22px;">
+      <summary><strong>Phiên bản 0.4.8</strong> <span class="muted" style="font-size:13px;">02/12/2026</span></summary>
+      <div class="changelog-body">
+      <p style="font-weight:600; margin:8px 0 4px;">Dễ dùng hơn, bớt lỗi vặt</p>
+      <ul class="feature-list" style="--card-accent: var(--qlcf);">
+        <li>Nhập sai (ví dụ mật khẩu nhân viên quá ngắn) giờ báo bằng câu tiếng Việt rõ ràng, không còn hiện mã lỗi tiếng Anh</li>
+        <li>Trang Hệ thống &amp; sao lưu và trang chi tiết khách hàng không còn bị tràn ngang trên điện thoại</li>
+        <li>Số điện thoại khách chỉ nhận chữ số (8–15 số, có thể có +, dấu cách, chấm, gạch nối)</li>
+      </ul>
+      </div>
+    </details>
+
+    <details class="changelog-item" style="border-left:3px solid #cbd5e1; padding-left:16px; margin-bottom:22px;">
+      <summary><strong>Phiên bản 0.4.7</strong> <span class="muted" style="font-size:13px;">30/11/2026</span></summary>
+      <div class="changelog-body">
+      <p style="font-weight:600; margin:8px 0 4px;">Chạy được cùng phần mềm khác trên một máy</p>
+      <ul class="feature-list" style="--card-accent: var(--qlcf);">
+        <li>Sửa lỗi mở QLCF-SOFT lại hiện trang đăng nhập của phần mềm khác, không thấy trang thiết lập cửa hàng</li>
+        <li>Khi cổng 3000 đã có phần mềm khác dùng, QLCF-SOFT tự chuyển sang cổng 3001, 3002... và nhớ cho lần sau</li>
+      </ul>
+      </div>
+    </details>
+
+    <details class="changelog-item" style="border-left:3px solid #cbd5e1; padding-left:16px; margin-bottom:22px;">
+      <summary><strong>Phiên bản 0.4.6</strong> <span class="muted" style="font-size:13px;">27/11/2026</span></summary>
+      <div class="changelog-body">
       <p style="font-weight:600; margin:8px 0 4px;">Sửa số liệu sổ sách thuế — nên cập nhật và xem lại sổ trước khi kê khai</p>
       <ul class="feature-list" style="--card-accent: var(--qlcf);">
         <li>Sổ tiền đủ khoản hơn: trả nhà cung cấp, mua tài sản, nộp thuế, nộp và rút tiền ngân hàng; có số dư đầu kỳ và số chứng từ</li>
@@ -132,7 +167,8 @@ $daDanhGia = !empty($_COOKIE['danhgia_qlcf-soft']);
         <li>In phiếu thu, phiếu chi, phiếu nhập kho, phiếu xuất kho</li>
         <li>Sổ của bản 0.4.4 và 0.4.5 có thể sai số: sau khi cập nhật hãy xem lại các sổ đã in</li>
       </ul>
-    </div>
+      </div>
+    </details>
 
     <details class="changelog-item" style="border-left:3px solid #cbd5e1; padding-left:16px; margin-bottom:22px;">
       <summary><strong>Phiên bản 0.4.5</strong> <span class="muted" style="font-size:13px;">25/11/2026</span></summary>
