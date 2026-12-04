@@ -110,9 +110,78 @@ $daDanhGia = !empty($_COOKIE['danhgia_qlnh-soft']);
     </p>
     <div class="changelog-item" style="border-left:3px solid var(--qlnh, #be123c); padding-left:16px; margin-bottom:22px;">
       <div style="display:flex; align-items:baseline; gap:10px; flex-wrap:wrap;">
-        <h3 style="margin:0;">Phiên bản 1.11.0 <span style="font-size:12px;font-weight:700;color:var(--qlnh);background:var(--qlnh-bg);padding:2px 8px;border-radius:10px;vertical-align:middle;">Mới nhất</span></h3>
-        <span class="muted" style="font-size:13px;">27/11/2026</span>
+        <h3 style="margin:0;">Phiên bản 1.14.0 <span style="font-size:12px;font-weight:700;color:var(--qlnh);background:var(--qlnh-bg);padding:2px 8px;border-radius:10px;vertical-align:middle;">Mới nhất</span></h3>
+        <span class="muted" style="font-size:13px;">04/12/2026</span>
       </div>
+      <p style="font-weight:600; margin:8px 0 4px;">Chặn gọi món thiếu nguyên liệu, vật tư theo món, giá vốn bán thành phẩm, nhật ký dùng AI</p>
+      <ul class="feature-list" style="--card-accent: var(--qlnh);">
+        <li>Tùy chọn chặn gọi món khi thiếu nguyên liệu (công tắc ở Kho và công thức); mặc định vẫn chỉ cảnh báo</li>
+        <li>Vật tư đi kèm có thể nhân theo số món</li>
+        <li>Giá vốn bán thành phẩm trong sổ S2d tính lại theo giá bình quân tháng của nguyên liệu đầu vào</li>
+        <li>Nhật ký dùng trợ lý AI (không lưu nội dung câu hỏi), giới hạn 30 lượt mỗi giờ mỗi người không mất khi khởi động lại; chủ quán xem thống kê ở Cài đặt, Trợ lý AI</li>
+      </ul>
+    </div>
+
+    <details class="changelog-item" style="border-left:3px solid var(--qlnh, #be123c); padding-left:16px; margin-bottom:22px;">
+      <summary><strong>Phiên bản 1.13.1</strong> <span class="muted" style="font-size:13px;">· 04/12/2026</span></summary>
+      <p style="font-weight:600; margin:8px 0 4px;">Màn hình bếp ghi mẻ chế biến</p>
+      <ul class="feature-list" style="--card-accent: var(--qlnh);">
+        <li>Màn hình bếp có khung "Nên nấu hôm nay": bán thành phẩm sắp hết theo mức dùng dự báo, gợi ý số mẻ đủ cho hôm nay và ngày mai; cũng hiện trong Việc cần làm</li>
+        <li>Bếp ghi mẻ chế biến ngay trên màn hình bếp, không thấy giá vốn</li>
+      </ul>
+    </details>
+
+    <details class="changelog-item" style="border-left:3px solid var(--qlnh, #be123c); padding-left:16px; margin-bottom:22px;">
+      <summary><strong>Phiên bản 1.13.0</strong> <span class="muted" style="font-size:13px;">· 04/12/2026</span></summary>
+      <p style="font-weight:600; margin:8px 0 4px;">Chế biến bán thành phẩm, vật tư đi kèm đơn, cảnh báo hủy hàng</p>
+      <ul class="feature-list" style="--card-accent: var(--qlnh);">
+        <li>Chế biến bán thành phẩm: công thức sơ chế, ghi mẻ với sản lượng thực tế, giá vốn bình quân và hao hụt; nguyên liệu dùng chế biến chỉ chuyển giá trị, không tính vào chi phí</li>
+        <li>Vật tư đi kèm đơn (hộp, túi, ly...) tự trừ kho khi bán</li>
+        <li>Cảnh báo hủy hàng bất thường: so với doanh thu và nền 4 tuần, dồn vào một nguyên liệu, suất ăn và tặng, hao hụt chế biến</li>
+      </ul>
+    </details>
+
+    <details class="changelog-item" style="border-left:3px solid var(--qlnh, #be123c); padding-left:16px; margin-bottom:22px;">
+      <summary><strong>Phiên bản 1.12.1</strong> <span class="muted" style="font-size:13px;">· 03/12/2026</span></summary>
+      <p style="font-weight:600; margin:8px 0 4px;">Cảnh báo chi vượt két, điểm thưởng, loại chi phí</p>
+      <ul class="feature-list" style="--card-accent: var(--qlnh);">
+        <li>Chi tiền két vượt số đang có thì hỏi lại trước khi ghi (sổ quỹ, trả nợ nhà cung cấp, phiếu nhập)</li>
+        <li>Điểm thưởng chỉ cộng cho phần đã thu tiền; phần ghi nợ cộng khi khách trả nợ, hủy đơn thu hồi cả hai</li>
+        <li>Loại chi phí bắt buộc chọn, không còn mặc định "Nguyên vật liệu"; trang Hệ thống không còn tràn ngang trên điện thoại</li>
+      </ul>
+    </details>
+
+    <details class="changelog-item" style="border-left:3px solid var(--qlnh, #be123c); padding-left:16px; margin-bottom:22px;">
+      <summary><strong>Phiên bản 1.12.0</strong> <span class="muted" style="font-size:13px;">· 02/12/2026</span></summary>
+      <p style="font-weight:600; margin:8px 0 4px;">Phân khúc khách và trợ lý AI</p>
+      <ul class="feature-list" style="--card-accent: var(--qlnh);">
+        <li>Phân khúc khách theo mức mua gần đây, tần suất và chi tiêu (RFM) ngay ở trang Khách hàng</li>
+        <li>Trợ lý AI ở trang Tổng quan: hỏi đáp số liệu, soạn khuyến mãi, trả lời phản hồi của khách. AI chỉ nhận bản tóm tắt theo quyền người dùng, đã che số điện thoại, email, tên nhân viên</li>
+        <li>Chủ quán cài nhiều khóa AI xoay vòng, ưu tiên khóa miễn phí; khóa lỗi hoặc hết hạn mức tự nghỉ rồi thử lại; khóa được mã hóa khi lưu</li>
+      </ul>
+    </details>
+
+    <details class="changelog-item" style="border-left:3px solid var(--qlnh, #be123c); padding-left:16px; margin-bottom:22px;">
+      <summary><strong>Phiên bản 1.11.2</strong> <span class="muted" style="font-size:13px;">· 02/12/2026</span></summary>
+      <p style="font-weight:600; margin:8px 0 4px;">Sửa các điểm nhỏ sau kiểm thử</p>
+      <ul class="feature-list" style="--card-accent: var(--qlnh);">
+        <li>Màn bếp không còn giữ món của bàn đã thanh toán ở "Chờ phục vụ"</li>
+        <li>Hủy đơn ghi nợ mà khách đã trả thì báo ngay số tiền cần hoàn</li>
+        <li>Ô số điện thoại ở quầy tự xóa sau khi chọn khách; lỗi đặt bàn hiện ngay trong biểu mẫu</li>
+      </ul>
+    </details>
+
+    <details class="changelog-item" style="border-left:3px solid var(--qlnh, #be123c); padding-left:16px; margin-bottom:22px;">
+      <summary><strong>Phiên bản 1.11.1</strong> <span class="muted" style="font-size:13px;">· 01/12/2026</span></summary>
+      <p style="font-weight:600; margin:8px 0 4px;">Sửa lỗi tìm được khi kiểm thử thao tác</p>
+      <ul class="feature-list" style="--card-accent: var(--qlnh);">
+        <li>Thanh trạng thái ca cập nhật ngay khi mở hoặc đóng ca; trả nợ nhà cung cấp và thanh lý tài sản có nút Hủy chạy đúng</li>
+        <li>Thực đơn khách quét QR và tab Nhập hàng không còn tràn ngang trên điện thoại</li>
+      </ul>
+    </details>
+
+    <details class="changelog-item" style="border-left:3px solid var(--qlnh, #be123c); padding-left:16px; margin-bottom:22px;">
+      <summary><strong>Phiên bản 1.11.0</strong> <span class="muted" style="font-size:13px;">· 27/11/2026</span></summary>
       <p style="font-weight:600; margin:8px 0 4px;">Tờ khai 05/KK-TNCN, in phiếu thu chi nhập xuất, tài sản và dụng cụ</p>
       <ul class="feature-list" style="--card-accent: var(--qlnh);">
         <li>Tờ khai 05/KK-TNCN (Thông tư 89/2026/TT-BTC) cho thuế thu nhập cá nhân của người lao động</li>
@@ -120,7 +189,7 @@ $daDanhGia = !empty($_COOKIE['danhgia_qlnh-soft']);
         <li>Khấu hao tài sản mới tính theo số ngày; tài sản dưới 30 triệu đồng phải xác nhận</li>
         <li>Tùy chọn không trừ chi phí thiếu số chứng từ; ghi xuất dùng dụng cụ</li>
       </ul>
-    </div>
+    </details>
 
     <details class="changelog-item" style="border-left:3px solid var(--qlnh, #be123c); padding-left:16px; margin-bottom:22px;">
       <summary><strong>Phiên bản 1.10.0</strong> <span class="muted" style="font-size:13px;">· 27/11/2026</span></summary>
@@ -316,7 +385,7 @@ $daDanhGia = !empty($_COOKIE['danhgia_qlnh-soft']);
       </p>
     </div>
     <div class="cta-row">
-      <a href="download.php?p=qlnh-soft" class="btn">⬇️ Tải bản 1.11.0 mới nhất</a>
+      <a href="download.php?p=qlnh-soft" class="btn">⬇️ Tải bản 1.14.0 mới nhất</a>
     </div>
   </div>
 </section>
