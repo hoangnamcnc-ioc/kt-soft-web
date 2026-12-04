@@ -365,3 +365,22 @@ details.changelog-item[open] { margin-bottom:12px !important; }
 .card-shot-ph { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; background: linear-gradient(135deg, var(--qlcv-bg), #ede9fe); color: var(--qlcv); }
 .card-shot-ph span { font-size: 38px; }
 .card-shot-ph b { font-size: 14px; letter-spacing: .02em; }
+
+/* Lich su cap nhat gon: chi mo san vai ban moi nhat, ban cu gom theo thang */
+details.old-versions { margin:10px 0 22px; }
+details.old-versions > summary { cursor:pointer; list-style:none; display:inline-flex; align-items:center; gap:8px; padding:9px 16px; border:1px solid #cbd5e1; border-radius:999px; background:#fff; font-weight:600; font-size:.95rem; color:var(--brand, #1e3a8a); }
+details.old-versions > summary::-webkit-details-marker { display:none; }
+details.old-versions > summary::after { content:"▾"; font-size:.8rem; transition:transform .2s; }
+details.old-versions[open] > summary::after { transform:rotate(180deg); }
+details.old-versions > summary:hover { background:#f1f5f9; }
+.old-versions-body { margin-top:14px; display:flex; flex-direction:column; gap:6px; }
+details.month-group { border:1px solid #e2e8f0; border-radius:12px; background:#fff; padding:2px 14px; }
+details.month-group > summary { cursor:pointer; list-style:none; display:flex; align-items:center; gap:8px; padding:10px 0; font-weight:700; font-size:1rem; }
+details.month-group > summary::-webkit-details-marker { display:none; }
+details.month-group > summary::after { content:"▾"; margin-left:auto; color:#64748b; font-size:.85rem; transition:transform .2s; }
+details.month-group[open] > summary::after { transform:rotate(180deg); }
+details.month-group > summary .muted { font-weight:400; font-size:.85rem; }
+details.month-group[open] { padding-bottom:10px; }
+.patch-notes { margin:14px 0 4px; padding-top:10px; border-top:1px dashed #cbd5e1; }
+.patch-notes .patch-title { font-size:.85rem; font-weight:600; color:#64748b; margin:0 0 6px; }
+@media (prefers-color-scheme: dark) { details.old-versions > summary, details.month-group { background:transparent; } }

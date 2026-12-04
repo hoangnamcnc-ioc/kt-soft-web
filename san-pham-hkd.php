@@ -145,7 +145,6 @@ $hkdBg = '#f0fdfa';
         <li>Xuất Excel các mẫu tờ khai, bảng kê khớp với bản in</li>
       </ul>
     </div>
-
     <details class="changelog-item" style="border-left:3px solid <?= $hkd ?>; padding-left:16px; margin-bottom:22px;">
       <summary><strong>Cập nhật 17/11/2026</strong></summary>
       <p style="font-weight:600; margin:8px 0 4px;">Sơ đồ nghiệp vụ theo nhóm, an toàn đăng ký</p>
@@ -155,7 +154,6 @@ $hkdBg = '#f0fdfa';
         <li>Kiểm tra số liệu, đóng sổ kho và báo cáo tài chính chạy nhanh hơn; tự dọn các cửa hàng đăng ký rồi bỏ không dùng</li>
       </ul>
     </details>
-
     <details class="changelog-item" style="border-left:3px solid <?= $hkd ?>; padding-left:16px; margin-bottom:22px;">
       <summary><strong>Cập nhật 13/11/2026</strong></summary>
       <p style="font-weight:600; margin:8px 0 4px;">Quán cà phê, nhà hàng linh hoạt hơn</p>
@@ -164,124 +162,126 @@ $hkdBg = '#f0fdfa';
         <li>Nhập thực đơn, bàn và tuỳ chọn từ file Excel; quản lý quán có thêm cấu hình riêng trong phần thiết lập</li>
       </ul>
     </details>
-
-    <details class="changelog-item" style="border-left:3px solid <?= $hkd ?>; padding-left:16px; margin-bottom:22px;">
-      <summary><strong>Cập nhật 12/11/2026</strong></summary>
-      <p style="font-weight:600; margin:8px 0 4px;">Nhập Excel cho mọi nhóm dữ liệu, tiền đặt cọc, gộp trùng</p>
-      <ul class="feature-list" style="--card-accent: <?= $hkd ?>;">
-        <li>Nhập từ Excel cho hàng hóa, đối tác, chi phí, thu chi, tài sản, nhân viên, hợp đồng, chấm công, nghỉ phép, thực đơn quán...; file mẫu tải về nhập lại được nguyên vẹn</li>
-        <li>Tiền đặt cọc theo từng khách: nhận cọc, hoàn cọc, trừ vào phiếu bán; cọc không ghi tên khách dùng bù cho khách bất kỳ</li>
-        <li>Gộp khách hàng, nhà cung cấp trùng thành một; thu chi gắn được với đối tác</li>
-        <li>Nhật ký thao tác không còn lưu mật khẩu, mã bí mật; sao lưu Excel đủ dữ liệu nhân sự và quán</li>
-      </ul>
+    <details class="old-versions">
+      <summary>Xem các bản cũ hơn (11 bản)</summary>
+      <div class="old-versions-body">
+        <details class="month-group">
+          <summary>Tháng 11/2026 <span class="muted">· 8 bản</span></summary>
+        <details class="changelog-item" style="border-left:3px solid <?= $hkd ?>; padding-left:16px; margin-bottom:22px;">
+          <summary><strong>Cập nhật 12/11/2026</strong></summary>
+          <p style="font-weight:600; margin:8px 0 4px;">Nhập Excel cho mọi nhóm dữ liệu, tiền đặt cọc, gộp trùng</p>
+          <ul class="feature-list" style="--card-accent: <?= $hkd ?>;">
+            <li>Nhập từ Excel cho hàng hóa, đối tác, chi phí, thu chi, tài sản, nhân viên, hợp đồng, chấm công, nghỉ phép, thực đơn quán...; file mẫu tải về nhập lại được nguyên vẹn</li>
+            <li>Tiền đặt cọc theo từng khách: nhận cọc, hoàn cọc, trừ vào phiếu bán; cọc không ghi tên khách dùng bù cho khách bất kỳ</li>
+            <li>Gộp khách hàng, nhà cung cấp trùng thành một; thu chi gắn được với đối tác</li>
+            <li>Nhật ký thao tác không còn lưu mật khẩu, mã bí mật; sao lưu Excel đủ dữ liệu nhân sự và quán</li>
+          </ul>
+        </details>
+        <details class="changelog-item" style="border-left:3px solid <?= $hkd ?>; padding-left:16px; margin-bottom:22px;">
+          <summary><strong>Cập nhật 10/11/2026</strong></summary>
+          <p style="font-weight:600; margin:8px 0 4px;">Tờ khai điền sẵn, thư viện biểu mẫu, nhập nhanh bằng câu</p>
+          <ul class="feature-list" style="--card-accent: <?= $hkd ?>;">
+            <li>Bản điền sẵn Mẫu 01/CNKD (theo quý) và 02/CNKD-TNCN-QTT (quyết toán TNCN) từ số liệu đã ghi sổ</li>
+            <li>Thư viện biểu mẫu Word, Excel hay dùng của hộ kinh doanh: bảng kê, biên bản đối chiếu công nợ, biên bản kiểm kê hàng tồn kho, báo cáo cuối ca, bảng định mức nguyên liệu, cam kết nông sản tự sản xuất...</li>
+            <li>Nhập nhanh bằng câu tiếng Việt, ví dụ "chi 200k tiền điện", "bán 3 cà phê 25k": hiểu số tiền, ngày, hàng, khách, xem trước rồi mới ghi, chống ghi trùng; có một nút duy nhất ở thanh trên cùng</li>
+          </ul>
+        </details>
+        <details class="changelog-item" style="border-left:3px solid <?= $hkd ?>; padding-left:16px; margin-bottom:22px;">
+          <summary><strong>Cập nhật 09/11/2026</strong></summary>
+          <p style="font-weight:600; margin:8px 0 4px;">Bảng kê và sổ theo mẫu hộ kinh doanh</p>
+          <ul class="feature-list" style="--card-accent: <?= $hkd ?>;">
+            <li>Bảng kê theo mẫu cho hộ kinh doanh (bảng kê hàng hóa mua vào, bảng kê bán ra), bổ sung các trường theo yêu cầu tuân thủ ở phiếu mua, phiếu bán và xuất kho</li>
+            <li>Số tiền viết bằng chữ trên chứng từ in; thông tin tài khoản ngân hàng của quỹ</li>
+          </ul>
+        </details>
+        <details class="changelog-item" style="border-left:3px solid <?= $hkd ?>; padding-left:16px; margin-bottom:22px;">
+          <summary><strong>Cập nhật 06/11/2026</strong></summary>
+          <p style="font-weight:600; margin:8px 0 4px;">Chụp hóa đơn, đối chiếu ngân hàng thông minh, sửa số liệu hàng loạt</p>
+          <ul class="feature-list" style="--card-accent: <?= $hkd ?>;">
+            <li>Chụp ảnh hóa đơn: đọc chữ ngay trên trình duyệt, máy chủ tách thông tin và ghi chi phí kèm ảnh làm chứng từ</li>
+            <li>Quy tắc đối chiếu ngân hàng tự phân loại giao dịch; đối chiếu sao kê khớp với sổ</li>
+            <li>Kiểm tra số liệu có nút sửa hàng loạt các lỗi thường gặp; phát hiện chi tiêu cá nhân lẫn vào chi phí kinh doanh</li>
+            <li>Nhắc việc thuế qua email theo lịch, lịch thuế cập nhật</li>
+          </ul>
+        </details>
+        <details class="changelog-item" style="border-left:3px solid <?= $hkd ?>; padding-left:16px; margin-bottom:22px;">
+          <summary><strong>Cập nhật 05/11/2026</strong></summary>
+          <p style="font-weight:600; margin:8px 0 4px;">Hóa đơn điện tử, hóa đơn mua vào từ cổng thuế, xuất nhập Excel</p>
+          <ul class="feature-list" style="--card-accent: <?= $hkd ?>;">
+            <li>Khung kết nối phát hành hóa đơn điện tử qua nhà cung cấp (đã lập trình cho Viettel S-Invoice): phát hành từ sổ hóa đơn, theo dõi trạng thái, hủy; hóa đơn đã phát hành bị khóa sửa xóa. Đang chuẩn bị đưa vào dùng thật: cần đăng ký sử dụng hóa đơn điện tử với nhà cung cấp để có tài khoản kết nối</li>
+            <li>Khung lấy hóa đơn mua vào từ cổng Tổng cục Thuế qua dịch vụ trung gian để đối chiếu và lập phiếu mua (đang chuẩn bị đưa vào dùng thật)</li>
+            <li>Nút "Xuất Excel" trên các danh sách (thu chi, chi phí, tài sản, công nợ, kho, danh mục); file xuất ra nhập lại được; file mẫu nhập Excel cho hàng hóa, đối tác, bán, mua, chi phí, thu chi, tài sản, nhân viên</li>
+            <li>Quy đổi đơn vị tính: nhập theo thùng, kho và giá vốn tính theo đơn vị nhỏ (1 thùng = 24 lon), phiếu hiện lại đúng đơn vị đã nhập</li>
+            <li>Phiếu bán, phiếu mua, phiếu xuất kho in gọn hơn, gửi chứng từ qua email; sao lưu dữ liệu đầy đủ hơn</li>
+          </ul>
+        </details>
+        <details class="changelog-item" style="border-left:3px solid <?= $hkd ?>; padding-left:16px; margin-bottom:22px;">
+          <summary><strong>Cập nhật 04/11/2026</strong></summary>
+          <p style="font-weight:600; margin:8px 0 4px;">Quét mã bằng camera, kiểm tra chứng từ chặt hơn, cài thành ứng dụng</p>
+          <ul class="feature-list" style="--card-accent: <?= $hkd ?>;">
+            <li>Quét mã vạch, mã QR bằng camera điện thoại hoặc máy tính ngay ở ô chọn hàng, bán hàng nhanh, kiểm kê kho, phiếu mua, xuất hủy; quét liên tiếp nhiều mã</li>
+            <li>Cảnh báo đầu vào: trả nợ nhà cung cấp bằng tiền mặt từ 5 triệu, chia nhỏ khoản chi tiền mặt trong ngày, phiếu mua và chi phí còn thiếu chứng từ đính kèm</li>
+            <li>In phiếu nhập kho, phiếu xuất kho có nhà cung cấp, kho và chỗ ký; gửi chứng từ qua email</li>
+            <li>Các danh sách chi phí, thu chi, đặt hàng, tài sản, kho dùng chung nút "Thao tác" gọn hơn; thông báo lỗi nhập liệu bằng tiếng Việt</li>
+            <li>Nhân sự: tổng quan hợp đồng, sinh nhật, xét lương; thuế TNCN và chứng nhận khấu trừ thuế cho người lao động</li>
+            <li>Trang Cài ứng dụng cho máy tính, Android, iPhone/iPad; sơ đồ chức năng và hướng dẫn cập nhật theo menu mới</li>
+          </ul>
+        </details>
+        <details class="changelog-item" style="border-left:3px solid <?= $hkd ?>; padding-left:16px; margin-bottom:22px;">
+          <summary><strong>Cập nhật 03/11/2026</strong></summary>
+          <p style="font-weight:600; margin:8px 0 4px;">Quán cà phê, bán hàng nâng cao và hồ sơ nhân sự</p>
+          <ul class="feature-list" style="--card-accent: <?= $hkd ?>;">
+            <li>Quán cà phê, nhà hàng: sơ đồ bàn, mã QR khách tự gọi món, màn hình bếp và pha chế, đặt bàn, khách quen, lịch ca và checklist mở quán</li>
+            <li>Bảng giá theo nhóm khách, mã giảm giá, combo, khách thân thiết theo hạng và tích điểm, mã vạch và nhãn sản phẩm</li>
+            <li>Giao hàng và thu hộ COD, phiếu bảo hành theo số sê-ri, đọc hóa đơn điện tử PDF để lập phiếu mua</li>
+            <li>Hồ sơ nhân viên, khen thưởng kỷ luật, đánh giá, nghỉ việc; nhân viên xem phiếu lương của mình</li>
+            <li>Tìm nhanh, góp ý có phản hồi từ người vận hành, khấu hao tài sản gắn với nhà cung cấp</li>
+          </ul>
+        </details>
+        <details class="changelog-item" style="border-left:3px solid <?= $hkd ?>; padding-left:16px; margin-bottom:22px;">
+          <summary><strong>Cập nhật 02/11/2026</strong></summary>
+          <p style="font-weight:600; margin:8px 0 4px;">Chấm công, nghỉ phép, hợp đồng, bảo mật</p>
+          <ul class="feature-list" style="--card-accent: <?= $hkd ?>;">
+            <li>Chấm công, giờ làm thêm, ngày lễ, nghỉ phép và số ngày phép còn lại, hợp đồng lao động</li>
+            <li>Lương tính bảo hiểm, thuế TNCN và làm thêm giờ theo quy định; một tài khoản đăng nhập quản lý nhiều hộ kinh doanh</li>
+            <li>Bảo mật 2 lớp, nhắc việc qua email</li>
+          </ul>
+        </details>
+        </details>
+        <details class="month-group">
+          <summary>Tháng 10/2026 <span class="muted">· 3 bản</span></summary>
+        <details class="changelog-item" style="border-left:3px solid <?= $hkd ?>; padding-left:16px; margin-bottom:22px;">
+          <summary><strong>Cập nhật 29/10/2026</strong></summary>
+          <p style="font-weight:600; margin:8px 0 4px;">Báo giá, chi phí định kỳ, đóng sổ tháng</p>
+          <ul class="feature-list" style="--card-accent: <?= $hkd ?>;">
+            <li>Báo giá và đơn đặt hàng bán, đơn đặt hàng nhập; trả hàng, giảm giá điều chỉnh</li>
+            <li>Chi phí định kỳ tạo cả loạt mỗi tháng, danh sách việc cuối tháng, lưu chứng từ gốc</li>
+            <li>Hỏi nhanh bằng tiếng Việt về doanh thu, công nợ; dự báo doanh thu và phát hiện số liệu bất thường</li>
+          </ul>
+        </details>
+        <details class="changelog-item" style="border-left:3px solid <?= $hkd ?>; padding-left:16px; margin-bottom:22px;">
+          <summary><strong>Cập nhật 28/10/2026</strong></summary>
+          <p style="font-weight:600; margin:8px 0 4px;">Ngân hàng, công nợ và kiểm soát</p>
+          <ul class="feature-list" style="--card-accent: <?= $hkd ?>;">
+            <li>Nhận giao dịch ngân hàng tự động, kiểm kê quỹ tiền mặt, bù trừ công nợ</li>
+            <li>Kiểm tra sẵn sàng kê khai, dự báo ngưỡng 1 tỷ, 3 tỷ, 50 tỷ, hồ sơ gói sẵn cho cơ quan thuế</li>
+            <li>Phiếu đã hủy lưu lại bản gốc, xuất hủy hàng, gợi ý nhập hàng và cảnh báo tồn chậm, đăng ký sử dụng và gia hạn</li>
+          </ul>
+        </details>
+        <details class="changelog-item" style="border-left:3px solid <?= $hkd ?>; padding-left:16px; margin-bottom:22px;">
+          <summary><strong>Cập nhật 27/10/2026</strong></summary>
+          <p style="font-weight:600; margin:8px 0 4px;">Ra mắt Kế toán HKD</p>
+          <ul class="feature-list" style="--card-accent: <?= $hkd ?>;">
+            <li>Ghi sổ bán hàng, mua hàng, chi phí, thu chi tiền; sổ S2a, S2d, S2e, S3a và tổng hợp thuế theo quý</li>
+            <li>Kho nhiều nơi, kiểm kê, sản xuất và giá thành, công nợ phải thu phải trả, hóa đơn bán ra mua vào</li>
+            <li>Bảng lương, chi phí trả trước, doanh thu nhận trước, khấu hao tài sản cố định, khóa sổ, sao lưu, nhật ký thao tác</li>
+          </ul>
+        </details>
+        </details>
+      </div>
     </details>
 
-    <details class="changelog-item" style="border-left:3px solid <?= $hkd ?>; padding-left:16px; margin-bottom:22px;">
-      <summary><strong>Cập nhật 10/11/2026</strong></summary>
-      <p style="font-weight:600; margin:8px 0 4px;">Tờ khai điền sẵn, thư viện biểu mẫu, nhập nhanh bằng câu</p>
-      <ul class="feature-list" style="--card-accent: <?= $hkd ?>;">
-        <li>Bản điền sẵn Mẫu 01/CNKD (theo quý) và 02/CNKD-TNCN-QTT (quyết toán TNCN) từ số liệu đã ghi sổ</li>
-        <li>Thư viện biểu mẫu Word, Excel hay dùng của hộ kinh doanh: bảng kê, biên bản đối chiếu công nợ, biên bản kiểm kê hàng tồn kho, báo cáo cuối ca, bảng định mức nguyên liệu, cam kết nông sản tự sản xuất...</li>
-        <li>Nhập nhanh bằng câu tiếng Việt, ví dụ "chi 200k tiền điện", "bán 3 cà phê 25k": hiểu số tiền, ngày, hàng, khách, xem trước rồi mới ghi, chống ghi trùng; có một nút duy nhất ở thanh trên cùng</li>
-      </ul>
-    </details>
 
-    <details class="changelog-item" style="border-left:3px solid <?= $hkd ?>; padding-left:16px; margin-bottom:22px;">
-      <summary><strong>Cập nhật 09/11/2026</strong></summary>
-      <p style="font-weight:600; margin:8px 0 4px;">Bảng kê và sổ theo mẫu hộ kinh doanh</p>
-      <ul class="feature-list" style="--card-accent: <?= $hkd ?>;">
-        <li>Bảng kê theo mẫu cho hộ kinh doanh (bảng kê hàng hóa mua vào, bảng kê bán ra), bổ sung các trường theo yêu cầu tuân thủ ở phiếu mua, phiếu bán và xuất kho</li>
-        <li>Số tiền viết bằng chữ trên chứng từ in; thông tin tài khoản ngân hàng của quỹ</li>
-      </ul>
-    </details>
-
-    <details class="changelog-item" style="border-left:3px solid <?= $hkd ?>; padding-left:16px; margin-bottom:22px;">
-      <summary><strong>Cập nhật 06/11/2026</strong></summary>
-      <p style="font-weight:600; margin:8px 0 4px;">Chụp hóa đơn, đối chiếu ngân hàng thông minh, sửa số liệu hàng loạt</p>
-      <ul class="feature-list" style="--card-accent: <?= $hkd ?>;">
-        <li>Chụp ảnh hóa đơn: đọc chữ ngay trên trình duyệt, máy chủ tách thông tin và ghi chi phí kèm ảnh làm chứng từ</li>
-        <li>Quy tắc đối chiếu ngân hàng tự phân loại giao dịch; đối chiếu sao kê khớp với sổ</li>
-        <li>Kiểm tra số liệu có nút sửa hàng loạt các lỗi thường gặp; phát hiện chi tiêu cá nhân lẫn vào chi phí kinh doanh</li>
-        <li>Nhắc việc thuế qua email theo lịch, lịch thuế cập nhật</li>
-      </ul>
-    </details>
-
-    <details class="changelog-item" style="border-left:3px solid <?= $hkd ?>; padding-left:16px; margin-bottom:22px;">
-      <summary><strong>Cập nhật 05/11/2026</strong></summary>
-      <p style="font-weight:600; margin:8px 0 4px;">Hóa đơn điện tử, hóa đơn mua vào từ cổng thuế, xuất nhập Excel</p>
-      <ul class="feature-list" style="--card-accent: <?= $hkd ?>;">
-        <li>Khung kết nối phát hành hóa đơn điện tử qua nhà cung cấp (đã lập trình cho Viettel S-Invoice): phát hành từ sổ hóa đơn, theo dõi trạng thái, hủy; hóa đơn đã phát hành bị khóa sửa xóa. Đang chuẩn bị đưa vào dùng thật: cần đăng ký sử dụng hóa đơn điện tử với nhà cung cấp để có tài khoản kết nối</li>
-        <li>Khung lấy hóa đơn mua vào từ cổng Tổng cục Thuế qua dịch vụ trung gian để đối chiếu và lập phiếu mua (đang chuẩn bị đưa vào dùng thật)</li>
-        <li>Nút "Xuất Excel" trên các danh sách (thu chi, chi phí, tài sản, công nợ, kho, danh mục); file xuất ra nhập lại được; file mẫu nhập Excel cho hàng hóa, đối tác, bán, mua, chi phí, thu chi, tài sản, nhân viên</li>
-        <li>Quy đổi đơn vị tính: nhập theo thùng, kho và giá vốn tính theo đơn vị nhỏ (1 thùng = 24 lon), phiếu hiện lại đúng đơn vị đã nhập</li>
-        <li>Phiếu bán, phiếu mua, phiếu xuất kho in gọn hơn, gửi chứng từ qua email; sao lưu dữ liệu đầy đủ hơn</li>
-      </ul>
-    </details>
-
-    <details class="changelog-item" style="border-left:3px solid <?= $hkd ?>; padding-left:16px; margin-bottom:22px;">
-      <summary><strong>Cập nhật 04/11/2026</strong></summary>
-      <p style="font-weight:600; margin:8px 0 4px;">Quét mã bằng camera, kiểm tra chứng từ chặt hơn, cài thành ứng dụng</p>
-      <ul class="feature-list" style="--card-accent: <?= $hkd ?>;">
-        <li>Quét mã vạch, mã QR bằng camera điện thoại hoặc máy tính ngay ở ô chọn hàng, bán hàng nhanh, kiểm kê kho, phiếu mua, xuất hủy; quét liên tiếp nhiều mã</li>
-        <li>Cảnh báo đầu vào: trả nợ nhà cung cấp bằng tiền mặt từ 5 triệu, chia nhỏ khoản chi tiền mặt trong ngày, phiếu mua và chi phí còn thiếu chứng từ đính kèm</li>
-        <li>In phiếu nhập kho, phiếu xuất kho có nhà cung cấp, kho và chỗ ký; gửi chứng từ qua email</li>
-        <li>Các danh sách chi phí, thu chi, đặt hàng, tài sản, kho dùng chung nút "Thao tác" gọn hơn; thông báo lỗi nhập liệu bằng tiếng Việt</li>
-        <li>Nhân sự: tổng quan hợp đồng, sinh nhật, xét lương; thuế TNCN và chứng nhận khấu trừ thuế cho người lao động</li>
-        <li>Trang Cài ứng dụng cho máy tính, Android, iPhone/iPad; sơ đồ chức năng và hướng dẫn cập nhật theo menu mới</li>
-      </ul>
-    </details>
-
-    <details class="changelog-item" style="border-left:3px solid <?= $hkd ?>; padding-left:16px; margin-bottom:22px;">
-      <summary><strong>Cập nhật 03/11/2026</strong></summary>
-      <p style="font-weight:600; margin:8px 0 4px;">Quán cà phê, bán hàng nâng cao và hồ sơ nhân sự</p>
-      <ul class="feature-list" style="--card-accent: <?= $hkd ?>;">
-        <li>Quán cà phê, nhà hàng: sơ đồ bàn, mã QR khách tự gọi món, màn hình bếp và pha chế, đặt bàn, khách quen, lịch ca và checklist mở quán</li>
-        <li>Bảng giá theo nhóm khách, mã giảm giá, combo, khách thân thiết theo hạng và tích điểm, mã vạch và nhãn sản phẩm</li>
-        <li>Giao hàng và thu hộ COD, phiếu bảo hành theo số sê-ri, đọc hóa đơn điện tử PDF để lập phiếu mua</li>
-        <li>Hồ sơ nhân viên, khen thưởng kỷ luật, đánh giá, nghỉ việc; nhân viên xem phiếu lương của mình</li>
-        <li>Tìm nhanh, góp ý có phản hồi từ người vận hành, khấu hao tài sản gắn với nhà cung cấp</li>
-      </ul>
-    </details>
-
-    <details class="changelog-item" style="border-left:3px solid <?= $hkd ?>; padding-left:16px; margin-bottom:22px;">
-      <summary><strong>Cập nhật 02/11/2026</strong></summary>
-      <p style="font-weight:600; margin:8px 0 4px;">Chấm công, nghỉ phép, hợp đồng, bảo mật</p>
-      <ul class="feature-list" style="--card-accent: <?= $hkd ?>;">
-        <li>Chấm công, giờ làm thêm, ngày lễ, nghỉ phép và số ngày phép còn lại, hợp đồng lao động</li>
-        <li>Lương tính bảo hiểm, thuế TNCN và làm thêm giờ theo quy định; một tài khoản đăng nhập quản lý nhiều hộ kinh doanh</li>
-        <li>Bảo mật 2 lớp, nhắc việc qua email</li>
-      </ul>
-    </details>
-
-    <details class="changelog-item" style="border-left:3px solid <?= $hkd ?>; padding-left:16px; margin-bottom:22px;">
-      <summary><strong>Cập nhật 29/10/2026</strong></summary>
-      <p style="font-weight:600; margin:8px 0 4px;">Báo giá, chi phí định kỳ, đóng sổ tháng</p>
-      <ul class="feature-list" style="--card-accent: <?= $hkd ?>;">
-        <li>Báo giá và đơn đặt hàng bán, đơn đặt hàng nhập; trả hàng, giảm giá điều chỉnh</li>
-        <li>Chi phí định kỳ tạo cả loạt mỗi tháng, danh sách việc cuối tháng, lưu chứng từ gốc</li>
-        <li>Hỏi nhanh bằng tiếng Việt về doanh thu, công nợ; dự báo doanh thu và phát hiện số liệu bất thường</li>
-      </ul>
-    </details>
-
-    <details class="changelog-item" style="border-left:3px solid <?= $hkd ?>; padding-left:16px; margin-bottom:22px;">
-      <summary><strong>Cập nhật 28/10/2026</strong></summary>
-      <p style="font-weight:600; margin:8px 0 4px;">Ngân hàng, công nợ và kiểm soát</p>
-      <ul class="feature-list" style="--card-accent: <?= $hkd ?>;">
-        <li>Nhận giao dịch ngân hàng tự động, kiểm kê quỹ tiền mặt, bù trừ công nợ</li>
-        <li>Kiểm tra sẵn sàng kê khai, dự báo ngưỡng 1 tỷ, 3 tỷ, 50 tỷ, hồ sơ gói sẵn cho cơ quan thuế</li>
-        <li>Phiếu đã hủy lưu lại bản gốc, xuất hủy hàng, gợi ý nhập hàng và cảnh báo tồn chậm, đăng ký sử dụng và gia hạn</li>
-      </ul>
-    </details>
-
-    <details class="changelog-item" style="border-left:3px solid <?= $hkd ?>; padding-left:16px; margin-bottom:22px;">
-      <summary><strong>Cập nhật 27/10/2026</strong></summary>
-      <p style="font-weight:600; margin:8px 0 4px;">Ra mắt Kế toán HKD</p>
-      <ul class="feature-list" style="--card-accent: <?= $hkd ?>;">
-        <li>Ghi sổ bán hàng, mua hàng, chi phí, thu chi tiền; sổ S2a, S2d, S2e, S3a và tổng hợp thuế theo quý</li>
-        <li>Kho nhiều nơi, kiểm kê, sản xuất và giá thành, công nợ phải thu phải trả, hóa đơn bán ra mua vào</li>
-        <li>Bảng lương, chi phí trả trước, doanh thu nhận trước, khấu hao tài sản cố định, khóa sổ, sao lưu, nhật ký thao tác</li>
-      </ul>
-    </details>
 
   </div>
 </section>

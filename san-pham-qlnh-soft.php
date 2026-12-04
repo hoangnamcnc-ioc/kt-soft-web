@@ -121,16 +121,6 @@ $daDanhGia = !empty($_COOKIE['danhgia_qlnh-soft']);
         <li>Nhật ký dùng trợ lý AI (không lưu nội dung câu hỏi), giới hạn 30 lượt mỗi giờ mỗi người không mất khi khởi động lại; chủ quán xem thống kê ở Cài đặt, Trợ lý AI</li>
       </ul>
     </div>
-
-    <details class="changelog-item" style="border-left:3px solid var(--qlnh, #be123c); padding-left:16px; margin-bottom:22px;">
-      <summary><strong>Phiên bản 1.13.1</strong> <span class="muted" style="font-size:13px;">· 04/12/2026</span></summary>
-      <p style="font-weight:600; margin:8px 0 4px;">Màn hình bếp ghi mẻ chế biến</p>
-      <ul class="feature-list" style="--card-accent: var(--qlnh);">
-        <li>Màn hình bếp có khung "Nên nấu hôm nay": bán thành phẩm sắp hết theo mức dùng dự báo, gợi ý số mẻ đủ cho hôm nay và ngày mai; cũng hiện trong Việc cần làm</li>
-        <li>Bếp ghi mẻ chế biến ngay trên màn hình bếp, không thấy giá vốn</li>
-      </ul>
-    </details>
-
     <details class="changelog-item" style="border-left:3px solid var(--qlnh, #be123c); padding-left:16px; margin-bottom:22px;">
       <summary><strong>Phiên bản 1.13.0</strong> <span class="muted" style="font-size:13px;">· 04/12/2026</span></summary>
       <p style="font-weight:600; margin:8px 0 4px;">Chế biến bán thành phẩm, vật tư đi kèm đơn, cảnh báo hủy hàng</p>
@@ -139,16 +129,17 @@ $daDanhGia = !empty($_COOKIE['danhgia_qlnh-soft']);
         <li>Vật tư đi kèm đơn (hộp, túi, ly...) tự trừ kho khi bán</li>
         <li>Cảnh báo hủy hàng bất thường: so với doanh thu và nền 4 tuần, dồn vào một nguyên liệu, suất ăn và tặng, hao hụt chế biến</li>
       </ul>
-    </details>
-
-    <details class="changelog-item" style="border-left:3px solid var(--qlnh, #be123c); padding-left:16px; margin-bottom:22px;">
-      <summary><strong>Phiên bản 1.12.1</strong> <span class="muted" style="font-size:13px;">· 03/12/2026</span></summary>
-      <p style="font-weight:600; margin:8px 0 4px;">Cảnh báo chi vượt két, điểm thưởng, loại chi phí</p>
-      <ul class="feature-list" style="--card-accent: var(--qlnh);">
-        <li>Chi tiền két vượt số đang có thì hỏi lại trước khi ghi (sổ quỹ, trả nợ nhà cung cấp, phiếu nhập)</li>
-        <li>Điểm thưởng chỉ cộng cho phần đã thu tiền; phần ghi nợ cộng khi khách trả nợ, hủy đơn thu hồi cả hai</li>
-        <li>Loại chi phí bắt buộc chọn, không còn mặc định "Nguyên vật liệu"; trang Hệ thống không còn tràn ngang trên điện thoại</li>
-      </ul>
+      <div class="patch-notes">
+        <p class="patch-title">Cập nhật nhỏ sau đó</p>
+        <details class="changelog-item" style="border-left:3px solid var(--qlnh, #be123c); padding-left:16px; margin-bottom:22px;">
+          <summary><strong>Phiên bản 1.13.1</strong> <span class="muted" style="font-size:13px;">· 04/12/2026</span></summary>
+          <p style="font-weight:600; margin:8px 0 4px;">Màn hình bếp ghi mẻ chế biến</p>
+          <ul class="feature-list" style="--card-accent: var(--qlnh);">
+            <li>Màn hình bếp có khung "Nên nấu hôm nay": bán thành phẩm sắp hết theo mức dùng dự báo, gợi ý số mẻ đủ cho hôm nay và ngày mai; cũng hiện trong Việc cần làm</li>
+            <li>Bếp ghi mẻ chế biến ngay trên màn hình bếp, không thấy giá vốn</li>
+          </ul>
+        </details>
+      </div>
     </details>
 
     <details class="changelog-item" style="border-left:3px solid var(--qlnh, #be123c); padding-left:16px; margin-bottom:22px;">
@@ -159,198 +150,220 @@ $daDanhGia = !empty($_COOKIE['danhgia_qlnh-soft']);
         <li>Trợ lý AI ở trang Tổng quan: hỏi đáp số liệu, soạn khuyến mãi, trả lời phản hồi của khách. AI chỉ nhận bản tóm tắt theo quyền người dùng, đã che số điện thoại, email, tên nhân viên</li>
         <li>Chủ quán cài nhiều khóa AI xoay vòng, ưu tiên khóa miễn phí; khóa lỗi hoặc hết hạn mức tự nghỉ rồi thử lại; khóa được mã hóa khi lưu</li>
       </ul>
+      <div class="patch-notes">
+        <p class="patch-title">Cập nhật nhỏ sau đó</p>
+        <details class="changelog-item" style="border-left:3px solid var(--qlnh, #be123c); padding-left:16px; margin-bottom:22px;">
+          <summary><strong>Phiên bản 1.12.1</strong> <span class="muted" style="font-size:13px;">· 03/12/2026</span></summary>
+          <p style="font-weight:600; margin:8px 0 4px;">Cảnh báo chi vượt két, điểm thưởng, loại chi phí</p>
+          <ul class="feature-list" style="--card-accent: var(--qlnh);">
+            <li>Chi tiền két vượt số đang có thì hỏi lại trước khi ghi (sổ quỹ, trả nợ nhà cung cấp, phiếu nhập)</li>
+            <li>Điểm thưởng chỉ cộng cho phần đã thu tiền; phần ghi nợ cộng khi khách trả nợ, hủy đơn thu hồi cả hai</li>
+            <li>Loại chi phí bắt buộc chọn, không còn mặc định "Nguyên vật liệu"; trang Hệ thống không còn tràn ngang trên điện thoại</li>
+          </ul>
+        </details>
+      </div>
     </details>
 
-    <details class="changelog-item" style="border-left:3px solid var(--qlnh, #be123c); padding-left:16px; margin-bottom:22px;">
-      <summary><strong>Phiên bản 1.11.2</strong> <span class="muted" style="font-size:13px;">· 02/12/2026</span></summary>
-      <p style="font-weight:600; margin:8px 0 4px;">Sửa các điểm nhỏ sau kiểm thử</p>
-      <ul class="feature-list" style="--card-accent: var(--qlnh);">
-        <li>Màn bếp không còn giữ món của bàn đã thanh toán ở "Chờ phục vụ"</li>
-        <li>Hủy đơn ghi nợ mà khách đã trả thì báo ngay số tiền cần hoàn</li>
-        <li>Ô số điện thoại ở quầy tự xóa sau khi chọn khách; lỗi đặt bàn hiện ngay trong biểu mẫu</li>
-      </ul>
+    <details class="old-versions">
+      <summary>Xem các bản cũ hơn (12 bản)</summary>
+      <div class="old-versions-body">
+        <details class="month-group">
+          <summary>Tháng 11/2026 <span class="muted">· 10 bản</span></summary>
+        <details class="changelog-item" style="border-left:3px solid var(--qlnh, #be123c); padding-left:16px; margin-bottom:22px;">
+          <summary><strong>Phiên bản 1.11.0</strong> <span class="muted" style="font-size:13px;">· 27/11/2026</span></summary>
+          <p style="font-weight:600; margin:8px 0 4px;">Tờ khai 05/KK-TNCN, in phiếu thu chi nhập xuất, tài sản và dụng cụ</p>
+          <ul class="feature-list" style="--card-accent: var(--qlnh);">
+            <li>Tờ khai 05/KK-TNCN (Thông tư 89/2026/TT-BTC) cho thuế thu nhập cá nhân của người lao động</li>
+            <li>In phiếu thu, phiếu chi, phiếu nhập kho, phiếu xuất kho; số tiền ghi bằng chữ</li>
+            <li>Khấu hao tài sản mới tính theo số ngày; tài sản dưới 30 triệu đồng phải xác nhận</li>
+            <li>Tùy chọn không trừ chi phí thiếu số chứng từ; ghi xuất dùng dụng cụ</li>
+          </ul>
+          <div class="patch-notes">
+            <p class="patch-title">Cập nhật nhỏ sau đó</p>
+            <details class="changelog-item" style="border-left:3px solid var(--qlnh, #be123c); padding-left:16px; margin-bottom:22px;">
+              <summary><strong>Phiên bản 1.11.2</strong> <span class="muted" style="font-size:13px;">· 02/12/2026</span></summary>
+              <p style="font-weight:600; margin:8px 0 4px;">Sửa các điểm nhỏ sau kiểm thử</p>
+              <ul class="feature-list" style="--card-accent: var(--qlnh);">
+                <li>Màn bếp không còn giữ món của bàn đã thanh toán ở "Chờ phục vụ"</li>
+                <li>Hủy đơn ghi nợ mà khách đã trả thì báo ngay số tiền cần hoàn</li>
+                <li>Ô số điện thoại ở quầy tự xóa sau khi chọn khách; lỗi đặt bàn hiện ngay trong biểu mẫu</li>
+              </ul>
+            </details>
+            <details class="changelog-item" style="border-left:3px solid var(--qlnh, #be123c); padding-left:16px; margin-bottom:22px;">
+              <summary><strong>Phiên bản 1.11.1</strong> <span class="muted" style="font-size:13px;">· 01/12/2026</span></summary>
+              <p style="font-weight:600; margin:8px 0 4px;">Sửa lỗi tìm được khi kiểm thử thao tác</p>
+              <ul class="feature-list" style="--card-accent: var(--qlnh);">
+                <li>Thanh trạng thái ca cập nhật ngay khi mở hoặc đóng ca; trả nợ nhà cung cấp và thanh lý tài sản có nút Hủy chạy đúng</li>
+                <li>Thực đơn khách quét QR và tab Nhập hàng không còn tràn ngang trên điện thoại</li>
+              </ul>
+            </details>
+          </div>
+        </details>
+
+        <details class="changelog-item" style="border-left:3px solid var(--qlnh, #be123c); padding-left:16px; margin-bottom:22px;">
+          <summary><strong>Phiên bản 1.10.0</strong> <span class="muted" style="font-size:13px;">· 27/11/2026</span></summary>
+          <p style="font-weight:600; margin:8px 0 4px;">Sửa số liệu sổ sách kế toán</p>
+          <ul class="feature-list" style="--card-accent: var(--qlnh);">
+            <li>Sổ tiền ghi đủ và đúng ngày: khách trả nợ, trả nhà cung cấp, chi phí tiền mặt, nộp thuế, đơn qua sàn, hoàn cọc, chuyển tiền nội bộ</li>
+            <li>Chi phí nguyên liệu tính theo lượng xuất dùng, giá bình quân tháng</li>
+            <li>Không trừ khoản chi tiền mặt từ 5 triệu đồng và lương chủ hộ; bổ sung doanh thu khác</li>
+            <li>Bỏ lệ phí môn bài; hóa đơn in không tách thuế; khóa sổ chặn cả hủy thu chi và hủy phiếu hủy hàng</li>
+            <li>Số liệu sổ lập bằng bản cũ có thể khác: sau khi cập nhật hãy xem lại các sổ đã in trước khi kê khai</li>
+          </ul>
+        </details>
+        <details class="changelog-item" style="border-left:3px solid var(--qlnh, #be123c); padding-left:16px; margin-bottom:22px;">
+          <summary><strong>Phiên bản 1.9.0</strong> <span class="muted" style="font-size:13px;">· 23/11/2026</span></summary>
+          <p style="font-weight:600; margin:8px 0 4px;">Trang Kê khai thuế cho hộ kinh doanh</p>
+          <ul class="feature-list" style="--card-accent: var(--qlnh);">
+            <li>Trang Kê khai thuế mới: lịch hạn nộp, danh sách sẵn sàng kê khai, tổng hợp thuế theo quý, đối chiếu thông báo thuế, dự báo ngưỡng doanh thu</li>
+            <li>Giảm 30% thuế TNCN theo Nghị quyết 43/2026/QH16 (Nghị định 398/2026), sàn giao hàng</li>
+            <li>Tính thuế theo Nghị định 68/2026</li>
+          </ul>
+          <div class="patch-notes">
+            <p class="patch-title">Cập nhật nhỏ sau đó</p>
+            <details class="changelog-item" style="border-left:3px solid var(--qlnh, #be123c); padding-left:16px; margin-bottom:22px;">
+              <summary><strong>Phiên bản 1.9.4</strong> <span class="muted" style="font-size:13px;">· 25/11/2026</span></summary>
+              <p style="font-weight:600; margin:8px 0 4px;">Quyết toán TNCN theo mẫu mới, thêm mẫu thông báo doanh thu vào thư viện</p>
+              <ul class="feature-list" style="--card-accent: var(--qlnh);">
+                <li>Tờ khai quyết toán 02/CNKD-TNCN-QTT lập theo mẫu của Thông tư 18/2026/TT-BTC: phần đầu và phần D (đề nghị xử lý khoản nộp thừa)</li>
+                <li>Thư viện mẫu có thêm bản PDF mẫu 01/TKN-CNKD (Thông tư 89/2026/TT-BTC)</li>
+              </ul>
+            </details>
+            <details class="changelog-item" style="border-left:3px solid var(--qlnh, #be123c); padding-left:16px; margin-bottom:22px;">
+              <summary><strong>Phiên bản 1.9.3</strong> <span class="muted" style="font-size:13px;">· 25/11/2026</span></summary>
+              <p style="font-weight:600; margin:8px 0 4px;">Thư viện mẫu trắng</p>
+              <ul class="feature-list" style="--card-accent: var(--qlnh);">
+                <li>Thư viện 31 file mẫu trắng dạng Word ngay trong trang Kê khai thuế: tải về, điền và in</li>
+              </ul>
+            </details>
+            <details class="changelog-item" style="border-left:3px solid var(--qlnh, #be123c); padding-left:16px; margin-bottom:22px;">
+              <summary><strong>Phiên bản 1.9.2</strong> <span class="muted" style="font-size:13px;">· 25/11/2026</span></summary>
+              <p style="font-weight:600; margin:8px 0 4px;">Bảng cân đối giản lược, hướng dẫn lưu trữ sổ</p>
+              <ul class="feature-list" style="--card-accent: var(--qlnh);">
+                <li>Bảng cân đối giản lược; hướng dẫn lưu trữ sổ sách 5 năm</li>
+              </ul>
+            </details>
+            <details class="changelog-item" style="border-left:3px solid var(--qlnh, #be123c); padding-left:16px; margin-bottom:22px;">
+              <summary><strong>Phiên bản 1.9.1</strong> <span class="muted" style="font-size:13px;">· 25/11/2026</span></summary>
+              <p style="font-weight:600; margin:8px 0 4px;">Đối chiếu sổ theo mẫu Thông tư 152/2025/TT-BTC</p>
+              <ul class="feature-list" style="--card-accent: var(--qlnh);">
+                <li>Các sổ S2d, S2a/S2b, S2c, S2e, S3a đối chiếu lại cột, khối ký tên và căn cứ ban hành theo mẫu của Thông tư 152/2025/TT-BTC</li>
+                <li>Trang Kê khai thuế có mục Căn cứ pháp lý (Nghị định 68/2026, Nghị định 141/2026, Luật 09/2026/QH16, Luật Thuế TNCN 109/2025, Phụ lục I Thông tư 69/2025)</li>
+              </ul>
+            </details>
+          </div>
+        </details>
+
+        <details class="changelog-item" style="border-left:3px solid var(--qlnh, #be123c); padding-left:16px; margin-bottom:22px;">
+          <summary><strong>Phiên bản 1.8.0</strong> <span class="muted" style="font-size:13px;">· 18/11/2026</span></summary>
+          <p style="font-weight:600; margin:8px 0 4px;">Chứng từ nghiệp vụ điền sẵn</p>
+          <ul class="feature-list" style="--card-accent: var(--qlnh);">
+            <li>Báo cáo doanh thu cuối ca, bảng định mức nguyên liệu, biên bản kiểm kê, biên bản tiêu hủy hàng</li>
+            <li>Biên bản đặt cọc, bảng kê thu mua không có hóa đơn, biên bản đối chiếu công nợ; điền sẵn từ dữ liệu quán, in được</li>
+          </ul>
+          <div class="patch-notes">
+            <p class="patch-title">Cập nhật nhỏ sau đó</p>
+            <details class="changelog-item" style="border-left:3px solid var(--qlnh, #be123c); padding-left:16px; margin-bottom:22px;">
+              <summary><strong>Phiên bản 1.8.1</strong> <span class="muted" style="font-size:13px;">· 18/11/2026</span></summary>
+              <p style="font-weight:600; margin:8px 0 4px;">Bảng kê hàng hóa mua vào theo mẫu mới</p>
+              <ul class="feature-list" style="--card-accent: var(--qlnh);">
+                <li>Mẫu 01/BK-HTK lập theo đúng mẫu của Thông tư 18/2026/TT-BTC: các cột [03] đến [07], phần I và II, dòng tổng cộng</li>
+              </ul>
+            </details>
+          </div>
+        </details>
+
+        <details class="changelog-item" style="border-left:3px solid var(--qlnh, #be123c); padding-left:16px; margin-bottom:22px;">
+          <summary><strong>Phiên bản 1.7.0</strong> <span class="muted" style="font-size:13px;">· 18/11/2026</span></summary>
+          <p style="font-weight:600; margin:8px 0 4px;">Sổ thuế đúng cột, nhập quy tắc giá từ Excel</p>
+          <ul class="feature-list" style="--card-accent: var(--qlnh);">
+            <li>Sổ nghĩa vụ thuế khác S3a đúng các cột theo mẫu; thông báo 01/TB-DDKD; mã địa điểm kinh doanh in trên hóa đơn</li>
+            <li>Nhập quy tắc giá từ Excel; cảnh báo khi doanh thu sắp chạm ngưỡng thuế</li>
+          </ul>
+        </details>
+        <details class="changelog-item" style="border-left:3px solid var(--qlnh, #be123c); padding-left:16px; margin-bottom:22px;">
+          <summary><strong>Phiên bản 1.6.0</strong> <span class="muted" style="font-size:13px;">· 18/11/2026</span></summary>
+          <p style="font-weight:600; margin:8px 0 4px;">Nhập Excel, tích điểm, luồng món và lịch ca</p>
+          <ul class="feature-list" style="--card-accent: var(--qlnh);">
+            <li>Nhập thực đơn và bán hàng loạt từ Excel hoặc CSV; sổ vật liệu S2d theo từng nguyên liệu</li>
+            <li>Tích điểm cấu hình được: đổi điểm, hạng khách, ưu đãi sinh nhật</li>
+            <li>Luồng món bốn trạng thái (mới, đang làm, xong, đã phục vụ), tự gọi lượt kế tiếp</li>
+            <li>Lịch ca, đổi ca, danh sách mở và đóng quầy, bảng tin nội bộ; ước tính thuế TNCN tiền lương</li>
+          </ul>
+        </details>
+        <details class="changelog-item" style="border-left:3px solid var(--qlnh, #be123c); padding-left:16px; margin-bottom:22px;">
+          <summary><strong>Phiên bản 1.5.0</strong> <span class="muted" style="font-size:13px;">· 17/11/2026</span></summary>
+          <p style="font-weight:600; margin:8px 0 4px;">Đối chiếu văn bản gốc về thuế và sổ sách</p>
+          <ul class="feature-list" style="--card-accent: var(--qlnh);">
+            <li>Thuế suất TNCN 15%, 17%, 20% theo doanh thu; sổ doanh thu chi phí S2c theo nhóm a đến e; sổ tiền S2e theo mẫu</li>
+            <li>Tờ khai 01/CNKD, 01/TKN-CNKD, 02/QTT và bảng kê 01/BK-STK có mã chỉ tiêu và mã địa điểm</li>
+          </ul>
+        </details>
+        <details class="changelog-item" style="border-left:3px solid var(--qlnh, #be123c); padding-left:16px; margin-bottom:22px;">
+          <summary><strong>Phiên bản 1.4.0</strong> <span class="muted" style="font-size:13px;">· 17/11/2026</span></summary>
+          <p style="font-weight:600; margin:8px 0 4px;">Duyệt giảm giá bằng PIN, mã QR bàn bí mật</p>
+          <ul class="feature-list" style="--card-accent: var(--qlnh);">
+            <li>PIN quản lý duyệt giảm giá vượt trần</li>
+            <li>Mã QR gọi món của bàn dùng mã bí mật, cấp lại được; có tuỳ chọn chỉ nhận mã bí mật</li>
+          </ul>
+        </details>
+        <details class="changelog-item" style="border-left:3px solid var(--qlnh, #be123c); padding-left:16px; margin-bottom:22px;">
+          <summary><strong>Phiên bản 1.3.0</strong> <span class="muted" style="font-size:13px;">· 16/11/2026</span></summary>
+          <p style="font-weight:600; margin:8px 0 4px;">Sơ đồ nghiệp vụ, nhóm Kế toán riêng</p>
+          <ul class="feature-list" style="--card-accent: var(--qlnh);">
+            <li>Sơ đồ nghiệp vụ theo nhóm menu; nhóm Kế toán tách riêng</li>
+            <li>Tài sản cố định và khấu hao, chi phí trả trước, tờ khai và bảng kê điền sẵn, gói hồ sơ cả năm</li>
+            <li>Rà soát: hóa đơn không lập nhầm khi mã đơn trùng, đặt cọc chuyển khoản vào số tiền, gợi ý tên khoản thuế</li>
+          </ul>
+        </details>
+        <details class="changelog-item" style="border-left:3px solid var(--qlnh, #be123c); padding-left:16px; margin-bottom:22px;">
+          <summary><strong>Phiên bản 1.2.0</strong> <span class="muted" style="font-size:13px;">· 16/11/2026</span></summary>
+          <p style="font-weight:600; margin:8px 0 4px;">Sổ sách và thuế hộ kinh doanh</p>
+          <ul class="feature-list" style="--card-accent: var(--qlnh);">
+            <li>Sổ S1a đến S3a tự động, thuế tạm tính theo quý, chi phí, nghĩa vụ thuế khác, khóa sổ, đối chiếu</li>
+            <li>Khung hóa đơn điện tử; ghi nhận ngưỡng miễn thuế 1 tỷ đồng</li>
+          </ul>
+        </details>
+        </details>
+        <details class="month-group">
+          <summary>Tháng 10/2026 <span class="muted">· 2 bản</span></summary>
+        <details class="changelog-item" style="border-left:3px solid var(--qlnh, #be123c); padding-left:16px; margin-bottom:22px;">
+          <summary><strong>Phiên bản 1.1.0</strong> <span class="muted" style="font-size:13px;">· 30/10/2026</span></summary>
+          <p style="font-weight:600; margin:8px 0 4px;">Dùng liền mạch hơn, kho chặt chẽ hơn</p>
+          <ul class="feature-list" style="--card-accent: var(--qlnh);">
+            <li>Điều chỉnh kho phải ghi lý do, có nhật ký và theo lô</li>
+            <li>Thêm nhanh nguyên liệu ngay trong công thức, tạo nhanh khu vực; thực đơn nối thẳng với công thức, cảnh báo món chưa có công thức</li>
+            <li>Mở ca ngay tại chỗ; mở bàn nhận ra khách quen khi đặt bàn; gợi ý tiền khách đưa và thối tiền ở màn hình bán hàng</li>
+            <li>Các chức năng gộp thành cụm có thanh tab; cảnh báo bất thường ghi vào nhật ký</li>
+          </ul>
+        </details>
+        <details class="changelog-item" style="border-left:3px solid var(--qlnh, #be123c); padding-left:16px; margin-bottom:22px;">
+          <summary><strong>Phiên bản 1.0.0</strong> <span class="muted" style="font-size:13px;">· 26/10/2026</span></summary>
+          <p style="font-weight:600; margin:8px 0 4px;">Bản đầu tiên</p>
+          <ul class="feature-list" style="--card-accent: var(--qlnh);">
+            <li>Quản lý bàn, phòng VIP, đặt bàn có cọc, ra món theo lượt, màn hình bếp và bar</li>
+            <li>Kho nguyên liệu có lô &amp; hạn dùng, hủy hàng, đặt hàng nhà cung cấp</li>
+            <li>Khách quen và sở thích, chốt ca, nhân sự, các gợi ý và cảnh báo thông minh</li>
+          </ul>
+          <div class="patch-notes">
+            <p class="patch-title">Cập nhật nhỏ sau đó</p>
+            <details class="changelog-item" style="border-left:3px solid var(--qlnh, #be123c); padding-left:16px; margin-bottom:22px;">
+              <summary><strong>Phiên bản 1.0.1</strong> <span class="muted" style="font-size:13px;">· 29/10/2026</span></summary>
+              <p style="font-weight:600; margin:8px 0 4px;">Lập phiếu nhanh hơn</p>
+              <ul class="feature-list" style="--card-accent: var(--qlnh);">
+                <li>Phiếu nhập hàng và đơn đặt hàng: thêm nhanh nhà cung cấp và nguyên liệu mới ngay trên phiếu; nhập Excel có nút tạo nguyên liệu chưa có trong kho</li>
+                <li>Nhà cung cấp bắt buộc có tên, mã số thuế và địa chỉ</li>
+                <li>Cài đè an toàn: phần mềm tự sao lưu rồi nâng cấp cấu trúc dữ liệu, không mất dữ liệu</li>
+              </ul>
+            </details>
+          </div>
+        </details>
+
+        </details>
+      </div>
     </details>
 
-    <details class="changelog-item" style="border-left:3px solid var(--qlnh, #be123c); padding-left:16px; margin-bottom:22px;">
-      <summary><strong>Phiên bản 1.11.1</strong> <span class="muted" style="font-size:13px;">· 01/12/2026</span></summary>
-      <p style="font-weight:600; margin:8px 0 4px;">Sửa lỗi tìm được khi kiểm thử thao tác</p>
-      <ul class="feature-list" style="--card-accent: var(--qlnh);">
-        <li>Thanh trạng thái ca cập nhật ngay khi mở hoặc đóng ca; trả nợ nhà cung cấp và thanh lý tài sản có nút Hủy chạy đúng</li>
-        <li>Thực đơn khách quét QR và tab Nhập hàng không còn tràn ngang trên điện thoại</li>
-      </ul>
-    </details>
 
-    <details class="changelog-item" style="border-left:3px solid var(--qlnh, #be123c); padding-left:16px; margin-bottom:22px;">
-      <summary><strong>Phiên bản 1.11.0</strong> <span class="muted" style="font-size:13px;">· 27/11/2026</span></summary>
-      <p style="font-weight:600; margin:8px 0 4px;">Tờ khai 05/KK-TNCN, in phiếu thu chi nhập xuất, tài sản và dụng cụ</p>
-      <ul class="feature-list" style="--card-accent: var(--qlnh);">
-        <li>Tờ khai 05/KK-TNCN (Thông tư 89/2026/TT-BTC) cho thuế thu nhập cá nhân của người lao động</li>
-        <li>In phiếu thu, phiếu chi, phiếu nhập kho, phiếu xuất kho; số tiền ghi bằng chữ</li>
-        <li>Khấu hao tài sản mới tính theo số ngày; tài sản dưới 30 triệu đồng phải xác nhận</li>
-        <li>Tùy chọn không trừ chi phí thiếu số chứng từ; ghi xuất dùng dụng cụ</li>
-      </ul>
-    </details>
-
-    <details class="changelog-item" style="border-left:3px solid var(--qlnh, #be123c); padding-left:16px; margin-bottom:22px;">
-      <summary><strong>Phiên bản 1.10.0</strong> <span class="muted" style="font-size:13px;">· 27/11/2026</span></summary>
-      <p style="font-weight:600; margin:8px 0 4px;">Sửa số liệu sổ sách kế toán</p>
-      <ul class="feature-list" style="--card-accent: var(--qlnh);">
-        <li>Sổ tiền ghi đủ và đúng ngày: khách trả nợ, trả nhà cung cấp, chi phí tiền mặt, nộp thuế, đơn qua sàn, hoàn cọc, chuyển tiền nội bộ</li>
-        <li>Chi phí nguyên liệu tính theo lượng xuất dùng, giá bình quân tháng</li>
-        <li>Không trừ khoản chi tiền mặt từ 5 triệu đồng và lương chủ hộ; bổ sung doanh thu khác</li>
-        <li>Bỏ lệ phí môn bài; hóa đơn in không tách thuế; khóa sổ chặn cả hủy thu chi và hủy phiếu hủy hàng</li>
-        <li>Số liệu sổ lập bằng bản cũ có thể khác: sau khi cập nhật hãy xem lại các sổ đã in trước khi kê khai</li>
-      </ul>
-    </details>
-
-    <details class="changelog-item" style="border-left:3px solid var(--qlnh, #be123c); padding-left:16px; margin-bottom:22px;">
-      <summary><strong>Phiên bản 1.9.4</strong> <span class="muted" style="font-size:13px;">· 25/11/2026</span></summary>
-      <p style="font-weight:600; margin:8px 0 4px;">Quyết toán TNCN theo mẫu mới, thêm mẫu thông báo doanh thu vào thư viện</p>
-      <ul class="feature-list" style="--card-accent: var(--qlnh);">
-        <li>Tờ khai quyết toán 02/CNKD-TNCN-QTT lập theo mẫu của Thông tư 18/2026/TT-BTC: phần đầu và phần D (đề nghị xử lý khoản nộp thừa)</li>
-        <li>Thư viện mẫu có thêm bản PDF mẫu 01/TKN-CNKD (Thông tư 89/2026/TT-BTC)</li>
-      </ul>
-    </details>
-
-    <details class="changelog-item" style="border-left:3px solid var(--qlnh, #be123c); padding-left:16px; margin-bottom:22px;">
-      <summary><strong>Phiên bản 1.9.3</strong> <span class="muted" style="font-size:13px;">· 25/11/2026</span></summary>
-      <p style="font-weight:600; margin:8px 0 4px;">Thư viện mẫu trắng</p>
-      <ul class="feature-list" style="--card-accent: var(--qlnh);">
-        <li>Thư viện 31 file mẫu trắng dạng Word ngay trong trang Kê khai thuế: tải về, điền và in</li>
-      </ul>
-    </details>
-
-    <details class="changelog-item" style="border-left:3px solid var(--qlnh, #be123c); padding-left:16px; margin-bottom:22px;">
-      <summary><strong>Phiên bản 1.9.2</strong> <span class="muted" style="font-size:13px;">· 25/11/2026</span></summary>
-      <p style="font-weight:600; margin:8px 0 4px;">Bảng cân đối giản lược, hướng dẫn lưu trữ sổ</p>
-      <ul class="feature-list" style="--card-accent: var(--qlnh);">
-        <li>Bảng cân đối giản lược; hướng dẫn lưu trữ sổ sách 5 năm</li>
-      </ul>
-    </details>
-
-    <details class="changelog-item" style="border-left:3px solid var(--qlnh, #be123c); padding-left:16px; margin-bottom:22px;">
-      <summary><strong>Phiên bản 1.9.1</strong> <span class="muted" style="font-size:13px;">· 25/11/2026</span></summary>
-      <p style="font-weight:600; margin:8px 0 4px;">Đối chiếu sổ theo mẫu Thông tư 152/2025/TT-BTC</p>
-      <ul class="feature-list" style="--card-accent: var(--qlnh);">
-        <li>Các sổ S2d, S2a/S2b, S2c, S2e, S3a đối chiếu lại cột, khối ký tên và căn cứ ban hành theo mẫu của Thông tư 152/2025/TT-BTC</li>
-        <li>Trang Kê khai thuế có mục Căn cứ pháp lý (Nghị định 68/2026, Nghị định 141/2026, Luật 09/2026/QH16, Luật Thuế TNCN 109/2025, Phụ lục I Thông tư 69/2025)</li>
-      </ul>
-    </details>
-
-    <details class="changelog-item" style="border-left:3px solid var(--qlnh, #be123c); padding-left:16px; margin-bottom:22px;">
-      <summary><strong>Phiên bản 1.9.0</strong> <span class="muted" style="font-size:13px;">· 23/11/2026</span></summary>
-      <p style="font-weight:600; margin:8px 0 4px;">Trang Kê khai thuế cho hộ kinh doanh</p>
-      <ul class="feature-list" style="--card-accent: var(--qlnh);">
-        <li>Trang Kê khai thuế mới: lịch hạn nộp, danh sách sẵn sàng kê khai, tổng hợp thuế theo quý, đối chiếu thông báo thuế, dự báo ngưỡng doanh thu</li>
-        <li>Giảm 30% thuế TNCN theo Nghị quyết 43/2026/QH16 (Nghị định 398/2026), sàn giao hàng</li>
-        <li>Tính thuế theo Nghị định 68/2026</li>
-      </ul>
-    </details>
-
-    <details class="changelog-item" style="border-left:3px solid var(--qlnh, #be123c); padding-left:16px; margin-bottom:22px;">
-      <summary><strong>Phiên bản 1.8.1</strong> <span class="muted" style="font-size:13px;">· 18/11/2026</span></summary>
-      <p style="font-weight:600; margin:8px 0 4px;">Bảng kê hàng hóa mua vào theo mẫu mới</p>
-      <ul class="feature-list" style="--card-accent: var(--qlnh);">
-        <li>Mẫu 01/BK-HTK lập theo đúng mẫu của Thông tư 18/2026/TT-BTC: các cột [03] đến [07], phần I và II, dòng tổng cộng</li>
-      </ul>
-    </details>
-
-    <details class="changelog-item" style="border-left:3px solid var(--qlnh, #be123c); padding-left:16px; margin-bottom:22px;">
-      <summary><strong>Phiên bản 1.8.0</strong> <span class="muted" style="font-size:13px;">· 18/11/2026</span></summary>
-      <p style="font-weight:600; margin:8px 0 4px;">Chứng từ nghiệp vụ điền sẵn</p>
-      <ul class="feature-list" style="--card-accent: var(--qlnh);">
-        <li>Báo cáo doanh thu cuối ca, bảng định mức nguyên liệu, biên bản kiểm kê, biên bản tiêu hủy hàng</li>
-        <li>Biên bản đặt cọc, bảng kê thu mua không có hóa đơn, biên bản đối chiếu công nợ; điền sẵn từ dữ liệu quán, in được</li>
-      </ul>
-    </details>
-
-    <details class="changelog-item" style="border-left:3px solid var(--qlnh, #be123c); padding-left:16px; margin-bottom:22px;">
-      <summary><strong>Phiên bản 1.7.0</strong> <span class="muted" style="font-size:13px;">· 18/11/2026</span></summary>
-      <p style="font-weight:600; margin:8px 0 4px;">Sổ thuế đúng cột, nhập quy tắc giá từ Excel</p>
-      <ul class="feature-list" style="--card-accent: var(--qlnh);">
-        <li>Sổ nghĩa vụ thuế khác S3a đúng các cột theo mẫu; thông báo 01/TB-DDKD; mã địa điểm kinh doanh in trên hóa đơn</li>
-        <li>Nhập quy tắc giá từ Excel; cảnh báo khi doanh thu sắp chạm ngưỡng thuế</li>
-      </ul>
-    </details>
-
-    <details class="changelog-item" style="border-left:3px solid var(--qlnh, #be123c); padding-left:16px; margin-bottom:22px;">
-      <summary><strong>Phiên bản 1.6.0</strong> <span class="muted" style="font-size:13px;">· 18/11/2026</span></summary>
-      <p style="font-weight:600; margin:8px 0 4px;">Nhập Excel, tích điểm, luồng món và lịch ca</p>
-      <ul class="feature-list" style="--card-accent: var(--qlnh);">
-        <li>Nhập thực đơn và bán hàng loạt từ Excel hoặc CSV; sổ vật liệu S2d theo từng nguyên liệu</li>
-        <li>Tích điểm cấu hình được: đổi điểm, hạng khách, ưu đãi sinh nhật</li>
-        <li>Luồng món bốn trạng thái (mới, đang làm, xong, đã phục vụ), tự gọi lượt kế tiếp</li>
-        <li>Lịch ca, đổi ca, danh sách mở và đóng quầy, bảng tin nội bộ; ước tính thuế TNCN tiền lương</li>
-      </ul>
-    </details>
-
-    <details class="changelog-item" style="border-left:3px solid var(--qlnh, #be123c); padding-left:16px; margin-bottom:22px;">
-      <summary><strong>Phiên bản 1.5.0</strong> <span class="muted" style="font-size:13px;">· 17/11/2026</span></summary>
-      <p style="font-weight:600; margin:8px 0 4px;">Đối chiếu văn bản gốc về thuế và sổ sách</p>
-      <ul class="feature-list" style="--card-accent: var(--qlnh);">
-        <li>Thuế suất TNCN 15%, 17%, 20% theo doanh thu; sổ doanh thu chi phí S2c theo nhóm a đến e; sổ tiền S2e theo mẫu</li>
-        <li>Tờ khai 01/CNKD, 01/TKN-CNKD, 02/QTT và bảng kê 01/BK-STK có mã chỉ tiêu và mã địa điểm</li>
-      </ul>
-    </details>
-
-    <details class="changelog-item" style="border-left:3px solid var(--qlnh, #be123c); padding-left:16px; margin-bottom:22px;">
-      <summary><strong>Phiên bản 1.4.0</strong> <span class="muted" style="font-size:13px;">· 17/11/2026</span></summary>
-      <p style="font-weight:600; margin:8px 0 4px;">Duyệt giảm giá bằng PIN, mã QR bàn bí mật</p>
-      <ul class="feature-list" style="--card-accent: var(--qlnh);">
-        <li>PIN quản lý duyệt giảm giá vượt trần</li>
-        <li>Mã QR gọi món của bàn dùng mã bí mật, cấp lại được; có tuỳ chọn chỉ nhận mã bí mật</li>
-      </ul>
-    </details>
-
-    <details class="changelog-item" style="border-left:3px solid var(--qlnh, #be123c); padding-left:16px; margin-bottom:22px;">
-      <summary><strong>Phiên bản 1.3.0</strong> <span class="muted" style="font-size:13px;">· 16/11/2026</span></summary>
-      <p style="font-weight:600; margin:8px 0 4px;">Sơ đồ nghiệp vụ, nhóm Kế toán riêng</p>
-      <ul class="feature-list" style="--card-accent: var(--qlnh);">
-        <li>Sơ đồ nghiệp vụ theo nhóm menu; nhóm Kế toán tách riêng</li>
-        <li>Tài sản cố định và khấu hao, chi phí trả trước, tờ khai và bảng kê điền sẵn, gói hồ sơ cả năm</li>
-        <li>Rà soát: hóa đơn không lập nhầm khi mã đơn trùng, đặt cọc chuyển khoản vào số tiền, gợi ý tên khoản thuế</li>
-      </ul>
-    </details>
-
-    <details class="changelog-item" style="border-left:3px solid var(--qlnh, #be123c); padding-left:16px; margin-bottom:22px;">
-      <summary><strong>Phiên bản 1.2.0</strong> <span class="muted" style="font-size:13px;">· 16/11/2026</span></summary>
-      <p style="font-weight:600; margin:8px 0 4px;">Sổ sách và thuế hộ kinh doanh</p>
-      <ul class="feature-list" style="--card-accent: var(--qlnh);">
-        <li>Sổ S1a đến S3a tự động, thuế tạm tính theo quý, chi phí, nghĩa vụ thuế khác, khóa sổ, đối chiếu</li>
-        <li>Khung hóa đơn điện tử; ghi nhận ngưỡng miễn thuế 1 tỷ đồng</li>
-      </ul>
-    </details>
-
-    <details class="changelog-item" style="border-left:3px solid var(--qlnh, #be123c); padding-left:16px; margin-bottom:22px;">
-      <summary><strong>Phiên bản 1.1.0</strong> <span class="muted" style="font-size:13px;">· 30/10/2026</span></summary>
-      <p style="font-weight:600; margin:8px 0 4px;">Dùng liền mạch hơn, kho chặt chẽ hơn</p>
-      <ul class="feature-list" style="--card-accent: var(--qlnh);">
-        <li>Điều chỉnh kho phải ghi lý do, có nhật ký và theo lô</li>
-        <li>Thêm nhanh nguyên liệu ngay trong công thức, tạo nhanh khu vực; thực đơn nối thẳng với công thức, cảnh báo món chưa có công thức</li>
-        <li>Mở ca ngay tại chỗ; mở bàn nhận ra khách quen khi đặt bàn; gợi ý tiền khách đưa và thối tiền ở màn hình bán hàng</li>
-        <li>Các chức năng gộp thành cụm có thanh tab; cảnh báo bất thường ghi vào nhật ký</li>
-      </ul>
-    </details>
-
-    <details class="changelog-item" style="border-left:3px solid var(--qlnh, #be123c); padding-left:16px; margin-bottom:22px;">
-      <summary><strong>Phiên bản 1.0.1</strong> <span class="muted" style="font-size:13px;">· 29/10/2026</span></summary>
-      <p style="font-weight:600; margin:8px 0 4px;">Lập phiếu nhanh hơn</p>
-      <ul class="feature-list" style="--card-accent: var(--qlnh);">
-        <li>Phiếu nhập hàng và đơn đặt hàng: thêm nhanh nhà cung cấp và nguyên liệu mới ngay trên phiếu; nhập Excel có nút tạo nguyên liệu chưa có trong kho</li>
-        <li>Nhà cung cấp bắt buộc có tên, mã số thuế và địa chỉ</li>
-        <li>Cài đè an toàn: phần mềm tự sao lưu rồi nâng cấp cấu trúc dữ liệu, không mất dữ liệu</li>
-      </ul>
-    </details>
-
-    <details class="changelog-item" style="border-left:3px solid var(--qlnh, #be123c); padding-left:16px; margin-bottom:22px;">
-      <summary><strong>Phiên bản 1.0.0</strong> <span class="muted" style="font-size:13px;">· 26/10/2026</span></summary>
-      <p style="font-weight:600; margin:8px 0 4px;">Bản đầu tiên</p>
-      <ul class="feature-list" style="--card-accent: var(--qlnh);">
-        <li>Quản lý bàn, phòng VIP, đặt bàn có cọc, ra món theo lượt, màn hình bếp và bar</li>
-        <li>Kho nguyên liệu có lô &amp; hạn dùng, hủy hàng, đặt hàng nhà cung cấp</li>
-        <li>Khách quen và sở thích, chốt ca, nhân sự, các gợi ý và cảnh báo thông minh</li>
-      </ul>
-    </details>
   </div>
 </section>
 
