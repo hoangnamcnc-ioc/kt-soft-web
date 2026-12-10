@@ -110,7 +110,17 @@ $daDanhGia = !empty($_COOKIE['danhgia_qlnh-soft']);
     </p>
     <div class="changelog-item" style="border-left:3px solid var(--qlnh, #be123c); padding-left:16px; margin-bottom:22px;">
       <div style="display:flex; align-items:baseline; gap:10px; flex-wrap:wrap;">
-        <h3 style="margin:0;">Phiên bản 1.14.0 <span style="font-size:12px;font-weight:700;color:var(--qlnh);background:var(--qlnh-bg);padding:2px 8px;border-radius:10px;vertical-align:middle;">Mới nhất</span></h3>
+        <h3 style="margin:0;">Phiên bản 1.14.1 <span style="font-size:12px;font-weight:700;color:var(--qlnh);background:var(--qlnh-bg);padding:2px 8px;border-radius:10px;vertical-align:middle;">Mới nhất</span></h3>
+        <span class="muted" style="font-size:13px;">10/12/2026</span>
+      </div>
+      <p style="font-weight:600; margin:8px 0 4px;">Cập nhật nhỏ: sửa các điểm nhỏ</p>
+      <ul class="feature-list" style="--card-accent: var(--qlnh);">
+        <li>Gồm chế biến bán thành phẩm, vật tư đi kèm đơn, cảnh báo hủy hàng bất thường, trợ lý AI và phân khúc khách; sửa các điểm nhỏ</li>
+      </ul>
+    </div>
+    <div class="changelog-item" style="border-left:3px solid var(--qlnh, #be123c); padding-left:16px; margin-bottom:22px;">
+      <div style="display:flex; align-items:baseline; gap:10px; flex-wrap:wrap;">
+        <h3 style="margin:0;">Phiên bản 1.14.0</h3>
         <span class="muted" style="font-size:13px;">04/12/2026</span>
       </div>
       <p style="font-weight:600; margin:8px 0 4px;">Chặn gọi món thiếu nguyên liệu, vật tư theo món, giá vốn bán thành phẩm, nhật ký dùng AI</p>
@@ -398,7 +408,7 @@ $daDanhGia = !empty($_COOKIE['danhgia_qlnh-soft']);
       </p>
     </div>
     <div class="cta-row">
-      <a href="download.php?p=qlnh-soft" class="btn">⬇️ Tải bản 1.14.0 mới nhất</a>
+      <a href="download.php?p=qlnh-soft" class="btn">⬇️ Tải bản 1.14.1 mới nhất</a>
     </div>
   </div>
 </section>
