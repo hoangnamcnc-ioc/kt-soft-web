@@ -116,7 +116,19 @@ $daDanhGia = !empty($_COOKIE['danhgia_qlcv']);
 
     <div class="changelog-item" style="border-left:3px solid var(--qlcv, #7c3aed); padding-left:16px; margin-bottom:22px;">
       <div style="display:flex; align-items:baseline; gap:10px; flex-wrap:wrap;">
-        <h3 style="margin:0;">Phiên bản 1.1.0 <span style="font-size:12px;font-weight:700;color:var(--qlcv);background:var(--qlcv-bg);padding:2px 8px;border-radius:10px;vertical-align:middle;">Mới nhất</span></h3>
+        <h3 style="margin:0;">Phiên bản 1.1.1 <span style="font-size:12px;font-weight:700;color:var(--qlcv);background:var(--qlcv-bg);padding:2px 8px;border-radius:10px;vertical-align:middle;">Mới nhất</span></h3>
+        <span class="muted" style="font-size:13px;">10/12/2026</span>
+      </div>
+      <p style="font-weight:600; margin:8px 0 4px;">Cập nhật nhỏ: sửa lỗi và cải thiện độ ổn định</p>
+      <ul class="feature-list" style="--card-accent: var(--qlcv);">
+        <li>Sửa một số lỗi nhỏ và cải thiện độ ổn định khi sử dụng; cài đè lên bản cũ, dữ liệu được giữ nguyên</li>
+      </ul>
+      <p class="muted" style="font-size:12px;margin:6px 0 0;">Dung lượng 24,7 MB · SHA-256: <code style="word-break:break-all;">fb5dfcf74631c58ca7daab1708bf61ba24b650b1e88d8795aa75d8b7fe3d6428</code></p>
+    </div>
+
+    <div class="changelog-item" style="border-left:3px solid var(--qlcv, #7c3aed); padding-left:16px; margin-bottom:22px;">
+      <div style="display:flex; align-items:baseline; gap:10px; flex-wrap:wrap;">
+        <h3 style="margin:0;">Phiên bản 1.1.0</h3>
         <span class="muted" style="font-size:13px;">25/11/2026</span>
       </div>
       <p style="font-weight:600; margin:8px 0 4px;">KPI theo khung đơn vị, phiếu xếp loại, nhắc việc lãnh đạo và sao lưu dữ liệu</p>
@@ -138,7 +150,7 @@ $daDanhGia = !empty($_COOKIE['danhgia_qlcv']);
     </div>
 
     <div style="margin-top:18px;">
-      <a href="download.php?p=qlcv" class="btn" style="background:var(--qlcv);">⬇️ Tải bản 1.1.0 mới nhất</a>
+      <a href="download.php?p=qlcv" class="btn" style="background:var(--qlcv);">⬇️ Tải bản mới nhất</a>
     </div>
   </div>
 </section>
