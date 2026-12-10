@@ -108,9 +108,23 @@ $daDanhGia = !empty($_COOKIE['danhgia_qlbh-soft']);
 
     <div class="changelog-item" style="border-left:3px solid var(--qlbhsoft, #2563eb); padding-left:16px; margin-bottom:22px;">
       <div style="display:flex; align-items:baseline; gap:10px; flex-wrap:wrap;">
-        <h3 style="margin:0;">Phiên bản 1.9.8</h3>
-        <span class="muted" style="font-size:13px;">20/11/2026</span>
+        <h3 style="margin:0;">Phiên bản 1.9.9</h3>
+        <span class="muted" style="font-size:13px;">10/12/2026</span>
       </div>
+      <p style="font-weight:600; margin:8px 0 4px;">Rà soát toàn diện: sửa lỗi, dùng được trên điện thoại</p>
+      <ul class="feature-list" style="--card-accent: var(--qlbhsoft);">
+        <li><span><b>Sửa lỗi đơn vị quy đổi</b>: để trống giá bán của thùng, lốc không còn bị bán ra 0 đồng, tự tính theo giá lẻ nhân hệ số</span></li>
+        <li><span><b>Tùy chọn "bắt buộc mở ca mới được bán hàng"</b> trong Cài đặt, giúp đối soát tiền cuối ca</span></li>
+        <li><span><b>Trang quản lý dùng được trên điện thoại</b>: menu cuộn ngang, bảng cuộn ngang, hộp nhập liệu vừa màn hình; trang đăng nhập gọn hơn</span></li>
+        <li><span><b>Chặn dữ liệu sai</b>: số điện thoại khách phải đúng định dạng và không trùng, lương/hoa hồng/giá/số lượng không âm và không vô lý, lịch làm việc không xếp trùng ca, chấm công đúng giờ, kiểm kho không coi ô trống là 0</span></li>
+        <li><span><b>Nhập lại file Excel vừa xuất</b> không còn báo lỗi; tìm hóa đơn theo tên khách, số điện thoại hoặc ngày; danh sách khách hiện đủ</span></li>
+        <li><span><b>Thông báo rõ ràng hơn</b>: lỗi không còn giữ màu xanh, lỗi bất ngờ hiện nội dung thay vì báo mất kết nối, ẩn nút thêm nhanh khi vai trò không có quyền</span></li>
+      </ul>
+    </div>
+
+    <details class="changelog-item" style="border-left:3px solid var(--qlbhsoft, #2563eb); padding-left:16px; margin-bottom:22px;">
+      <summary><strong>Phiên bản 1.9.8</strong> <span class="muted" style="font-size:13px;">20/11/2026</span></summary>
+      <div class="changelog-body">
       <p style="font-weight:600; margin:8px 0 4px;">Thêm mã giảm giá, báo giá, đặt hàng nhà cung cấp; menu dễ tìm hơn</p>
       <ul class="feature-list" style="--card-accent: var(--qlbhsoft);">
         <li><span><b>Bấm tên menu mở trang sơ đồ chức năng</b> của nhóm đó (các ô có biểu tượng và mô tả), rê chuột vẫn xổ danh sách nhanh</span></li>
@@ -119,7 +133,8 @@ $daDanhGia = !empty($_COOKIE['danhgia_qlbh-soft']);
         <li><span><b>Đặt hàng nhà cung cấp</b>: lập đơn đặt trước, khi hàng về bấm Nhận hàng để lập phiếu nhập kho tự động từ đơn</span></li>
         <li><span><b>Điều chỉnh giá vốn</b> có lý do và lịch sử; <b>Kiểm tra dữ liệu</b> tìm giá bán thấp hơn giá vốn, trùng mã, tồn âm</span></li>
       </ul>
-    </div>
+      </div>
+    </details>
     <details class="changelog-item" style="border-left:3px solid var(--qlbhsoft, #2563eb); padding-left:16px; margin-bottom:22px;">
       <summary><strong>Phiên bản 1.9.7</strong> <span class="muted" style="font-size:13px;">30/10/2026</span></summary>
       <div class="changelog-body">
@@ -613,8 +628,8 @@ $daDanhGia = !empty($_COOKIE['danhgia_qlbh-soft']);
       </p>
     </div>
     <div class="cta-row">
-      <a href="download.php?p=qlbh-soft" class="btn">⬇️ Tải bản 1.9.8 mới nhất</a>
-      <p class="muted" style="font-size:12px;margin-top:10px;word-break:break-all;">Mã kiểm tra SHA-256 của bộ cài 1.9.8: <code>d16de275d810dbe795570b9fdebd275eb789d67be34b757939d55497f7ad3142</code><br>
+      <a href="download.php?p=qlbh-soft" class="btn">⬇️ Tải bản 1.9.9 mới nhất</a>
+      <p class="muted" style="font-size:12px;margin-top:10px;word-break:break-all;">Mã kiểm tra SHA-256 của bộ cài 1.9.9: <code>937e9f7ad8d612c05f9b555b8f2a5336f8514f4c147855401ed2dec5fc2c6d79</code><br>
       Nếu Windows Defender báo nhầm (phần mềm chưa ký số nên đôi khi bị đánh dấu "Trojan:Win32/Wacatac" do máy học đoán), bạn có thể đối chiếu mã trên để yên tâm file đúng của KT-SOFT.</p>
     </div>
   </div>
