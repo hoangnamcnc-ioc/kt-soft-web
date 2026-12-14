@@ -20,6 +20,7 @@
           <li><a href="san-pham-qlcv.php">QLCV — Quản lý việc</a></li>
           <li><a href="san-pham-ke-toan.php">KT-SOFT Kế toán</a></li>
           <li><a href="san-pham-hkd.php">Kế toán HKD</a></li>
+          <li><a href="san-pham-ktdn.php">Quản lý doanh nghiệp</a></li>
         </ul>
       </div>
       <div>

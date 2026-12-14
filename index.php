@@ -24,6 +24,7 @@ require_once __DIR__ . '/inc_header.php';
       <a href="san-pham-qlcv.php" class="pill-tab" style="--pill-accent:#d8b4fe;"><span class="ico">📋</span>QLCV</a>
       <a href="san-pham-ke-toan.php" class="pill-tab" style="--pill-accent:#fcd34d;"><span class="ico">🧾</span>Kế toán</a>
       <a href="san-pham-hkd.php" class="pill-tab" style="--pill-accent:#5eead4;"><span class="ico">📒</span>Kế toán HKD</a>
+      <a href="san-pham-ktdn.php" class="pill-tab" style="--pill-accent:#93c5fd;"><span class="ico">🏢</span>Doanh nghiệp</a>
     </div>
     <div class="stats">
       <div class="stat"><b>7</b><span>phần mềm đang vận hành</span></div>
@@ -77,7 +78,7 @@ require_once __DIR__ . '/inc_header.php';
           Bán hàng bấm ly theo size/đường/đá/topping, in tem ly, kho nguyên liệu và công thức pha chế
           tự trừ kho, chốt ca, chấm công — dùng cho một quán hoặc cả chuỗi chi nhánh.
         </p>
-        <div class="status"><b>Mới ra mắt</b> · bản 0.4.3 cho Windows</div>
+        <div class="status"><b>Mới ra mắt</b> · bản 0.5.1 cho Windows</div>
         <a href="san-pham-qlcf-soft.php" class="card-link">Xem chi tiết →</a>
       </div>
 
@@ -131,6 +132,19 @@ require_once __DIR__ . '/inc_header.php';
         </p>
         <div class="status"><b>Đang vận hành</b> tại hkd.kt-soft.vn, dùng thử bằng dữ liệu mẫu</div>
         <a href="san-pham-hkd.php" class="card-link">Xem chi tiết →</a>
+      </div>
+
+      <div class="product-card" style="--card-accent: #1d4ed8; --card-bg: #eff6ff;">
+        <a href="san-pham-ktdn.php" class="card-shot-link" tabindex="-1" aria-hidden="true"><img class="card-shot" src="assets/img/shots/dn-tong-quan.jpg" alt="Màn hình Quản lý doanh nghiệp" width="1366" height="800" loading="lazy"></a>
+        <div class="icon-blob">🏢</div>
+        <span class="tag">🏢 Web · Sổ kép TT133, TT99, TT58</span>
+        <h3>Quản lý doanh nghiệp</h3>
+        <p>
+          Bán hàng, mua hàng, kho, sản xuất, lương và sổ kế toán của doanh nghiệp trên trình duyệt:
+          báo cáo tài chính, lịch thuế, phân quyền theo vai trò.
+        </p>
+        <div class="status"><b>Đang vận hành</b> tại ktdn.kt-soft.vn, dùng thử bằng dữ liệu mẫu</div>
+        <a href="san-pham-ktdn.php" class="card-link">Xem chi tiết →</a>
       </div>
     </div>
   </div>
