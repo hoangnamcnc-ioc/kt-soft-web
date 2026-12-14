@@ -120,9 +120,21 @@ $daDanhGia = !empty($_COOKIE['danhgia_qlcf-soft']);
 
     <div class="changelog-item" style="border-left:3px solid var(--qlcf, #9a3412); padding-left:16px; margin-bottom:22px;">
       <div style="display:flex; align-items:baseline; gap:10px; flex-wrap:wrap;">
-        <h3 style="margin:0;">Phiên bản 0.5.0 <span style="font-size:12px;font-weight:700;color:var(--qlcf);background:var(--qlcf-bg);padding:2px 8px;border-radius:10px;vertical-align:middle;">Mới nhất</span></h3>
-        <span class="muted" style="font-size:13px;">04/12/2026</span>
+        <h3 style="margin:0;">Phiên bản 0.5.1 <span style="font-size:12px;font-weight:700;color:var(--qlcf);background:var(--qlcf-bg);padding:2px 8px;border-radius:10px;vertical-align:middle;">Mới nhất</span></h3>
+        <span class="muted" style="font-size:13px;">10/12/2026</span>
       </div>
+      <p style="font-weight:600; margin:8px 0 4px;">Chắc tay hơn khi bán hàng và phân quyền</p>
+      <ul class="feature-list" style="--card-accent: var(--qlcf);">
+        <li>Bấm thanh toán bàn, mở bàn hoặc đóng ca hai lần cùng lúc (hai máy, hoặc bấm đúp) chỉ tính một lần, không thu tiền hai lần</li>
+        <li>Số tài khoản và số dư ngân hàng chỉ người xem được báo cáo thấy; nhân viên bán hàng chỉ thấy tên tài khoản</li>
+        <li>Nhập lương giờ sai (số lẻ, quá lớn) báo lỗi rõ ràng thay vì lỗi hệ thống</li>
+        <li>Tính thuế nhanh hơn khi cửa hàng có nhiều đơn trong năm</li>
+      </ul>
+    </div>
+
+    <details class="changelog-item" style="border-left:3px solid #cbd5e1; padding-left:16px; margin-bottom:22px;">
+      <summary><strong>Phiên bản 0.5.0</strong> <span class="muted" style="font-size:13px;">04/12/2026</span></summary>
+      <div class="changelog-body">
       <p style="font-weight:600; margin:8px 0 4px;">Kế toán đầy đủ hơn cho hộ kinh doanh</p>
       <ul class="feature-list" style="--card-accent: var(--qlcf);">
         <li>Nhóm thuế suất theo ngành nghề: bán đồ uống và bán hàng đóng gói có tỷ lệ thuế riêng, sổ S2a/S2b và tờ khai tính theo từng nhóm</li>
@@ -130,7 +142,9 @@ $daDanhGia = !empty($_COOKIE['danhgia_qlcf-soft']);
         <li>Bảo hiểm bắt buộc và thuế TNCN của nhân viên: bảng lương có cột bảo hiểm, thuế khấu trừ, thực lĩnh; chi phí nhân công gồm cả bảo hiểm hộ đóng thêm</li>
         <li>Báo lỗi nhập liệu bằng tiếng Việt, hết tràn ngang trên điện thoại, kiểm tra số điện thoại khách; sửa lỗi mở nhầm phần mềm khác ở cổng 3000</li>
       </ul>
-    </div>
+      </div>
+    </details>
+
     <details class="changelog-item" style="border-left:3px solid #cbd5e1; padding-left:16px; margin-bottom:22px;">
       <summary><strong>Phiên bản 0.4.8</strong> <span class="muted" style="font-size:13px;">02/12/2026</span></summary>
       <div class="changelog-body">
@@ -142,6 +156,7 @@ $daDanhGia = !empty($_COOKIE['danhgia_qlcf-soft']);
       </ul>
       </div>
     </details>
+
     <details class="changelog-item" style="border-left:3px solid #cbd5e1; padding-left:16px; margin-bottom:22px;">
       <summary><strong>Phiên bản 0.4.7</strong> <span class="muted" style="font-size:13px;">30/11/2026</span></summary>
       <div class="changelog-body">
@@ -152,165 +167,162 @@ $daDanhGia = !empty($_COOKIE['danhgia_qlcf-soft']);
       </ul>
       </div>
     </details>
-    <details class="old-versions">
-      <summary>Xem các bản cũ hơn (10 bản)</summary>
-      <div class="old-versions-body">
-        <details class="month-group">
-          <summary>Tháng 11/2026 <span class="muted">· 3 bản</span></summary>
-        <details class="changelog-item" style="border-left:3px solid #cbd5e1; padding-left:16px; margin-bottom:22px;">
-          <summary><strong>Phiên bản 0.4.6</strong> <span class="muted" style="font-size:13px;">27/11/2026</span></summary>
-          <div class="changelog-body">
-          <p style="font-weight:600; margin:8px 0 4px;">Sửa số liệu sổ sách thuế — nên cập nhật và xem lại sổ trước khi kê khai</p>
-          <ul class="feature-list" style="--card-accent: var(--qlcf);">
-            <li>Sổ tiền đủ khoản hơn: trả nhà cung cấp, mua tài sản, nộp thuế, nộp và rút tiền ngân hàng; có số dư đầu kỳ và số chứng từ</li>
-            <li>Chi phí tính đúng hơn: nguyên liệu theo lượng xuất dùng; không tính tiền nộp ngân hàng, chủ rút tiền, tiền phạt; loại khoản tiền mặt từ 5 triệu đồng</li>
-            <li>Sổ kho theo ngày chứng từ, tồn các kỳ nối nhau</li>
-            <li>Khoá sổ chặn cả huỷ đơn đã thu và huỷ, ghi lùi phiếu nhập, xuất trong kỳ đã khoá</li>
-            <li>In phiếu thu, phiếu chi, phiếu nhập kho, phiếu xuất kho</li>
-            <li>Sổ của bản 0.4.4 và 0.4.5 có thể sai số: sau khi cập nhật hãy xem lại các sổ đã in</li>
-          </ul>
-          </div>
-        </details>
-        <details class="changelog-item" style="border-left:3px solid #cbd5e1; padding-left:16px; margin-bottom:22px;">
-          <summary><strong>Phiên bản 0.4.5</strong> <span class="muted" style="font-size:13px;">25/11/2026</span></summary>
-          <div class="changelog-body">
-          <p style="font-weight:600; margin:8px 0 4px;">Kê khai thuế đầy đủ hơn, mẫu sổ đối chiếu theo văn bản</p>
-          <ul class="feature-list" style="--card-accent: var(--qlcf);">
-            <li>Menu Thuế mới với sơ đồ nghiệp vụ 5 bước: xem hạn nộp, kiểm tra sẵn sàng, tổng hợp số liệu, số liệu để kê khai, đối chiếu và lưu hồ sơ</li>
-            <li>Lịch nghĩa vụ thuế: các hạn khai, nộp theo doanh thu, đánh dấu đã nộp, cảnh báo khi gần hoặc vượt các mốc 1 tỷ, 3 tỷ, 50 tỷ và hạn đăng ký hoá đơn điện tử</li>
-            <li>Tờ khai và mẫu biểu điền sẵn từ sổ sách (xem, in, tải Excel): 01/CNKD, 02/CNKD-TNCN-QTT, 01/TKN-CNKD, giảm 30% thuế TNCN (Nghị định 398/2026), bảng kê thu mua không hoá đơn, định mức nguyên liệu, thông báo địa điểm kinh doanh, số tài khoản, bảng kê tồn kho, máy móc. Đây là bản đối chiếu để nhập vào ứng dụng kê khai của cơ quan thuế, không phải bản nộp</li>
-            <li>Đối chiếu số thuế cơ quan thuế thông báo từng quý với sổ; dự báo ngày chạm ngưỡng và so sánh hai cách tính thuế TNCN</li>
-            <li>Sổ kế toán đối chiếu với Thông tư 152/2025: bố cục sổ S2a, tên các khoản chi ở S2c và phần ký đúng mẫu</li>
-          </ul>
-          </div>
-        </details>
-        <details class="changelog-item" style="border-left:3px solid #cbd5e1; padding-left:16px; margin-bottom:22px;">
-          <summary><strong>Phiên bản 0.4.4</strong> <span class="muted" style="font-size:13px;">16/11/2026</span></summary>
-          <div class="changelog-body">
-          <p style="font-weight:600; margin:8px 0 4px;">Sổ sách và thuế hộ kinh doanh, giảm giá an toàn hơn</p>
-          <ul class="feature-list" style="--card-accent: var(--qlcf);">
-            <li>Sổ sách &amp; thuế: dựng tự động 7 sổ kế toán hộ kinh doanh (S1a, S2a, S2b, S2c, S2d, S2e, S3a) từ bán hàng, nhập hàng, kho và sổ quỹ; xuất Excel, in sổ; tổng hợp thuế GTGT, TNCN ước tính theo quý; chi phí chuyển khoản và chi phí định kỳ; hồ sơ thuế của hộ</li>
-            <li>Kế toán đầy đủ hơn: tài sản cố định và khấu hao, kiểm kê quỹ, chi phí nhân công từ chấm công, đóng sổ cuối tháng có danh sách kiểm tra và khoá sổ</li>
-            <li>Sơ đồ nghiệp vụ: bấm một nhóm ở menu trái, bên phải hiện các bước làm việc, bấm thẳng vào ô chức năng để thao tác</li>
-            <li>Tiền đặt cọc / trả trước của khách (nhận, hoàn, trừ vào đơn khi thanh toán); sổ hoá đơn bán ra (lập nháp từ đơn, tải Excel để phát hành, ghi số hoá đơn); bảng số liệu kê khai thuế quý kèm mức sẵn sàng</li>
-            <li>Đổi điểm tích luỹ thành giảm giá khi thanh toán (bán tại quầy và tại bàn), hạng thành viên theo tổng chi tiêu</li>
-            <li>PIN quản lý: nhân viên giảm giá quá mức cho phép thì quản lý nhập PIN để duyệt, có ghi nhật ký</li>
-            <li>Thông báo trong ngày hiện ở đầu màn hình nhân viên; tìm nhanh bằng Ctrl+K (chức năng, khách, đơn, nhà cung cấp, nguyên liệu)</li>
-            <li>Gộp hồ sơ khách hàng, nhà cung cấp bị nhập trùng; chặn trùng mã số thuế nhà cung cấp</li>
-          </ul>
-          </div>
-        </details>
-        </details>
-        <details class="month-group">
-          <summary>Tháng 10/2026 <span class="muted">· 7 bản</span></summary>
-        <details class="changelog-item" style="border-left:3px solid #cbd5e1; padding-left:16px; margin-bottom:22px;">
-          <summary><strong>Phiên bản 0.4.3</strong> <span class="muted" style="font-size:13px;">29/10/2026</span></summary>
-          <div class="changelog-body">
-          <p style="font-weight:600; margin:8px 0 4px;">Nhập liệu nhanh hơn, có phiếu xuất kho, menu gọn hơn</p>
-          <ul class="feature-list" style="--card-accent: var(--qlcf);">
-            <li>Nhập nhanh ngay tại chỗ: thêm nhà cung cấp mới và nguyên liệu mới ngay trong phiếu nhập (kể cả nhập từ Excel), thêm nguyên liệu khi soạn công thức, tự đặt danh mục ở sổ quỹ, thêm nhanh món ở màn bán hàng</li>
-            <li>Phiếu xuất kho mới: xuất hủy, dùng nội bộ, trả hàng nhà cung cấp; trừ kho ngay, không cho xuất quá tồn, bắt buộc ghi lý do</li>
-            <li>Nhà cung cấp bắt buộc có tên, mã số thuế, địa chỉ; phiếu nhập bắt buộc chọn nhà cung cấp; nhà cung cấp cũ thiếu thông tin được nhắc bổ sung</li>
-            <li>Thêm món mới xong có liên kết mở thẳng màn soạn công thức; chỉnh kho tay bắt buộc ghi lý do (nhập hàng dùng phiếu nhập, hỏng / dùng nội bộ dùng phiếu xuất)</li>
-            <li>Trang Công nợ phải thu / phải trả gom khách còn nợ và nhà cung cấp quán còn nợ vào một chỗ</li>
-            <li>Menu gọn hơn: gom nhóm Nhân sự &amp; ca làm, Giá &amp; khuyến mãi, Trợ giúp; có dải tab chuyển nhanh giữa các trang cùng nhóm</li>
-          </ul>
-          </div>
-        </details>
-        <details class="changelog-item" style="border-left:3px solid #cbd5e1; padding-left:16px; margin-bottom:22px;">
-          <summary><strong>Phiên bản 0.4.2</strong> <span class="muted" style="font-size:13px;">26/10/2026</span></summary>
-          <div class="changelog-body">
-          <p style="font-weight:600; margin:8px 0 4px;">Hỗ trợ ngay lúc đang bán và nhắc việc thông minh hơn</p>
-          <ul class="feature-list" style="--card-accent: var(--qlcf);">
-            <li>POS báo số ly còn làm được theo tồn nguyên liệu ("Còn ~N ly", "Hết nguyên liệu") và cảnh báo khi chọn món sắp hết</li>
-            <li>Gợi ý bán kèm khi khách gọi món: các món khách thường gọi cùng, tính từ đơn 4 tuần gần nhất</li>
-            <li>Đóng ca: kết quả hiện trong khung riêng, kèm gợi ý nguyên nhân khi két lệch (trùng đúng một đơn, một khoản thu hoặc chi trong ca)</li>
-            <li>Khi nguyên liệu tăng giá nhập: nêu rõ món nào đã mỏng lãi và nên bán giá bao nhiêu để đạt biên khoảng 60%</li>
-            <li>Tổng quan báo giờ cao điểm hôm nay / ngày mai có thể thiếu người khi lịch làm việc chưa đủ ca</li>
-          </ul>
-          </div>
-        </details>
-        <details class="changelog-item" style="border-left:3px solid #cbd5e1; padding-left:16px; margin-bottom:22px;">
-          <summary><strong>Phiên bản 0.4.1</strong> <span class="muted" style="font-size:13px;">21/10/2026</span></summary>
-          <div class="changelog-body">
-          <p style="font-weight:600; margin:8px 0 4px;">Chăm sóc khách quen, nhắc sao lưu và bộ cài đáng tin hơn</p>
-          <ul class="feature-list" style="--card-accent: var(--qlcf);">
-            <li>Chăm sóc khách quen: lời nhắn soạn sẵn (chép dán vào Zalo) cho khách sắp sinh nhật và khách lâu không ghé; tạo voucher sinh nhật dùng 1 lần kèm lời chúc</li>
-            <li>Trợ lý thiết lập nhắc sao lưu ra ngoài máy (USB / Google Drive) khi chưa chọn nơi sao lưu hoặc quá vài ngày chưa có bản mới</li>
-            <li>Bộ cài hiển thị đầy đủ nhà phát hành và phiên bản (KT-SOFT); bỏ các tệp chạy ẩn dễ bị phần mềm diệt virus nghi ngờ nhầm; "Dừng QLCF-SOFT" an toàn hơn, không đụng ứng dụng khác</li>
-          </ul>
-        
-          </div>
-        </details>
-        <details class="changelog-item" style="border-left:3px solid #cbd5e1; padding-left:16px; margin-bottom:22px;">
-          <summary><strong>Phiên bản 0.4.0</strong> <span class="muted" style="font-size:13px;">20/10/2026</span></summary>
-          <div class="changelog-body">
-          <p style="font-weight:600; margin:8px 0 4px;">Khách gọi món dễ hơn và trợ lý hỗ trợ người dùng</p>
-          <ul class="feature-list" style="--card-accent: var(--qlcf);">
-            <li>Mã QR tự nối WiFi: nhập WiFi dành cho khách một lần, thẻ bàn in 2 bước — quét ① để tự nối WiFi (khỏi gõ mật khẩu), quét ② để xem thực đơn và gọi món</li>
-            <li>Trợ lý thiết lập trên Tổng quan: chỉ ra chỗ còn thiếu (món chưa có công thức, nguyên liệu chưa có giá vốn, chưa kiểm kê, quên đóng ca...) kèm thanh tiến độ và liên kết để sửa</li>
-            <li>Soạn nháp ghi chú bàn giao tự động khi đóng ca: sắp hết hàng, lô cận date, bàn chưa thanh toán, yêu cầu của khách chưa xử lý</li>
-            <li>Giá bán gợi ý cho món biên lãi còn mỏng (để đạt biên khoảng 60%)</li>
-            <li>Chọn khách quen ngay khi mở bàn: tem pha chế có cảnh báo dị ứng; file Excel nhập nguyên liệu có cột tỷ lệ thành phẩm</li>
-          </ul>
-          </div>
-        </details>
-        <details class="changelog-item" style="border-left:3px solid #cbd5e1; padding-left:16px; margin-bottom:22px;">
-          <summary><strong>Phiên bản 0.3.0</strong> <span class="muted" style="font-size:13px;">19/10/2026</span></summary>
-          <div class="changelog-body">
-          <p style="font-weight:600; margin:8px 0 4px;">Thông minh hơn: gợi ý, phân tích, chăm sóc khách quen</p>
-          <ul class="feature-list" style="--card-accent: var(--qlcf);">
-            <li>Khách quen: ghi dị ứng / kiêng, sở thích, sinh nhật; khi bán, nhập SĐT là hiện món hay gọi (tự tính từ lịch sử mua) và nút "Gọi lại như lần trước"; dị ứng được in lên tem pha chế</li>
-            <li>Tổng quan nhắc khách sắp sinh nhật và khách quen lâu không ghé để chăm sóc</li>
-            <li>Phân tích thông minh: so với mọi tuần cùng thứ, dự báo doanh thu hôm nay và ngày mai, giờ cao điểm, doanh thu theo thứ, hiệu quả từng món (ngôi sao, bán chạy lãi thấp, lãi cao bán chậm...), món hay mua cùng nhau, so sánh các chi nhánh</li>
-            <li>Gợi ý thông minh ngay ở Tổng quan; cảnh báo giá nhập tăng, món lâu không bán được, nhân viên giảm giá cao bất thường</li>
-            <li>Gợi ý đặt hàng theo tốc độ dùng thật: nguyên liệu dùng nhanh được nhắc sớm kèm số ngày còn đủ dùng</li>
-          </ul>
-          <p style="font-weight:600; margin:12px 0 4px;">Kho chặt chẽ hơn</p>
-          <ul class="feature-list" style="--card-accent: var(--qlcf);">
-            <li>Tỷ lệ thành phẩm sau sơ chế (vd cam vắt còn 60%): công thức ghi lượng thành phẩm, kho tự trừ đúng lượng nguyên, giá vốn món chính xác hơn</li>
-            <li>Kiểm tra chất lượng khi nhận hàng: tick "Không đạt" kèm lý do — hàng trả lại không nhập kho, không tính tiền; báo cáo tỷ lệ trả lại theo nhà cung cấp</li>
-            <li>Nhắc "mua rồi mà chưa nhập phiếu": khoản chi quỹ mua nguyên liệu chưa có phiếu nhập khớp, hoặc nguyên liệu đang tồn âm</li>
-            <li>File Excel nhập nguyên liệu có thêm cột tỷ lệ thành phẩm</li>
-          </ul>
-        
-          </div>
-        </details>
-        <details class="changelog-item" style="border-left:3px solid #cbd5e1; padding-left:16px; margin-bottom:22px;">
-          <summary><strong>Phiên bản 0.2.0</strong> <span class="muted" style="font-size:13px;">15/10/2026</span></summary>
-          <div class="changelog-body">
-          <p style="font-weight:600; margin:8px 0 4px;">Vận hành chuẩn cho quán</p>
-          <ul class="feature-list" style="--card-accent: var(--qlcf);">
-            <li>Bàn giao ca: ghi chú lúc đóng ca, ca sau mở POS thấy ngay ghi chú "Bàn giao từ ca trước"</li>
-            <li>Đối soát kho: so nhập, tiêu hao lý thuyết theo công thức và kiểm kê để ra số hao hụt (kèm giá trị), cảnh báo khi hao hụt cao</li>
-            <li>Hạn sử dụng nguyên liệu: nhập HSD ở từng dòng phiếu nhập, cảnh báo hàng cũ sắp hết hạn hoặc quá hạn (theo FIFO) ở trang Nhập hàng và Tổng quan</li>
-            <li>Việc đầu ca / cuối ca (checklist): mẫu mặc định theo quy trình quán cà phê, chủ quán và quản lý sửa danh sách, xem lịch sử 14 ngày ai làm bao nhiêu %</li>
-            <li>Lịch làm việc theo tuần, sao chép từ tuần trước, chặn ca trùng giờ; nhân viên xin đổi ca (trước giờ bắt đầu ít nhất 24 giờ), quản lý duyệt hoặc từ chối</li>
-            <li>Thưởng / phạt kèm lý do trong bảng lương theo kỳ; thực nhận = lương giờ làm + thưởng − phạt</li>
-            <li>Gợi ý đặt hàng: nguyên liệu chạm ngưỡng tối thiểu kèm số lượng gợi ý, chi phí ước tính, thêm thẳng vào phiếu nhập hoặc sao chép gửi nhà cung cấp</li>
-            <li>Dữ liệu mẫu 1 tuần có đủ các mục trên để xem thử</li>
-          </ul>
-          </div>
-        </details>
-        <details class="changelog-item" style="border-left:3px solid #cbd5e1; padding-left:16px; margin-bottom:22px;">
-          <summary><strong>Phiên bản 0.1.0</strong> <span class="muted" style="font-size:13px;">14/10/2026</span></summary>
-          <div class="changelog-body">
-          <p style="font-weight:600; margin:8px 0 4px;">Tính năng</p>
-          <ul class="feature-list" style="--card-accent: var(--qlcf);">
-            <li>Bán hàng bấm ly (size/đường/đá/topping), in tem ly theo số ly, màn hình pha chế, quản lý khu vực – bàn và bàn đặt trước</li>
-            <li>Thực đơn, giá theo ca/khu vực, voucher; mã QR chuyển khoản VietQR</li>
-            <li>Kho nguyên liệu, nhập hàng, công thức pha chế, tự trừ kho khi bán, cảnh báo sắp hết, báo cáo giá vốn/lợi nhuận theo món</li>
-            <li>Mở/đóng ca đối chiếu tiền mặt, sổ quỹ, báo cáo bán hàng và biểu đồ doanh thu</li>
-            <li>Chấm công theo ca, bảng lương theo giờ, nhiều chi nhánh, phân quyền chủ quán / quản lý / thu ngân</li>
-            <li>Điều khoản sử dụng hiển thị khi cài đặt, giấy phép thư viện bên thứ ba, sao lưu và khôi phục dữ liệu</li>
-          </ul>
-          </div>
-        </details>
-        </details>
+
+    <details class="changelog-item" style="border-left:3px solid #cbd5e1; padding-left:16px; margin-bottom:22px;">
+      <summary><strong>Phiên bản 0.4.6</strong> <span class="muted" style="font-size:13px;">27/11/2026</span></summary>
+      <div class="changelog-body">
+      <p style="font-weight:600; margin:8px 0 4px;">Sửa số liệu sổ sách thuế — nên cập nhật và xem lại sổ trước khi kê khai</p>
+      <ul class="feature-list" style="--card-accent: var(--qlcf);">
+        <li>Sổ tiền đủ khoản hơn: trả nhà cung cấp, mua tài sản, nộp thuế, nộp và rút tiền ngân hàng; có số dư đầu kỳ và số chứng từ</li>
+        <li>Chi phí tính đúng hơn: nguyên liệu theo lượng xuất dùng; không tính tiền nộp ngân hàng, chủ rút tiền, tiền phạt; loại khoản tiền mặt từ 5 triệu đồng</li>
+        <li>Sổ kho theo ngày chứng từ, tồn các kỳ nối nhau</li>
+        <li>Khoá sổ chặn cả huỷ đơn đã thu và huỷ, ghi lùi phiếu nhập, xuất trong kỳ đã khoá</li>
+        <li>In phiếu thu, phiếu chi, phiếu nhập kho, phiếu xuất kho</li>
+        <li>Sổ của bản 0.4.4 và 0.4.5 có thể sai số: sau khi cập nhật hãy xem lại các sổ đã in</li>
+      </ul>
       </div>
     </details>
 
+    <details class="changelog-item" style="border-left:3px solid #cbd5e1; padding-left:16px; margin-bottom:22px;">
+      <summary><strong>Phiên bản 0.4.5</strong> <span class="muted" style="font-size:13px;">25/11/2026</span></summary>
+      <div class="changelog-body">
+      <p style="font-weight:600; margin:8px 0 4px;">Kê khai thuế đầy đủ hơn, mẫu sổ đối chiếu theo văn bản</p>
+      <ul class="feature-list" style="--card-accent: var(--qlcf);">
+        <li>Menu Thuế mới với sơ đồ nghiệp vụ 5 bước: xem hạn nộp, kiểm tra sẵn sàng, tổng hợp số liệu, số liệu để kê khai, đối chiếu và lưu hồ sơ</li>
+        <li>Lịch nghĩa vụ thuế: các hạn khai, nộp theo doanh thu, đánh dấu đã nộp, cảnh báo khi gần hoặc vượt các mốc 1 tỷ, 3 tỷ, 50 tỷ và hạn đăng ký hoá đơn điện tử</li>
+        <li>Tờ khai và mẫu biểu điền sẵn từ sổ sách (xem, in, tải Excel): 01/CNKD, 02/CNKD-TNCN-QTT, 01/TKN-CNKD, giảm 30% thuế TNCN (Nghị định 398/2026), bảng kê thu mua không hoá đơn, định mức nguyên liệu, thông báo địa điểm kinh doanh, số tài khoản, bảng kê tồn kho, máy móc. Đây là bản đối chiếu để nhập vào ứng dụng kê khai của cơ quan thuế, không phải bản nộp</li>
+        <li>Đối chiếu số thuế cơ quan thuế thông báo từng quý với sổ; dự báo ngày chạm ngưỡng và so sánh hai cách tính thuế TNCN</li>
+        <li>Sổ kế toán đối chiếu với Thông tư 152/2025: bố cục sổ S2a, tên các khoản chi ở S2c và phần ký đúng mẫu</li>
+      </ul>
+      </div>
+    </details>
 
+    <details class="changelog-item" style="border-left:3px solid #cbd5e1; padding-left:16px; margin-bottom:22px;">
+      <summary><strong>Phiên bản 0.4.4</strong> <span class="muted" style="font-size:13px;">16/11/2026</span></summary>
+      <div class="changelog-body">
+      <p style="font-weight:600; margin:8px 0 4px;">Sổ sách và thuế hộ kinh doanh, giảm giá an toàn hơn</p>
+      <ul class="feature-list" style="--card-accent: var(--qlcf);">
+        <li>Sổ sách &amp; thuế: dựng tự động 7 sổ kế toán hộ kinh doanh (S1a, S2a, S2b, S2c, S2d, S2e, S3a) từ bán hàng, nhập hàng, kho và sổ quỹ; xuất Excel, in sổ; tổng hợp thuế GTGT, TNCN ước tính theo quý; chi phí chuyển khoản và chi phí định kỳ; hồ sơ thuế của hộ</li>
+        <li>Kế toán đầy đủ hơn: tài sản cố định và khấu hao, kiểm kê quỹ, chi phí nhân công từ chấm công, đóng sổ cuối tháng có danh sách kiểm tra và khoá sổ</li>
+        <li>Sơ đồ nghiệp vụ: bấm một nhóm ở menu trái, bên phải hiện các bước làm việc, bấm thẳng vào ô chức năng để thao tác</li>
+        <li>Tiền đặt cọc / trả trước của khách (nhận, hoàn, trừ vào đơn khi thanh toán); sổ hoá đơn bán ra (lập nháp từ đơn, tải Excel để phát hành, ghi số hoá đơn); bảng số liệu kê khai thuế quý kèm mức sẵn sàng</li>
+        <li>Đổi điểm tích luỹ thành giảm giá khi thanh toán (bán tại quầy và tại bàn), hạng thành viên theo tổng chi tiêu</li>
+        <li>PIN quản lý: nhân viên giảm giá quá mức cho phép thì quản lý nhập PIN để duyệt, có ghi nhật ký</li>
+        <li>Thông báo trong ngày hiện ở đầu màn hình nhân viên; tìm nhanh bằng Ctrl+K (chức năng, khách, đơn, nhà cung cấp, nguyên liệu)</li>
+        <li>Gộp hồ sơ khách hàng, nhà cung cấp bị nhập trùng; chặn trùng mã số thuế nhà cung cấp</li>
+      </ul>
+      </div>
+    </details>
+
+    <details class="changelog-item" style="border-left:3px solid #cbd5e1; padding-left:16px; margin-bottom:22px;">
+      <summary><strong>Phiên bản 0.4.3</strong> <span class="muted" style="font-size:13px;">29/10/2026</span></summary>
+      <div class="changelog-body">
+      <p style="font-weight:600; margin:8px 0 4px;">Nhập liệu nhanh hơn, có phiếu xuất kho, menu gọn hơn</p>
+      <ul class="feature-list" style="--card-accent: var(--qlcf);">
+        <li>Nhập nhanh ngay tại chỗ: thêm nhà cung cấp mới và nguyên liệu mới ngay trong phiếu nhập (kể cả nhập từ Excel), thêm nguyên liệu khi soạn công thức, tự đặt danh mục ở sổ quỹ, thêm nhanh món ở màn bán hàng</li>
+        <li>Phiếu xuất kho mới: xuất hủy, dùng nội bộ, trả hàng nhà cung cấp; trừ kho ngay, không cho xuất quá tồn, bắt buộc ghi lý do</li>
+        <li>Nhà cung cấp bắt buộc có tên, mã số thuế, địa chỉ; phiếu nhập bắt buộc chọn nhà cung cấp; nhà cung cấp cũ thiếu thông tin được nhắc bổ sung</li>
+        <li>Thêm món mới xong có liên kết mở thẳng màn soạn công thức; chỉnh kho tay bắt buộc ghi lý do (nhập hàng dùng phiếu nhập, hỏng / dùng nội bộ dùng phiếu xuất)</li>
+        <li>Trang Công nợ phải thu / phải trả gom khách còn nợ và nhà cung cấp quán còn nợ vào một chỗ</li>
+        <li>Menu gọn hơn: gom nhóm Nhân sự &amp; ca làm, Giá &amp; khuyến mãi, Trợ giúp; có dải tab chuyển nhanh giữa các trang cùng nhóm</li>
+      </ul>
+      </div>
+    </details>
+
+    <details class="changelog-item" style="border-left:3px solid #cbd5e1; padding-left:16px; margin-bottom:22px;">
+      <summary><strong>Phiên bản 0.4.2</strong> <span class="muted" style="font-size:13px;">26/10/2026</span></summary>
+      <div class="changelog-body">
+      <p style="font-weight:600; margin:8px 0 4px;">Hỗ trợ ngay lúc đang bán và nhắc việc thông minh hơn</p>
+      <ul class="feature-list" style="--card-accent: var(--qlcf);">
+        <li>POS báo số ly còn làm được theo tồn nguyên liệu ("Còn ~N ly", "Hết nguyên liệu") và cảnh báo khi chọn món sắp hết</li>
+        <li>Gợi ý bán kèm khi khách gọi món: các món khách thường gọi cùng, tính từ đơn 4 tuần gần nhất</li>
+        <li>Đóng ca: kết quả hiện trong khung riêng, kèm gợi ý nguyên nhân khi két lệch (trùng đúng một đơn, một khoản thu hoặc chi trong ca)</li>
+        <li>Khi nguyên liệu tăng giá nhập: nêu rõ món nào đã mỏng lãi và nên bán giá bao nhiêu để đạt biên khoảng 60%</li>
+        <li>Tổng quan báo giờ cao điểm hôm nay / ngày mai có thể thiếu người khi lịch làm việc chưa đủ ca</li>
+      </ul>
+      </div>
+    </details>
+
+    <details class="changelog-item" style="border-left:3px solid #cbd5e1; padding-left:16px; margin-bottom:22px;">
+      <summary><strong>Phiên bản 0.4.1</strong> <span class="muted" style="font-size:13px;">21/10/2026</span></summary>
+      <div class="changelog-body">
+      <p style="font-weight:600; margin:8px 0 4px;">Chăm sóc khách quen, nhắc sao lưu và bộ cài đáng tin hơn</p>
+      <ul class="feature-list" style="--card-accent: var(--qlcf);">
+        <li>Chăm sóc khách quen: lời nhắn soạn sẵn (chép dán vào Zalo) cho khách sắp sinh nhật và khách lâu không ghé; tạo voucher sinh nhật dùng 1 lần kèm lời chúc</li>
+        <li>Trợ lý thiết lập nhắc sao lưu ra ngoài máy (USB / Google Drive) khi chưa chọn nơi sao lưu hoặc quá vài ngày chưa có bản mới</li>
+        <li>Bộ cài hiển thị đầy đủ nhà phát hành và phiên bản (KT-SOFT); bỏ các tệp chạy ẩn dễ bị phần mềm diệt virus nghi ngờ nhầm; "Dừng QLCF-SOFT" an toàn hơn, không đụng ứng dụng khác</li>
+      </ul>
+    
+      </div>
+    </details>
+
+    <details class="changelog-item" style="border-left:3px solid #cbd5e1; padding-left:16px; margin-bottom:22px;">
+      <summary><strong>Phiên bản 0.4.0</strong> <span class="muted" style="font-size:13px;">20/10/2026</span></summary>
+      <div class="changelog-body">
+      <p style="font-weight:600; margin:8px 0 4px;">Khách gọi món dễ hơn và trợ lý hỗ trợ người dùng</p>
+      <ul class="feature-list" style="--card-accent: var(--qlcf);">
+        <li>Mã QR tự nối WiFi: nhập WiFi dành cho khách một lần, thẻ bàn in 2 bước — quét ① để tự nối WiFi (khỏi gõ mật khẩu), quét ② để xem thực đơn và gọi món</li>
+        <li>Trợ lý thiết lập trên Tổng quan: chỉ ra chỗ còn thiếu (món chưa có công thức, nguyên liệu chưa có giá vốn, chưa kiểm kê, quên đóng ca...) kèm thanh tiến độ và liên kết để sửa</li>
+        <li>Soạn nháp ghi chú bàn giao tự động khi đóng ca: sắp hết hàng, lô cận date, bàn chưa thanh toán, yêu cầu của khách chưa xử lý</li>
+        <li>Giá bán gợi ý cho món biên lãi còn mỏng (để đạt biên khoảng 60%)</li>
+        <li>Chọn khách quen ngay khi mở bàn: tem pha chế có cảnh báo dị ứng; file Excel nhập nguyên liệu có cột tỷ lệ thành phẩm</li>
+      </ul>
+      </div>
+    </details>
+
+    <details class="changelog-item" style="border-left:3px solid #cbd5e1; padding-left:16px; margin-bottom:22px;">
+      <summary><strong>Phiên bản 0.3.0</strong> <span class="muted" style="font-size:13px;">19/10/2026</span></summary>
+      <div class="changelog-body">
+      <p style="font-weight:600; margin:8px 0 4px;">Thông minh hơn: gợi ý, phân tích, chăm sóc khách quen</p>
+      <ul class="feature-list" style="--card-accent: var(--qlcf);">
+        <li>Khách quen: ghi dị ứng / kiêng, sở thích, sinh nhật; khi bán, nhập SĐT là hiện món hay gọi (tự tính từ lịch sử mua) và nút "Gọi lại như lần trước"; dị ứng được in lên tem pha chế</li>
+        <li>Tổng quan nhắc khách sắp sinh nhật và khách quen lâu không ghé để chăm sóc</li>
+        <li>Phân tích thông minh: so với mọi tuần cùng thứ, dự báo doanh thu hôm nay và ngày mai, giờ cao điểm, doanh thu theo thứ, hiệu quả từng món (ngôi sao, bán chạy lãi thấp, lãi cao bán chậm...), món hay mua cùng nhau, so sánh các chi nhánh</li>
+        <li>Gợi ý thông minh ngay ở Tổng quan; cảnh báo giá nhập tăng, món lâu không bán được, nhân viên giảm giá cao bất thường</li>
+        <li>Gợi ý đặt hàng theo tốc độ dùng thật: nguyên liệu dùng nhanh được nhắc sớm kèm số ngày còn đủ dùng</li>
+      </ul>
+      <p style="font-weight:600; margin:12px 0 4px;">Kho chặt chẽ hơn</p>
+      <ul class="feature-list" style="--card-accent: var(--qlcf);">
+        <li>Tỷ lệ thành phẩm sau sơ chế (vd cam vắt còn 60%): công thức ghi lượng thành phẩm, kho tự trừ đúng lượng nguyên, giá vốn món chính xác hơn</li>
+        <li>Kiểm tra chất lượng khi nhận hàng: tick "Không đạt" kèm lý do — hàng trả lại không nhập kho, không tính tiền; báo cáo tỷ lệ trả lại theo nhà cung cấp</li>
+        <li>Nhắc "mua rồi mà chưa nhập phiếu": khoản chi quỹ mua nguyên liệu chưa có phiếu nhập khớp, hoặc nguyên liệu đang tồn âm</li>
+        <li>File Excel nhập nguyên liệu có thêm cột tỷ lệ thành phẩm</li>
+      </ul>
+    
+      </div>
+    </details>
+
+    <details class="changelog-item" style="border-left:3px solid #cbd5e1; padding-left:16px; margin-bottom:22px;">
+      <summary><strong>Phiên bản 0.2.0</strong> <span class="muted" style="font-size:13px;">15/10/2026</span></summary>
+      <div class="changelog-body">
+      <p style="font-weight:600; margin:8px 0 4px;">Vận hành chuẩn cho quán</p>
+      <ul class="feature-list" style="--card-accent: var(--qlcf);">
+        <li>Bàn giao ca: ghi chú lúc đóng ca, ca sau mở POS thấy ngay ghi chú "Bàn giao từ ca trước"</li>
+        <li>Đối soát kho: so nhập, tiêu hao lý thuyết theo công thức và kiểm kê để ra số hao hụt (kèm giá trị), cảnh báo khi hao hụt cao</li>
+        <li>Hạn sử dụng nguyên liệu: nhập HSD ở từng dòng phiếu nhập, cảnh báo hàng cũ sắp hết hạn hoặc quá hạn (theo FIFO) ở trang Nhập hàng và Tổng quan</li>
+        <li>Việc đầu ca / cuối ca (checklist): mẫu mặc định theo quy trình quán cà phê, chủ quán và quản lý sửa danh sách, xem lịch sử 14 ngày ai làm bao nhiêu %</li>
+        <li>Lịch làm việc theo tuần, sao chép từ tuần trước, chặn ca trùng giờ; nhân viên xin đổi ca (trước giờ bắt đầu ít nhất 24 giờ), quản lý duyệt hoặc từ chối</li>
+        <li>Thưởng / phạt kèm lý do trong bảng lương theo kỳ; thực nhận = lương giờ làm + thưởng − phạt</li>
+        <li>Gợi ý đặt hàng: nguyên liệu chạm ngưỡng tối thiểu kèm số lượng gợi ý, chi phí ước tính, thêm thẳng vào phiếu nhập hoặc sao chép gửi nhà cung cấp</li>
+        <li>Dữ liệu mẫu 1 tuần có đủ các mục trên để xem thử</li>
+      </ul>
+      </div>
+    </details>
+
+    <details class="changelog-item" style="border-left:3px solid #cbd5e1; padding-left:16px; margin-bottom:22px;">
+      <summary><strong>Phiên bản 0.1.0</strong> <span class="muted" style="font-size:13px;">14/10/2026</span></summary>
+      <div class="changelog-body">
+      <p style="font-weight:600; margin:8px 0 4px;">Tính năng</p>
+      <ul class="feature-list" style="--card-accent: var(--qlcf);">
+        <li>Bán hàng bấm ly (size/đường/đá/topping), in tem ly theo số ly, màn hình pha chế, quản lý khu vực – bàn và bàn đặt trước</li>
+        <li>Thực đơn, giá theo ca/khu vực, voucher; mã QR chuyển khoản VietQR</li>
+        <li>Kho nguyên liệu, nhập hàng, công thức pha chế, tự trừ kho khi bán, cảnh báo sắp hết, báo cáo giá vốn/lợi nhuận theo món</li>
+        <li>Mở/đóng ca đối chiếu tiền mặt, sổ quỹ, báo cáo bán hàng và biểu đồ doanh thu</li>
+        <li>Chấm công theo ca, bảng lương theo giờ, nhiều chi nhánh, phân quyền chủ quán / quản lý / thu ngân</li>
+        <li>Điều khoản sử dụng hiển thị khi cài đặt, giấy phép thư viện bên thứ ba, sao lưu và khôi phục dữ liệu</li>
+      </ul>
+      </div>
+    </details>
   </div>
 </section>
 
@@ -345,7 +357,7 @@ $daDanhGia = !empty($_COOKIE['danhgia_qlcf-soft']);
       </p>
     </div>
     <div class="cta-row">
-      <a href="download.php?p=qlcf-soft" class="btn">⬇️ Tải bản 0.5.0 mới nhất</a>
+      <a href="download.php?p=qlcf-soft" class="btn">⬇️ Tải bản mới nhất</a>
     </div>
   </div>
 </section>
