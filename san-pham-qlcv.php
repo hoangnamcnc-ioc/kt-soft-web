@@ -19,7 +19,7 @@ $daDanhGia = !empty($_COOKIE['danhgia_qlcv']);
       dõi hiệu suất từng phòng ban — không cần trao đổi qua nhiều nhóm chat rời rạc.
     </p>
     <div class="cta-row">
-      <a href="download.php?p=qlcv" class="btn" style="background:var(--qlcv);">⬇️ Tải về dùng thử</a>
+      <a href="download.php?p=qlcv" class="btn" style="background:var(--qlcv);">⬇️ Miễn phí 1 năm</a>
       <a href="lien-he.php" class="btn btn-ghost">Yêu cầu triển khai</a>
     </div>
 

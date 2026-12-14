@@ -16,7 +16,7 @@ $hkdBg = '#f0fdfa';
       Chạy trên trình duyệt, không cần cài đặt.
     </p>
     <div class="cta-row">
-      <a href="https://hkd.kt-soft.vn/" class="btn" style="background:<?= $hkd ?>;" target="_blank" rel="noopener">Dùng thử bằng dữ liệu mẫu →</a>
+      <a href="https://hkd.kt-soft.vn/" class="btn" style="background:<?= $hkd ?>;" target="_blank" rel="noopener">Miễn phí 1 năm →</a>
       <a href="lien-he.php" class="btn btn-ghost">Yêu cầu tư vấn</a>
     </div>
     <p class="muted" style="font-size:13px;margin:10px 0 0;">Trang đăng nhập có sẵn nút dùng thử, không cần đăng ký. Dữ liệu mẫu dùng chung nên có thể bị người khác sửa; muốn dùng thật hãy đăng ký tài khoản riêng.</p>
@@ -90,7 +90,7 @@ $hkdBg = '#f0fdfa';
           <li>Trợ lý gợi ý, cảnh báo thiếu sót: phiếu bán chưa có hóa đơn, chưa lập bảng lương, số liệu bất thường</li>
         </ul>
         <div class="cta-row">
-          <a href="https://hkd.kt-soft.vn/" class="btn" style="background:<?= $hkd ?>;" target="_blank" rel="noopener">Xem bản dùng thử →</a>
+          <a href="https://hkd.kt-soft.vn/" class="btn" style="background:<?= $hkd ?>;" target="_blank" rel="noopener">Miễn phí 1 năm →</a>
         </div>
       </div>
       <figure class="shot"><div class="shot-bar"><i></i><i></i><i></i></div><img src="assets/img/shots/hkd-thue.jpg" alt="Lịch nghĩa vụ thuế và doanh thu lũy kế so với các mốc 1 tỷ, 3 tỷ, 50 tỷ trong Kế toán HKD" width="1366" height="800" loading="lazy"><figcaption>Lịch nghĩa vụ thuế: doanh thu lũy kế so với các mốc và hạn nộp từng kỳ.</figcaption></figure>
@@ -293,7 +293,7 @@ $hkdBg = '#f0fdfa';
       <p style="margin:0;">Mở bằng trình duyệt, hoặc liên hệ để được tư vấn cách thiết lập cho hộ kinh doanh của bạn.</p>
     </div>
     <div class="cta-row" style="margin:0;">
-      <a href="https://hkd.kt-soft.vn/" class="btn" style="background:<?= $hkd ?>;" target="_blank" rel="noopener">Dùng thử →</a>
+      <a href="https://hkd.kt-soft.vn/" class="btn" style="background:<?= $hkd ?>;" target="_blank" rel="noopener">Miễn phí 1 năm →</a>
       <a href="lien-he.php" class="btn btn-ghost">Liên hệ</a>
     </div>
   </div>

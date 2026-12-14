@@ -19,7 +19,7 @@ $daDanhGia = !empty($_COOKIE['danhgia_ke-toan']);
       không cần thuê kế toán dịch vụ cho những nghiệp vụ cơ bản hàng ngày.
     </p>
     <div class="cta-row">
-      <a href="download.php?p=ke-toan" class="btn" style="background:var(--ketoan);">⬇️ Tải về dùng miễn phí</a>
+      <a href="download.php?p=ke-toan" class="btn" style="background:var(--ketoan);">⬇️ Miễn phí 1 năm</a>
       <a href="https://hocketoanthue.vn/phan-mem" class="btn btn-ghost" target="_blank" rel="noopener">Xem tại hocketoanthue.vn →</a>
     </div>
 
@@ -70,7 +70,7 @@ $daDanhGia = !empty($_COOKIE['danhgia_ke-toan']);
           <li>Xuất báo cáo, bảng kê dạng Excel/XML để nộp cơ quan thuế</li>
         </ul>
         <div class="cta-row">
-          <a href="download.php?p=ke-toan" class="btn" style="background:var(--ketoan);">⬇️ Tải về dùng miễn phí</a>
+          <a href="download.php?p=ke-toan" class="btn" style="background:var(--ketoan);">⬇️ Miễn phí 1 năm</a>
         </div>
       </div>
       <figure class="shot"><div class="shot-bar"><i></i><i></i><i></i></div><img src="assets/img/shots/kt-bao-cao-tc.jpg" alt="Báo cáo tài chính trong KT-SOFT" width="1366" height="800" loading="lazy"><figcaption>Bảng cân đối số phát sinh và báo cáo tài chính</figcaption></figure>
@@ -96,7 +96,7 @@ $daDanhGia = !empty($_COOKIE['danhgia_ke-toan']);
           <li>Mật khẩu người dùng được mã hóa, toàn bộ dữ liệu lưu trên máy của bạn</li>
         </ul>
         <div class="cta-row">
-          <a href="download.php?p=ke-toan" class="btn" style="background:var(--ketoan);">⬇️ Tải về dùng miễn phí</a>
+          <a href="download.php?p=ke-toan" class="btn" style="background:var(--ketoan);">⬇️ Miễn phí 1 năm</a>
         </div>
       </div>
     </div>

@@ -19,7 +19,7 @@ $daDanhGia = !empty($_COOKIE['danhgia_qlbh-soft']);
       cho quầy tạp hóa và siêu thị mini: bán nhanh, dễ dùng, không rườm rà.
     </p>
     <div class="cta-row">
-      <a href="download.php?p=qlbh-soft" class="btn">⬇️ Tải về dùng miễn phí</a>
+      <a href="download.php?p=qlbh-soft" class="btn">⬇️ Miễn phí 1 năm</a>
       <a href="lien-he.php" class="btn btn-ghost">Yêu cầu tư vấn</a>
     </div>
 
@@ -91,7 +91,7 @@ $daDanhGia = !empty($_COOKIE['danhgia_qlbh-soft']);
           <li>Toàn bộ dữ liệu lưu trên máy của bạn, không phụ thuộc bên thứ ba</li>
         </ul>
         <div class="cta-row">
-          <a href="download.php?p=qlbh-soft" class="btn">⬇️ Tải về dùng miễn phí</a>
+          <a href="download.php?p=qlbh-soft" class="btn">⬇️ Miễn phí 1 năm</a>
         </div>
       </div>
     </div>
@@ -650,7 +650,7 @@ $daDanhGia = !empty($_COOKIE['danhgia_qlbh-soft']);
         <h2>Cửa hàng của bạn có phù hợp với QLBH-SOFT?</h2>
         <p>Phù hợp nhất với 1 cửa hàng, 1 máy tính bán hàng. Nếu cần quản lý nhiều chi nhánh, tham khảo thêm QLBH-CLOUD.</p>
       </div>
-      <a href="download.php?p=qlbh-soft" class="btn">⬇️ Tải về dùng miễn phí</a>
+      <a href="download.php?p=qlbh-soft" class="btn">⬇️ Miễn phí 1 năm</a>
     </div>
   </div>
 </section>

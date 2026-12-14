@@ -20,7 +20,7 @@ $daDanhGia = !empty($_COOKIE['danhgia_qlcf-soft']);
       hoặc cả chuỗi nhiều chi nhánh.
     </p>
     <div class="cta-row">
-      <a href="download.php?p=qlcf-soft" class="btn">⬇️ Tải về dùng miễn phí</a>
+      <a href="download.php?p=qlcf-soft" class="btn">⬇️ Miễn phí 1 năm</a>
       <a href="lien-he.php" class="btn btn-ghost">Yêu cầu tư vấn</a>
     </div>
 
@@ -103,7 +103,7 @@ $daDanhGia = !empty($_COOKIE['danhgia_qlcf-soft']);
           <li>Sao lưu và khôi phục dữ liệu ngay trong phần mềm; dữ liệu lưu trên máy của bạn</li>
         </ul>
         <div class="cta-row">
-          <a href="download.php?p=qlcf-soft" class="btn">⬇️ Tải về dùng miễn phí</a>
+          <a href="download.php?p=qlcf-soft" class="btn">⬇️ Miễn phí 1 năm</a>
         </div>
       </div>
     </div>
@@ -377,7 +377,7 @@ $daDanhGia = !empty($_COOKIE['danhgia_qlcf-soft']);
         <h2>Quán của bạn có phù hợp với QLCF-SOFT?</h2>
         <p>Phù hợp quán cà phê, trà sữa, quán nước từ một đến nhiều chi nhánh. Quán bán lẻ tạp hóa, siêu thị mini nên xem thêm QLBH-SOFT hoặc QLBH-CLOUD.</p>
       </div>
-      <a href="download.php?p=qlcf-soft" class="btn">⬇️ Tải về dùng miễn phí</a>
+      <a href="download.php?p=qlcf-soft" class="btn">⬇️ Miễn phí 1 năm</a>
     </div>
   </div>
 </section>

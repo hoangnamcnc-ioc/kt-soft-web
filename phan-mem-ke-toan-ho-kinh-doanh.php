@@ -51,7 +51,7 @@ require_once __DIR__ . '/inc_header.php';
     </div>
     <div class="product-grid">
 <div class="product-card" style="--card-accent: var(--ketoan); --card-bg: var(--ketoan-bg);"><div class="icon-blob">🧾</div><span class="tag">🧾 Cài trên máy · Thông tư 133/2016</span><h3>KT-SOFT Kế toán</h3><p>Sổ sách theo Thông tư 133/2016/TT-BTC, hóa đơn đầu vào/đầu ra, tờ khai thuế, phát hành hóa đơn điện tử qua Viettel S-Invoice.</p><a href="san-pham-ke-toan.php" class="card-link">Xem chi tiết →</a> &nbsp; <a href="download.php?p=ke-toan" class="card-link">Tải KT-SOFT Kế toán →</a></div>
-<div class="product-card" style="--card-accent: var(--qlbh2); --card-bg: var(--qlbh2-bg);"><div class="icon-blob">🛒</div><span class="tag">☁️ Chạy trên trình duyệt · Đa chi nhánh</span><h3>QLBH-CLOUD</h3><p>Bán hàng POS, kho, lô/hạn dùng, công nợ, khuyến mại, sổ quỹ và phân tích kinh doanh — truy cập từ máy tính hoặc điện thoại, không cần cài đặt.</p><a href="san-pham-qlbh2.php" class="card-link">Xem chi tiết →</a> &nbsp; <a href="https://app.kt-soft.vn/dang-ky.php" class="card-link" target="_blank" rel="noopener">Dùng thử QLBH-CLOUD miễn phí 12 tháng →</a></div>
+<div class="product-card" style="--card-accent: var(--qlbh2); --card-bg: var(--qlbh2-bg);"><div class="icon-blob">🛒</div><span class="tag">☁️ Chạy trên trình duyệt · Đa chi nhánh</span><h3>QLBH-CLOUD</h3><p>Bán hàng POS, kho, lô/hạn dùng, công nợ, khuyến mại, sổ quỹ và phân tích kinh doanh — truy cập từ máy tính hoặc điện thoại, không cần cài đặt.</p><a href="san-pham-qlbh2.php" class="card-link">Xem chi tiết →</a> &nbsp; <a href="https://app.kt-soft.vn/dang-ky.php" class="card-link" target="_blank" rel="noopener">QLBH-CLOUD: Miễn phí 1 năm →</a></div>
     </div>
   </div>
 </section>

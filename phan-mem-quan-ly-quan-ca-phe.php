@@ -11,7 +11,7 @@ require_once __DIR__ . '/inc_header.php';
     <h1>Phần mềm quản lý quán cà phê, trà sữa — bấm ly nhanh, trừ nguyên liệu tự động</h1>
     <p class="lead">Giờ cao điểm khách xếp hàng, ly nào cũng khác size, đường, đá, topping. QLCF-SOFT giúp thu ngân bấm vài lần là xong, pha chế nhìn màn hình là làm, và cuối ca biết chính xác hao hụt.</p>
     <div class="cta-row">
-      <a href="download.php?p=qlcf-soft" class="btn">Tải QLCF-SOFT miễn phí</a>
+      <a href="download.php?p=qlcf-soft" class="btn">⬇️ QLCF-SOFT: Miễn phí 1 năm</a>
       <a href="lien-he.php" class="btn btn-ghost">Yêu cầu tư vấn</a>
     </div>
   </div>
@@ -50,7 +50,7 @@ require_once __DIR__ . '/inc_header.php';
       <h2>Chọn phần mềm cho đúng nhu cầu</h2>
     </div>
     <div class="product-grid">
-<div class="product-card" style="--card-accent: var(--qlcf); --card-bg: var(--qlcf-bg);"><div class="icon-blob">☕</div><span class="tag">☕ Cài trên máy Windows</span><h3>QLCF-SOFT</h3><p>Bán hàng bấm ly theo size/đường/đá/topping, in tem ly, màn hình pha chế, công thức tự trừ kho nguyên liệu và chốt ca.</p><a href="san-pham-qlcf-soft.php" class="card-link">Xem chi tiết →</a> &nbsp; <a href="download.php?p=qlcf-soft" class="card-link">Tải QLCF-SOFT miễn phí →</a></div>
+<div class="product-card" style="--card-accent: var(--qlcf); --card-bg: var(--qlcf-bg);"><div class="icon-blob">☕</div><span class="tag">☕ Cài trên máy Windows</span><h3>QLCF-SOFT</h3><p>Bán hàng bấm ly theo size/đường/đá/topping, in tem ly, màn hình pha chế, công thức tự trừ kho nguyên liệu và chốt ca.</p><a href="san-pham-qlcf-soft.php" class="card-link">Xem chi tiết →</a> &nbsp; <a href="download.php?p=qlcf-soft" class="card-link">⬇️ QLCF-SOFT: Miễn phí 1 năm →</a></div>
     </div>
   </div>
 </section>
@@ -74,7 +74,7 @@ require_once __DIR__ . '/inc_header.php';
         <h2>Bắt đầu ngay hôm nay</h2>
         <p>Dùng thử không rủi ro, cần tư vấn chọn phần mềm phù hợp thì để lại thông tin, KT-SOFT liên hệ lại.</p>
       </div>
-      <a href="download.php?p=qlcf-soft" class="btn">Tải QLCF-SOFT miễn phí</a>
+      <a href="download.php?p=qlcf-soft" class="btn">⬇️ QLCF-SOFT: Miễn phí 1 năm</a>
     </div>
   </div>
 </section>

@@ -13,7 +13,7 @@ require_once __DIR__ . '/inc_header.php';
       dòng tiền — tất cả trong một phần mềm chạy trực tiếp trên web, không cần cài đặt.
     </p>
     <div class="cta-row">
-      <a href="https://app.kt-soft.vn/dang-ky.php" class="btn" target="_blank" rel="noopener">Dùng thử ngay →</a>
+      <a href="https://app.kt-soft.vn/dang-ky.php" class="btn" target="_blank" rel="noopener">Miễn phí 1 năm →</a>
       <a href="lien-he.php" class="btn btn-ghost">Yêu cầu tư vấn</a>
     </div>
     <figure class="shot hero-shot"><div class="shot-bar"><i></i><i></i><i></i></div><img src="assets/img/shots/cloud-phan-tich.jpg" alt="Màn hình phân tích kinh doanh của QLBH-CLOUD" width="1366" height="800" loading="lazy"><figcaption>Điểm sức khỏe cửa hàng và dự báo dòng tiền (dữ liệu mẫu)</figcaption></figure>
@@ -88,7 +88,7 @@ require_once __DIR__ . '/inc_header.php';
           <li>Cảnh báo bất thường (huỷ đơn lạ, két lệch, hao hụt lặp lại) và trợ lý hỏi đáp bằng tiếng Việt: "hôm nay bán bao nhiêu?"</li>
         </ul>
         <div class="cta-row">
-          <a href="https://app.kt-soft.vn/dang-ky.php" class="btn" target="_blank" rel="noopener">Trải nghiệm QLBH-CLOUD →</a>
+          <a href="https://app.kt-soft.vn/dang-ky.php" class="btn" target="_blank" rel="noopener">QLBH-CLOUD: Miễn phí 1 năm →</a>
         </div>
       </div>
       <figure class="shot"><div class="shot-bar"><i></i><i></i><i></i></div><img src="assets/img/shots/cloud-bao-cao.jpg" alt="Báo cáo doanh thu, lãi gộp, sản phẩm bán chạy trong QLBH-CLOUD" width="1366" height="800" loading="lazy"><figcaption>Báo cáo doanh thu, lãi gộp, hàng bán chạy</figcaption></figure>
@@ -476,7 +476,7 @@ require_once __DIR__ . '/inc_header.php';
         <h2>Sẵn sàng dùng thử QLBH-CLOUD?</h2>
         <p>Truy cập trực tiếp, không cần cài đặt — hoặc liên hệ để được tư vấn cấu hình chi nhánh phù hợp.</p>
       </div>
-      <a href="https://app.kt-soft.vn/dang-ky.php" class="btn" target="_blank" rel="noopener">Đăng ký dùng thử →</a>
+      <a href="https://app.kt-soft.vn/dang-ky.php" class="btn" target="_blank" rel="noopener">Miễn phí 1 năm →</a>
     </div>
   </div>
 </section>

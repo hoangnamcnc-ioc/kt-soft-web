@@ -13,7 +13,7 @@ require_once __DIR__ . '/inc_header.php';
       KT-SOFT xây từng phần mềm bám sát nghiệp vụ thực tế, không rườm rà, dùng được ngay.
     </p>
     <div class="cta-row">
-      <a href="https://app.kt-soft.vn/dang-ky.php" class="btn" target="_blank" rel="noopener">Dùng thử QLBH-CLOUD miễn phí 12 tháng</a>
+      <a href="https://app.kt-soft.vn/dang-ky.php" class="btn" target="_blank" rel="noopener">QLBH-CLOUD: Miễn phí 1 năm</a>
       <a href="#san-pham" class="btn btn-ghost">Xem tất cả sản phẩm</a>
     </div>
     <div class="pill-tabs">
@@ -190,7 +190,7 @@ require_once __DIR__ . '/inc_header.php';
       </div>
       <div class="cta-row" style="margin-top:0;">
         <a href="lien-he.php" class="btn">Liên hệ tư vấn →</a>
-        <a href="https://app.kt-soft.vn/dang-ky.php" class="btn btn-ghost" target="_blank" rel="noopener" style="color:#fff;border-color:rgba(255,255,255,.4);">Dùng thử QLBH-CLOUD 12 tháng</a>
+        <a href="https://app.kt-soft.vn/dang-ky.php" class="btn btn-ghost" target="_blank" rel="noopener" style="color:#fff;border-color:rgba(255,255,255,.4);">QLBH-CLOUD: Miễn phí 1 năm</a>
       </div>
     </div>
   </div>

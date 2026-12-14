@@ -16,7 +16,7 @@ $bg = '#eff6ff';
       Chạy trên trình duyệt, không cần cài đặt.
     </p>
     <div class="cta-row">
-      <a href="https://ktdn.kt-soft.vn/login" class="btn" style="background:<?= $c ?>;" target="_blank" rel="noopener">Dùng thử bằng dữ liệu mẫu →</a>
+      <a href="https://ktdn.kt-soft.vn/login" class="btn" style="background:<?= $c ?>;" target="_blank" rel="noopener">Miễn phí 1 năm →</a>
       <a href="lien-he.php" class="btn btn-ghost">Yêu cầu tư vấn</a>
     </div>
     <p class="muted" style="font-size:13px;margin:10px 0 0;">Trang đăng nhập có sẵn 4 đơn vị mẫu, không cần đăng ký. Dữ liệu mẫu là giả lập, dùng chung nên có thể bị người khác sửa.</p>
@@ -85,7 +85,7 @@ $bg = '#eff6ff';
       <p style="margin:0;">Mở bằng trình duyệt, hoặc liên hệ để được tư vấn thiết lập cho doanh nghiệp của bạn.</p>
     </div>
     <div class="cta-row" style="margin:0;">
-      <a href="https://ktdn.kt-soft.vn/login" class="btn" style="background:<?= $c ?>;" target="_blank" rel="noopener">Dùng thử →</a>
+      <a href="https://ktdn.kt-soft.vn/login" class="btn" style="background:<?= $c ?>;" target="_blank" rel="noopener">Miễn phí 1 năm →</a>
       <a href="lien-he.php" class="btn btn-ghost">Liên hệ</a>
     </div>
   </div>

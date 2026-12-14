@@ -11,7 +11,7 @@ require_once __DIR__ . '/inc_header.php';
     <h1>Phần mềm quản lý tạp hóa, siêu thị mini — bán nhanh, không để hết hàng hay quá hạn</h1>
     <p class="lead">Hàng nghìn mã hàng nhỏ lẻ, khách ghi nợ, nhân viên thay ca — nếu chỉ nhớ và ghi sổ thì rất dễ thất thoát. KT-SOFT giúp bạn nắm số liệu thật mỗi ngày.</p>
     <div class="cta-row">
-      <a href="https://app.kt-soft.vn/dang-ky.php" class="btn" target="_blank" rel="noopener">Dùng thử QLBH-CLOUD miễn phí 12 tháng</a>
+      <a href="https://app.kt-soft.vn/dang-ky.php" class="btn" target="_blank" rel="noopener">QLBH-CLOUD: Miễn phí 1 năm</a>
       <a href="lien-he.php" class="btn btn-ghost">Yêu cầu tư vấn</a>
     </div>
   </div>
@@ -50,7 +50,7 @@ require_once __DIR__ . '/inc_header.php';
       <h2>Chọn phần mềm cho đúng nhu cầu</h2>
     </div>
     <div class="product-grid">
-<div class="product-card" style="--card-accent: var(--qlbh2); --card-bg: var(--qlbh2-bg);"><div class="icon-blob">🛒</div><span class="tag">☁️ Chạy trên trình duyệt · Đa chi nhánh</span><h3>QLBH-CLOUD</h3><p>Bán hàng POS, kho, lô/hạn dùng, công nợ, khuyến mại, sổ quỹ và phân tích kinh doanh — truy cập từ máy tính hoặc điện thoại, không cần cài đặt.</p><a href="san-pham-qlbh2.php" class="card-link">Xem chi tiết →</a> &nbsp; <a href="https://app.kt-soft.vn/dang-ky.php" class="card-link" target="_blank" rel="noopener">Dùng thử QLBH-CLOUD miễn phí 12 tháng →</a></div>
+<div class="product-card" style="--card-accent: var(--qlbh2); --card-bg: var(--qlbh2-bg);"><div class="icon-blob">🛒</div><span class="tag">☁️ Chạy trên trình duyệt · Đa chi nhánh</span><h3>QLBH-CLOUD</h3><p>Bán hàng POS, kho, lô/hạn dùng, công nợ, khuyến mại, sổ quỹ và phân tích kinh doanh — truy cập từ máy tính hoặc điện thoại, không cần cài đặt.</p><a href="san-pham-qlbh2.php" class="card-link">Xem chi tiết →</a> &nbsp; <a href="https://app.kt-soft.vn/dang-ky.php" class="card-link" target="_blank" rel="noopener">QLBH-CLOUD: Miễn phí 1 năm →</a></div>
 <div class="product-card" style="--card-accent: var(--qlbhsoft); --card-bg: var(--qlbhsoft-bg);"><div class="icon-blob">💻</div><span class="tag">💻 Cài trên máy · Chạy offline</span><h3>QLBH-SOFT</h3><p>Bán hàng bằng mã vạch, tồn kho, công nợ, ước tính thuế — dữ liệu nằm ngay trên máy của bạn, mất mạng vẫn bán bình thường.</p><a href="san-pham-qlbh-soft.php" class="card-link">Xem chi tiết →</a> &nbsp; <a href="download.php?p=qlbh-soft" class="card-link">Tải QLBH-SOFT →</a></div>
     </div>
   </div>
@@ -75,7 +75,7 @@ require_once __DIR__ . '/inc_header.php';
         <h2>Bắt đầu ngay hôm nay</h2>
         <p>Dùng thử không rủi ro, cần tư vấn chọn phần mềm phù hợp thì để lại thông tin, KT-SOFT liên hệ lại.</p>
       </div>
-      <a href="https://app.kt-soft.vn/dang-ky.php" class="btn" target="_blank" rel="noopener">Dùng thử QLBH-CLOUD miễn phí 12 tháng</a>
+      <a href="https://app.kt-soft.vn/dang-ky.php" class="btn" target="_blank" rel="noopener">QLBH-CLOUD: Miễn phí 1 năm</a>
     </div>
   </div>
 </section>
