@@ -113,28 +113,26 @@ $daDanhGia = !empty($_COOKIE['danhgia_qlnh-soft']);
         <h3 style="margin:0;">Phiên bản 1.14.2 <span style="font-size:12px;font-weight:700;color:var(--qlnh);background:var(--qlnh-bg);padding:2px 8px;border-radius:10px;vertical-align:middle;">Mới nhất</span></h3>
         <span class="muted" style="font-size:13px;">22/12/2026</span>
       </div>
-      <p style="font-weight:600; margin:8px 0 4px;">Sửa tờ khai thuế quý, chặn bán món tạm hết</p>
+      <p style="font-weight:600; margin:8px 0 4px;">Sửa tờ khai thuế quý cho hộ dưới 1 tỷ, chặn bán món tạm hết</p>
       <ul class="feature-list" style="--card-accent: var(--qlnh);">
-        <li>Sửa tờ khai thuế quý cho hộ kinh doanh dưới 1 tỷ đồng</li>
-        <li>Chặn bán món đang tạm hết</li>
-        <li>Gồm chế biến bán thành phẩm, vật tư đi kèm đơn, cảnh báo hủy hàng bất thường và trợ lý AI</li>
+        <li>Sửa tờ khai quý 01/CNKD: hộ chưa vượt ngưỡng doanh thu 1 tỷ đồng không còn bị tính thuế TNCN trên toàn bộ doanh thu (trước đây tờ khai có thể hiện số phải nộp trong khi thực tế bằng 0)</li>
+        <li>Món đang "tạm hết" không bán được nữa, kể cả khi máy POS chưa tải lại thực đơn</li>
+        <li>Thanh trên cùng không còn bị tràn ngang trên điện thoại khi có khách gọi qua mã QR</li>
+        <li>Phiếu in ghi rõ từng khoản giảm giá: voucher, đổi điểm, ưu đãi sinh nhật, giảm giá khác</li>
       </ul>
     </div>
-    <div class="changelog-item" style="border-left:3px solid var(--qlnh, #be123c); padding-left:16px; margin-bottom:22px;">
-      <div style="display:flex; align-items:baseline; gap:10px; flex-wrap:wrap;">
-        <h3 style="margin:0;">Phiên bản 1.14.1</h3>
-        <span class="muted" style="font-size:13px;">10/12/2026</span>
-      </div>
+    <details class="changelog-item" style="border-left:3px solid var(--qlnh, #be123c); padding-left:16px; margin-bottom:22px;">
+      <summary><strong>Phiên bản 1.14.1</strong> <span class="muted" style="font-size:13px;">· 10/12/2026</span></summary>
+      <div class="changelog-body">
       <p style="font-weight:600; margin:8px 0 4px;">Cập nhật nhỏ: sửa các điểm nhỏ</p>
       <ul class="feature-list" style="--card-accent: var(--qlnh);">
         <li>Gồm chế biến bán thành phẩm, vật tư đi kèm đơn, cảnh báo hủy hàng bất thường, trợ lý AI và phân khúc khách; sửa các điểm nhỏ</li>
       </ul>
-    </div>
-    <div class="changelog-item" style="border-left:3px solid var(--qlnh, #be123c); padding-left:16px; margin-bottom:22px;">
-      <div style="display:flex; align-items:baseline; gap:10px; flex-wrap:wrap;">
-        <h3 style="margin:0;">Phiên bản 1.14.0</h3>
-        <span class="muted" style="font-size:13px;">04/12/2026</span>
       </div>
+    </details>
+    <details class="changelog-item" style="border-left:3px solid var(--qlnh, #be123c); padding-left:16px; margin-bottom:22px;">
+      <summary><strong>Phiên bản 1.14.0</strong> <span class="muted" style="font-size:13px;">· 04/12/2026</span></summary>
+      <div class="changelog-body">
       <p style="font-weight:600; margin:8px 0 4px;">Chặn gọi món thiếu nguyên liệu, vật tư theo món, giá vốn bán thành phẩm, nhật ký dùng AI</p>
       <ul class="feature-list" style="--card-accent: var(--qlnh);">
         <li>Tùy chọn chặn gọi món khi thiếu nguyên liệu (công tắc ở Kho và công thức); mặc định vẫn chỉ cảnh báo</li>
@@ -142,7 +140,8 @@ $daDanhGia = !empty($_COOKIE['danhgia_qlnh-soft']);
         <li>Giá vốn bán thành phẩm trong sổ S2d tính lại theo giá bình quân tháng của nguyên liệu đầu vào</li>
         <li>Nhật ký dùng trợ lý AI (không lưu nội dung câu hỏi), giới hạn 30 lượt mỗi giờ mỗi người không mất khi khởi động lại; chủ quán xem thống kê ở Cài đặt, Trợ lý AI</li>
       </ul>
-    </div>
+      </div>
+    </details>
     <details class="changelog-item" style="border-left:3px solid var(--qlnh, #be123c); padding-left:16px; margin-bottom:22px;">
       <summary><strong>Phiên bản 1.13.0</strong> <span class="muted" style="font-size:13px;">· 04/12/2026</span></summary>
       <p style="font-weight:600; margin:8px 0 4px;">Chế biến bán thành phẩm, vật tư đi kèm đơn, cảnh báo hủy hàng</p>
@@ -420,7 +419,7 @@ $daDanhGia = !empty($_COOKIE['danhgia_qlnh-soft']);
       </p>
     </div>
     <div class="cta-row">
-      <a href="download.php?p=qlnh-soft" class="btn">⬇️ Tải bản 1.14.1 mới nhất</a>
+      <a href="download.php?p=qlnh-soft" class="btn">⬇️ Tải bản 1.14.2 mới nhất</a>
     </div>
   </div>
 </section>
