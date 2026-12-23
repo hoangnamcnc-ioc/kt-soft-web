@@ -27,7 +27,7 @@ require_once __DIR__ . '/inc_header.php';
       <a href="san-pham-ktdn.php" class="pill-tab" style="--pill-accent:#93c5fd;"><span class="ico">🏢</span>Doanh nghiệp</a>
     </div>
     <div class="stats">
-      <div class="stat"><b>7</b><span>phần mềm đang vận hành</span></div>
+      <div class="stat"><b>8</b><span>phần mềm đang vận hành</span></div>
       <div class="stat"><b>100%</b><span>tiếng Việt, hỗ trợ trực tiếp</span></div>
       <div class="stat"><b>Cloud &amp; Local</b><span>tùy nhu cầu triển khai</span></div>
     </div>
