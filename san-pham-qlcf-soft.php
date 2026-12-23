@@ -120,9 +120,31 @@ $daDanhGia = !empty($_COOKIE['danhgia_qlcf-soft']);
 
     <div class="changelog-item" style="border-left:3px solid var(--qlcf, #9a3412); padding-left:16px; margin-bottom:22px;">
       <div style="display:flex; align-items:baseline; gap:10px; flex-wrap:wrap;">
-        <h3 style="margin:0;">Phiên bản 0.5.1 <span style="font-size:12px;font-weight:700;color:var(--qlcf);background:var(--qlcf-bg);padding:2px 8px;border-radius:10px;vertical-align:middle;">Mới nhất</span></h3>
-        <span class="muted" style="font-size:13px;">10/12/2026</span>
+        <h3 style="margin:0;">Phiên bản 0.5.3 <span style="font-size:12px;font-weight:700;color:var(--qlcf);background:var(--qlcf-bg);padding:2px 8px;border-radius:10px;vertical-align:middle;">Mới nhất</span></h3>
+        <span class="muted" style="font-size:13px;">22/12/2026</span>
       </div>
+      <p style="font-weight:600; margin:8px 0 4px;">An toàn hơn, sau đợt kiểm thử toàn diện</p>
+      <ul class="feature-list" style="--card-accent: var(--qlcf);">
+        <li>Trang web của phần mềm không còn bị trang lạ nhúng vào để lừa bấm; không gửi đường dẫn có mã đơn, mã bàn sang trang khác</li>
+        <li>Kế toán mở Sổ quỹ chỉ thấy sổ quỹ toàn chi nhánh, không còn hiện thông báo "chưa mở ca" dành cho thu ngân</li>
+        <li>Đã kiểm thử lại toàn bộ: 6 vai trò, ghi nợ, tiền cọc, tách bill, gộp bàn, gọi món qua QR, nhập hàng, khoá sổ, nhận chuyển khoản tự động, lịch làm việc và đổi ca, đổi mật khẩu, hai chi nhánh</li>
+      </ul>
+    </div>
+
+    <details class="changelog-item" style="border-left:3px solid #cbd5e1; padding-left:16px; margin-bottom:22px;">
+      <summary><strong>Phiên bản 0.5.2</strong> <span class="muted" style="font-size:13px;">22/12/2026</span></summary>
+      <div class="changelog-body">
+      <p style="font-weight:600; margin:8px 0 4px;">Sửa nhỏ sau đợt kiểm thử theo vai trò</p>
+      <ul class="feature-list" style="--card-accent: var(--qlcf);">
+        <li>Kế toán mở Sổ quỹ chỉ thấy sổ quỹ toàn chi nhánh, không còn hiện thông báo "chưa mở ca" dành cho thu ngân</li>
+        <li>Đã kiểm thử lại toàn bộ thao tác của 6 vai (chủ quán, quản lý, phục vụ, thu ngân, pha chế, kế toán) và các luồng ghi nợ, tiền cọc, tách bill, gộp bàn, gọi món qua QR, nhập hàng, khoá sổ</li>
+      </ul>
+      </div>
+    </details>
+
+    <details class="changelog-item" style="border-left:3px solid #cbd5e1; padding-left:16px; margin-bottom:22px;">
+      <summary><strong>Phiên bản 0.5.1</strong> <span class="muted" style="font-size:13px;">10/12/2026</span></summary>
+      <div class="changelog-body">
       <p style="font-weight:600; margin:8px 0 4px;">Chắc tay hơn khi bán hàng và phân quyền</p>
       <ul class="feature-list" style="--card-accent: var(--qlcf);">
         <li>Bấm thanh toán bàn, mở bàn hoặc đóng ca hai lần cùng lúc (hai máy, hoặc bấm đúp) chỉ tính một lần, không thu tiền hai lần</li>
@@ -130,7 +152,8 @@ $daDanhGia = !empty($_COOKIE['danhgia_qlcf-soft']);
         <li>Nhập lương giờ sai (số lẻ, quá lớn) báo lỗi rõ ràng thay vì lỗi hệ thống</li>
         <li>Tính thuế nhanh hơn khi cửa hàng có nhiều đơn trong năm</li>
       </ul>
-    </div>
+      </div>
+    </details>
 
     <details class="changelog-item" style="border-left:3px solid #cbd5e1; padding-left:16px; margin-bottom:22px;">
       <summary><strong>Phiên bản 0.5.0</strong> <span class="muted" style="font-size:13px;">04/12/2026</span></summary>

@@ -110,7 +110,19 @@ $daDanhGia = !empty($_COOKIE['danhgia_qlnh-soft']);
     </p>
     <div class="changelog-item" style="border-left:3px solid var(--qlnh, #be123c); padding-left:16px; margin-bottom:22px;">
       <div style="display:flex; align-items:baseline; gap:10px; flex-wrap:wrap;">
-        <h3 style="margin:0;">Phiên bản 1.14.1 <span style="font-size:12px;font-weight:700;color:var(--qlnh);background:var(--qlnh-bg);padding:2px 8px;border-radius:10px;vertical-align:middle;">Mới nhất</span></h3>
+        <h3 style="margin:0;">Phiên bản 1.14.2 <span style="font-size:12px;font-weight:700;color:var(--qlnh);background:var(--qlnh-bg);padding:2px 8px;border-radius:10px;vertical-align:middle;">Mới nhất</span></h3>
+        <span class="muted" style="font-size:13px;">22/12/2026</span>
+      </div>
+      <p style="font-weight:600; margin:8px 0 4px;">Sửa tờ khai thuế quý, chặn bán món tạm hết</p>
+      <ul class="feature-list" style="--card-accent: var(--qlnh);">
+        <li>Sửa tờ khai thuế quý cho hộ kinh doanh dưới 1 tỷ đồng</li>
+        <li>Chặn bán món đang tạm hết</li>
+        <li>Gồm chế biến bán thành phẩm, vật tư đi kèm đơn, cảnh báo hủy hàng bất thường và trợ lý AI</li>
+      </ul>
+    </div>
+    <div class="changelog-item" style="border-left:3px solid var(--qlnh, #be123c); padding-left:16px; margin-bottom:22px;">
+      <div style="display:flex; align-items:baseline; gap:10px; flex-wrap:wrap;">
+        <h3 style="margin:0;">Phiên bản 1.14.1</h3>
         <span class="muted" style="font-size:13px;">10/12/2026</span>
       </div>
       <p style="font-weight:600; margin:8px 0 4px;">Cập nhật nhỏ: sửa các điểm nhỏ</p>
