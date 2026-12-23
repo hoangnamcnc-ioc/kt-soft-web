@@ -54,7 +54,7 @@ if ($currentPage === 'index.php') {
 if (!empty($ld)): ?>
 <script type="application/ld+json"><?= json_encode($ld, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_HEX_TAG) ?></script>
 <?php endif; ?>
-<link rel="stylesheet" href="assets/style.css?v=20">
+<link rel="stylesheet" href="assets/style.css?v=21">
 </head>
 <body>
 
@@ -65,17 +65,11 @@ if (!empty($ld)): ?>
       <span>KT-SOFT</span>
     </a>
     <nav class="nav" id="mainNav">
+      <a href="index.php"<?= $currentPage === 'index.php' ? ' class="active"' : '' ?>>Trang chủ</a>
       <a href="index.php#san-pham">Sản phẩm</a>
-      <a href="san-pham-qlbh2.php">QLBH-CLOUD</a>
-      <a href="san-pham-qlbh-soft.php">QLBH-SOFT</a>
-      <a href="san-pham-qlcf-soft.php">QLCF-SOFT</a>
-      <a href="san-pham-qlnh-soft.php">QLNH-SOFT</a>
-      <a href="san-pham-qlcv.php">QLCV</a>
-      <a href="san-pham-ke-toan.php">Kế toán</a>
-      <a href="san-pham-hkd.php">Kế toán HKD</a>
-      <a href="san-pham-ktdn.php">Doanh nghiệp</a>
-      <a href="bang-gia.php">Bảng giá</a>
-      <a href="lien-he.php">Liên hệ</a>
+      <a href="bang-gia.php"<?= $currentPage === 'bang-gia.php' ? ' class="active"' : '' ?>>Bảng giá</a>
+      <a href="danh-gia.php"<?= $currentPage === 'danh-gia.php' ? ' class="active"' : '' ?>>Đánh giá</a>
+      <a href="lien-he.php"<?= $currentPage === 'lien-he.php' ? ' class="active"' : '' ?>>Liên hệ</a>
     </nav>
     <button type="button" class="nav-toggle" onclick="document.getElementById('mainNav').classList.toggle('open');this.classList.toggle('open');" aria-label="Mở menu">
       <span></span><span></span><span></span>
