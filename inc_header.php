@@ -54,7 +54,7 @@ if ($currentPage === 'index.php') {
 if (!empty($ld)): ?>
 <script type="application/ld+json"><?= json_encode($ld, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_HEX_TAG) ?></script>
 <?php endif; ?>
-<link rel="stylesheet" href="assets/style.css?v=21">
+<link rel="stylesheet" href="assets/style.css?v=22">
 </head>
 <body>
 
@@ -67,6 +67,20 @@ if (!empty($ld)): ?>
     <nav class="nav" id="mainNav">
       <a href="index.php"<?= $currentPage === 'index.php' ? ' class="active"' : '' ?>>Trang chủ</a>
       <a href="index.php#san-pham">Sản phẩm</a>
+      <div class="nav-dd<?= strpos($currentPage, 'huong-dan') === 0 ? ' active' : '' ?>">
+        <a href="huong-dan.php" class="nav-dd-btn" onclick="if(window.innerWidth<=1180){event.preventDefault();this.parentNode.classList.toggle('open');}">Hướng dẫn sử dụng <span class="caret">▾</span></a>
+        <div class="nav-dd-menu">
+          <a href="huong-dan.php" class="all">Tất cả hướng dẫn</a>
+          <a href="huong-dan-qlbh2.php">QLBH-CLOUD</a>
+          <a href="huong-dan-qlbh-soft.php">QLBH-SOFT</a>
+          <a href="huong-dan-qlcf-soft.php">QLCF-SOFT</a>
+          <a href="huong-dan-qlnh-soft.php">QLNH-SOFT</a>
+          <a href="huong-dan-qlcv.php">QLCV</a>
+          <a href="huong-dan-ke-toan.php">KT-SOFT Kế toán</a>
+          <a href="huong-dan-hkd.php">Kế toán HKD</a>
+          <a href="huong-dan-ktdn.php">Quản lý doanh nghiệp</a>
+        </div>
+      </div>
       <a href="bang-gia.php"<?= $currentPage === 'bang-gia.php' ? ' class="active"' : '' ?>>Bảng giá</a>
       <a href="danh-gia.php"<?= $currentPage === 'danh-gia.php' ? ' class="active"' : '' ?>>Đánh giá</a>
       <a href="lien-he.php"<?= $currentPage === 'lien-he.php' ? ' class="active"' : '' ?>>Liên hệ</a>

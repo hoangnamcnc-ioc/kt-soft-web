@@ -386,3 +386,53 @@ details.month-group[open] { padding-bottom:10px; }
 .patch-notes { margin:14px 0 4px; padding-top:10px; border-top:1px dashed #cbd5e1; }
 .patch-notes .patch-title { font-size:.85rem; font-weight:600; color:#64748b; margin:0 0 6px; }
 @media (prefers-color-scheme: dark) { details.old-versions > summary, details.month-group { background:transparent; } }
+
+/* Menu Huong dan su dung (dropdown) */
+.nav-dd { position: relative; }
+.nav-dd-btn .caret { font-size: 11px; margin-left: 2px; }
+.nav-dd.active > .nav-dd-btn { color: var(--brand); }
+.nav-dd-menu { display: none; }
+.nav-dd-menu a::after { display: none; }
+@media (min-width: 1181px) {
+  .nav-dd-menu { position: absolute; top: 100%; left: -14px; min-width: 230px; padding: 8px; margin-top: 10px; background: #fff; border: 1px solid var(--border); border-radius: 12px; box-shadow: 0 18px 40px -16px rgba(15,23,42,.35); }
+  .nav-dd-menu::before { content: ''; position: absolute; top: -12px; left: 0; right: 0; height: 12px; }
+  .nav-dd:hover .nav-dd-menu, .nav-dd:focus-within .nav-dd-menu { display: block; }
+  .nav-dd-menu a { display: block; padding: 9px 12px; border-radius: 8px; font-size: 14px; }
+  .nav-dd-menu a:hover { background: var(--qlbh2-bg, #eff6ff); }
+  .nav-dd-menu a.all { font-weight: 700; border-bottom: 1px solid var(--border); border-radius: 8px 8px 0 0; margin-bottom: 4px; }
+}
+@media (max-width: 1180px) {
+  .nav-dd.open .nav-dd-menu { display: block; padding: 0 0 6px 14px; }
+  .nav-dd-menu a { padding: 9px 0; font-size: 14px; border-bottom: none; }
+  .nav-dd.open > .nav-dd-btn .caret { display: inline-block; transform: rotate(180deg); }
+}
+
+/* Trang huong dan */
+.hd-wrap { display: grid; grid-template-columns: 260px minmax(0, 1fr); gap: 36px; align-items: start; }
+.hd-toc { position: sticky; top: 88px; max-height: calc(100vh - 110px); overflow: auto; padding-right: 6px; }
+.hd-toc input { width: 100%; padding: 10px 14px; border: 1px solid var(--border); border-radius: 10px; font: inherit; font-size: 14px; margin-bottom: 6px; }
+.hd-count { font-size: 12.5px; color: var(--muted); min-height: 16px; margin-bottom: 6px; }
+.hd-toc nav a { display: block; padding: 7px 10px; border-left: 3px solid transparent; font-size: 14px; color: var(--ink-soft); }
+.hd-toc nav a:hover { color: var(--brand); border-left-color: var(--brand); text-decoration: none; background: #f8fafc; }
+.hd-sec { margin-bottom: 34px; scroll-margin-top: 90px; }
+.hd-sec h2 { font-size: 22px; margin: 0 0 12px; padding-bottom: 8px; border-bottom: 2px solid var(--border); }
+.hd-sec h3 { font-size: 16.5px; margin: 20px 0 6px; }
+.hd-body ol, .hd-body ul { padding-left: 22px; line-height: 1.75; }
+.hd-body li { margin-bottom: 4px; }
+.hd-body p, .hd-body dd { line-height: 1.7; }
+.hd-body table { border-collapse: collapse; width: 100%; margin: 12px 0; font-size: 14.5px; display: block; overflow-x: auto; }
+.hd-body th, .hd-body td { border: 1px solid var(--border); padding: 8px 12px; text-align: left; vertical-align: top; }
+.hd-body th { background: #f1f5f9; }
+.hd-who { color: var(--muted); font-size: 14px; margin: 0 0 6px; }
+.hd-note { background: #fffbeb; border: 1px solid #fde68a; border-radius: 10px; padding: 10px 14px; font-size: 14.5px; }
+.hd-body .card { background: #fff; }
+.hd-body dt { margin-top: 12px; }
+.hd-body dd { margin: 4px 0 0 0; color: var(--ink-soft); }
+.hd-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 18px; }
+.hd-card { display: block; background: #fff; border: 1px solid var(--border); border-radius: 16px; padding: 22px; color: var(--ink); transition: transform .15s, box-shadow .15s; }
+.hd-card:hover { text-decoration: none; transform: translateY(-2px); box-shadow: 0 14px 30px -16px rgba(15,23,42,.35); }
+.hd-card .ic { font-size: 28px; }
+.hd-card h3 { margin: 8px 0 6px; font-size: 18px; }
+.hd-card p { margin: 0; color: var(--muted); font-size: 14.5px; line-height: 1.55; }
+.hd-card .go { display: inline-block; margin-top: 12px; font-weight: 600; color: var(--brand); font-size: 14px; }
+@media (max-width: 900px) { .hd-wrap { grid-template-columns: 1fr; } .hd-toc { position: static; max-height: none; } .hd-toc nav { display: flex; flex-wrap: wrap; gap: 4px 12px; } .hd-toc nav a { border-left: none; padding: 4px 0; } }

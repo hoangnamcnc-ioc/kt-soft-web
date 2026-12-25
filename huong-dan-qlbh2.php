@@ -1,0 +1,300 @@
+<?php
+$pageTitle = 'Hướng dẫn sử dụng QLBH-CLOUD | KT-SOFT';
+$pageDesc = 'Hướng dẫn sử dụng chi tiết QLBH-CLOUD: Bán hàng đa chi nhánh trên nền web: POS, kho, nhập hàng, khách hàng, kế toán, nhân sự.';
+require_once __DIR__ . '/inc_header.php';
+?>
+
+<section class="hero" style="padding-bottom:28px;">
+  <div class="container">
+    <span class="eyebrow" style="background:var(--qlbh2-bg);color:var(--qlbh2);">🛒 Hướng dẫn sử dụng · QLBH-CLOUD</span>
+    <h1>Hướng dẫn sử dụng QLBH-CLOUD</h1>
+    <p class="lead">Bán hàng đa chi nhánh trên nền web: POS, kho, nhập hàng, khách hàng, kế toán, nhân sự.</p>
+    <div class="cta-row">
+      <a href="san-pham-qlbh2.php" class="btn btn-ghost">Giới thiệu QLBH-CLOUD</a>
+      <a href="huong-dan.php" class="btn btn-ghost">Hướng dẫn các phần mềm khác</a>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container hd-wrap">
+    <aside class="hd-toc" id="hdToc">
+      <input type="search" id="hdQ" placeholder="Tìm trong hướng dẫn…" autocomplete="off" aria-label="Tìm trong hướng dẫn">
+      <div class="hd-count" id="hdN"></div>
+      <nav>
+        <a href="#bat-dau">Bắt đầu nhanh</a>
+        <a href="#nhap-du-lieu">Nhập dữ liệu có sẵn từ Excel</a>
+        <a href="#pos">Bán hàng (POS)</a>
+        <a href="#don-hang">Đơn hàng &amp; vận chuyển</a>
+        <a href="#san-pham-kho">Sản phẩm &amp; kho</a>
+        <a href="#nhap-hang">Nhập hàng &amp; nhà cung cấp</a>
+        <a href="#khach-hang">Khách hàng</a>
+        <a href="#khuyen-mai">Khuyến mại &amp; marketing</a>
+        <a href="#bao-hanh">Bảo hành</a>
+        <a href="#so-quy-bao-cao">Sổ quỹ &amp; báo cáo</a>
+        <a href="#ke-toan">Kế toán &amp; thuế</a>
+        <a href="#nhan-su">Nhân sự (chấm công, lương)</a>
+        <a href="#dieu-kien">Chức năng cần chuẩn bị thêm mới chạy thật được</a>
+        <a href="#cau-hinh">Cấu hình &amp; tài khoản</a>
+        <a href="#faq">Câu hỏi thường gặp</a>
+      </nav>
+    </aside>
+    <article class="hd-body" id="hdBody">
+      <section class="hd-sec" id="bat-dau">
+        <h2>Bắt đầu nhanh</h2>
+<ol style="margin:0;padding-left:20px;line-height:1.9;">
+    <li>Vào <b>Cấu hình → Cấu hình</b> để đặt tên cửa hàng, logo, thông tin in hóa đơn trước khi bán hàng.</li>
+    <li>Vào <b>Sản phẩm → Danh mục / Nhãn hiệu</b> tạo trước các nhóm hàng bạn đang bán.</li>
+    <li>Vào <b>Sản phẩm → Danh sách sản phẩm</b> thêm sản phẩm (giá bán, giá vốn, mã vạch nếu có) — hoặc xem mục <a href="#nhap-du-lieu">2. Nhập dữ liệu có sẵn từ Excel</a> nếu bạn đã có sẵn danh sách hàng trăm sản phẩm trong file Excel, không cần gõ tay từng dòng.</li>
+    <li>Vào <b>Sản phẩm → Nhập hàng</b> nhập số lượng tồn kho ban đầu (hoặc nhập nhanh từ file, xem mục 2 bên dưới).</li>
+    <li>Vào <b>Bán hàng (POS)</b> và bắt đầu bán — đơn hàng, tồn kho, sổ quỹ sẽ tự động cập nhật theo nhau.</li>
+  </ol>
+      </section>
+      <section class="hd-sec" id="nhap-du-lieu">
+        <h2>Nhập dữ liệu có sẵn từ Excel</h2>
+<p>Nếu bạn đang quản lý sản phẩm/khách hàng bằng file Excel có sẵn, không cần gõ tay lại — tải thẳng file lên để phần mềm tự nhập vào.</p>
+  <ul style="line-height:1.9;">
+    <li><b>Nhập sản phẩm</b>: vào <b>Sản phẩm → Danh sách sản phẩm → Nhập file</b>. Chỉ cần cột
+      <b>Tên sản phẩm</b> (hoặc "Tên hàng") là bắt buộc; các cột khác như Mã hàng, Mã vạch, Đơn vị
+      tính, Giá vốn, Giá bán có thì tốt, không có cũng được. Nếu file không có cột mã hàng, hệ
+      thống tự sinh mã. Sản phẩm trùng mã hàng sẽ được cập nhật thay vì tạo trùng.</li>
+    <li><b>Nhập tồn kho</b>: sau khi đã có sản phẩm, vào <b>Sản phẩm → Quản lý kho → Nhập tồn kho
+      từ file</b>, chọn chi nhánh rồi tải file có cột <b>Mã hàng</b> và <b>Số lượng tồn</b>. Số
+      lượng nhập vào sẽ <b>thay thế</b> số tồn hiện có, không cộng dồn.</li>
+    <li><b>Nhập khách hàng</b>: vào <b>Khách hàng → Danh sách khách hàng → Nhập file</b>. Chỉ cần
+      cột <b>Tên khách hàng</b> là bắt buộc; Số điện thoại, Địa chỉ, Mã khách có thì thêm vào.
+      Khách trùng số điện thoại sẽ được cập nhật thay vì tạo trùng.</li>
+    <li><b>Thứ tự cột trong file không quan trọng</b> — hệ thống tự nhận cột theo <b>tên tiếng
+      Việt ở dòng tiêu đề</b> (dòng đầu tiên). Không cần đổi tên cột sang tiếng Anh, không cần
+      sắp xếp lại cột.</li>
+    <li><b>Luôn có bước xem trước</b>: sau khi chọn file, hệ thống hiện 5 dòng đầu đã đọc được để
+      bạn kiểm tra các cột đã vào đúng chỗ chưa — dữ liệu chỉ được ghi vào sau khi bạn bấm
+      "Xác nhận".</li>
+    <li>Cả 3 màn hình chỉ nhận <b>file Excel (.xlsx)</b> — file tải thẳng xuống từ Excel/Google Sheets đều dùng được ngay. Dòng đầu tiên của file phải là dòng tiêu đề (tên cột), dữ liệu bắt đầu từ dòng thứ 2.</li>
+    <li>Sau khi nhập sản phẩm và tồn kho xong mới bán được tại POS — mặc định hệ thống không cho
+      bán sản phẩm đang hết hàng (có thể đổi trong <b>Cấu hình</b> nếu cửa hàng muốn cho bán cả
+      khi chưa kịp cập nhật tồn).</li>
+    <li>Các nút <b>Xuất file</b> ở danh sách sản phẩm/khách hàng/sổ quỹ cũng xuất ra file Excel (.xlsx) — có thể dùng ngay làm file mẫu để chỉnh sửa rồi nhập lại.</li>
+    <li>Nhập xong, màn hình sẽ báo rõ: đã thêm mới bao nhiêu, cập nhật bao nhiêu, bỏ qua bao nhiêu dòng không hợp lệ — kiểm tra lại số liệu này để chắc chắn không sót dòng nào.</li>
+  </ul>
+      </section>
+      <section class="hd-sec" id="pos">
+        <h2>Bán hàng (POS)</h2>
+<p>Màn hình bán hàng chính, dùng hàng ngày tại quầy.</p>
+  <ul style="line-height:1.9;">
+    <li><b>Thêm sản phẩm vào giỏ</b>: gõ tên/SKU vào ô tìm kiếm rồi chọn, hoặc <b>quét mã vạch</b> — máy quét USB/Bluetooth hoạt động như bàn phím, quét xong sản phẩm tự thêm vào giỏ nếu khớp đúng 1 kết quả.</li>
+    <li><b>Nhiều đơn cùng lúc</b>: mở nhiều tab đơn hàng song song ở đầu màn hình khi có khách chờ xử lý riêng (giữ đơn 1 lại, bán tiếp đơn 2).</li>
+    <li><b>Bán offline</b>: nếu mất mạng giữa lúc bán, đơn vẫn được lưu tạm trên máy và tự động đồng bộ lên hệ thống khi có mạng trở lại — có banner báo khi đang offline.</li>
+    <li><b>Combo</b>: sản phẩm loại combo khi bán sẽ tự trừ kho của từng sản phẩm thành phần bên trong.</li>
+    <li><b>Bán theo lô (FEFO)</b>: nếu sản phẩm có khai báo lô/hạn dùng, hệ thống tự trừ lô hết hạn sớm nhất trước.</li>
+    <li><b>Chiết khấu</b>: có thể chiết khấu tay theo % hoặc số tiền (F6), áp mã giảm giá, và tự động cộng chiết khấu hạng khách hàng thân thiết — tổng chiết khấu cộng dồn được giới hạn tối đa 50% giá trị đơn để tránh nhập nhầm.</li>
+    <li><b>Công nợ một phần</b>: chọn khách hàng (theo SĐT) thì có thể cho khách trả một phần, phần còn lại ghi nợ.</li>
+    <li><b>Đổi điểm tích lũy</b>: khách hàng thân thiết tích điểm theo doanh số, đổi được quà trong phần Quà tặng.</li>
+    <li><b>Màn hình phụ cho khách</b>: có thể mở 1 cửa sổ riêng hiển thị giỏ hàng/tổng tiền cho khách xem trong lúc thanh toán.</li>
+  </ul>
+  <div style="overflow-x:auto;">
+    <table style="margin-top:8px;">
+      <thead><tr><th>Phím tắt</th><th>Chức năng</th></tr></thead>
+      <tbody>
+        <tr><td><code>F1</code></td><td>Thanh toán</td></tr>
+        <tr><td><code>F2</code></td><td>Nhập tiền khách đưa</td></tr>
+        <tr><td><code>F3</code></td><td>Focus vào ô tìm sản phẩm</td></tr>
+        <tr><td><code>F4</code></td><td>Nhập SĐT khách hàng</td></tr>
+        <tr><td><code>F6</code></td><td>Chiết khấu đơn</td></tr>
+        <tr><td><code>F7</code></td><td>Đổi hình thức thanh toán</td></tr>
+        <tr><td><code>F8</code></td><td>Áp khuyến mại</td></tr>
+        <tr><td><code>F9</code></td><td>Thêm dịch vụ</td></tr>
+        <tr><td><code>Alt+1</code></td><td>In lại đơn gần nhất</td></tr>
+      </tbody>
+    </table>
+  </div>
+      </section>
+      <section class="hd-sec" id="don-hang">
+        <h2>Đơn hàng &amp; vận chuyển</h2>
+<ul style="line-height:1.9;">
+    <li><b>Danh sách đơn hàng</b>: xem/lọc mọi đơn theo trạng thái (chờ duyệt, chờ đóng gói, đang giao, hoàn thành, đã hủy), theo chi nhánh, theo khách hàng.</li>
+    <li><b>Xử lý đơn</b>: mở 1 đơn để duyệt, cập nhật trạng thái đóng gói/giao hàng, ghi nhận thanh toán bổ sung, hoặc hủy đơn (bắt buộc chọn lý do).</li>
+    <li><b>Đơn trả hàng</b>: tạo phiếu trả hàng cho 1 đơn đã bán, hệ thống tự hoàn tồn kho và tính lại công nợ/hoàn tiền.</li>
+    <li><b>Vận chuyển</b>: theo dõi trạng thái giao hàng nội bộ (chưa gọi API hãng vận chuyển thật — nhập tay tên đơn vị, mã vận đơn), đối soát COD khi hàng giao xong.</li>
+  </ul>
+      </section>
+      <section class="hd-sec" id="san-pham-kho">
+        <h2>Sản phẩm &amp; kho</h2>
+<ul style="line-height:1.9;">
+    <li><b>Danh sách sản phẩm</b>: thêm/sửa sản phẩm, có thể tạo biến thể (màu/size...), phân loại thường/dịch vụ/combo, gắn danh mục và nhãn hiệu, đăng nhiều ảnh. Có sẵn hàng loạt sản phẩm trong file Excel? Xem mục <a href="#nhap-du-lieu">2. Nhập dữ liệu có sẵn từ Excel</a> để nhập nhanh thay vì gõ tay.</li>
+    <li><b>Quản lý kho</b>: xem tồn kho theo từng chi nhánh, cảnh báo sản phẩm dưới định mức tồn tối thiểu, có nút <b>Nhập tồn kho từ file</b> để khai báo nhanh tồn kho ban đầu (xem mục 2).</li>
+    <li><b>Kiểm hàng</b>: tạo phiếu kiểm kê, nhập số đếm thực tế (gõ tay hoặc <b>quét mã vạch</b> để tự thêm) — hệ thống tự tính chênh lệch và điều chỉnh tồn kho khi cân bằng phiếu.</li>
+    <li><b>Chuyển hàng</b>: chuyển sản phẩm giữa các chi nhánh (chọn sản phẩm bằng gõ tay hoặc <b>quét mã vạch</b>), cần xác nhận đã nhận hàng ở chi nhánh đích mới cộng tồn.</li>
+    <li><b>Điều chỉnh giá vốn</b>: sửa giá vốn khi giá nhập thay đổi — không ảnh hưởng đến lãi gộp của các đơn đã bán trước đó (giá vốn được chốt lại ngay lúc bán).</li>
+  </ul>
+      </section>
+      <section class="hd-sec" id="nhap-hang">
+        <h2>Nhập hàng &amp; nhà cung cấp</h2>
+<ul style="line-height:1.9;">
+    <li><b>Đặt hàng nhập</b>: tạo đơn đặt hàng gửi nhà cung cấp trước khi hàng về kho (tùy chọn, không bắt buộc).</li>
+    <li><b>Nhập hàng</b>: ghi nhận phiếu nhập kho thực tế — có thể tạo từ đơn đặt hàng có sẵn hoặc nhập trực tiếp (chọn sản phẩm bằng gõ tay hoặc <b>quét mã vạch</b> để tự thêm vào phiếu), tự cộng tồn kho và cập nhật công nợ phải trả nhà cung cấp.</li>
+    <li><b>Nhà cung cấp</b>: quản lý danh sách NCC, theo dõi công nợ phải trả, ghi nhận thanh toán cho NCC.</li>
+    <li><b>Trả hàng NCC</b>: tạo phiếu trả hàng khi hàng nhập bị lỗi/không đạt, tự trừ tồn kho và giảm công nợ.</li>
+  </ul>
+      </section>
+      <section class="hd-sec" id="khach-hang">
+        <h2>Khách hàng</h2>
+<ul style="line-height:1.9;">
+    <li><b>Danh sách khách hàng</b>: xem lịch sử mua hàng, công nợ, điểm tích lũy của từng khách. Có sẵn danh sách khách trong file Excel? Xem mục <a href="#nhap-du-lieu">2. Nhập dữ liệu có sẵn từ Excel</a> để nhập nhanh cả danh sách.</li>
+    <li><b>Nhóm khách hàng</b>: phân nhóm để chạy chiến dịch/khuyến mại riêng.</li>
+    <li><b>Hạng khách hàng thân thiết</b>: đặt ngưỡng chi tiêu để tự động lên hạng, mỗi hạng có % chiết khấu riêng khi bán hàng.</li>
+  </ul>
+      </section>
+      <section class="hd-sec" id="khuyen-mai">
+        <h2>Khuyến mại &amp; marketing</h2>
+<ul style="line-height:1.9;">
+    <li><b>Mã giảm giá (coupon)</b>: tạo mã, đặt % hoặc số tiền giảm, điều kiện đơn tối thiểu, hạn dùng, số lượt sử dụng tối đa — nhập mã tại màn hình POS lúc thanh toán.</li>
+    <li><b>Quản lý khuyến mại</b>: chương trình giảm giá tự động áp dụng khi đơn đạt điều kiện, không cần khách nhập mã.</li>
+    <li><b>Chiến dịch</b>: ghi nhận các đợt gửi SMS/Email marketing tới nhóm khách hàng (phần mềm chưa gửi tin thật, dùng để lên kế hoạch/theo dõi).</li>
+  </ul>
+      </section>
+      <section class="hd-sec" id="bao-hanh">
+        <h2>Bảo hành</h2>
+<ul style="line-height:1.9;">
+    <li><b>Chính sách bảo hành</b>: khai báo thời hạn bảo hành theo từng sản phẩm/nhóm sản phẩm.</li>
+    <li><b>Phiếu bảo hành</b>: tự động tạo khi bán sản phẩm có bật bảo hành; tra cứu theo mã phiếu/SĐT khách khi khách mang hàng tới bảo hành, ghi nhận yêu cầu xử lý.</li>
+  </ul>
+      </section>
+      <section class="hd-sec" id="so-quy-bao-cao">
+        <h2>Sổ quỹ &amp; báo cáo</h2>
+<ul style="line-height:1.9;">
+    <li><b>Sổ quỹ</b>: mọi khoản thu/chi từ bán hàng, thu nợ, trả nợ NCC được tự động ghi vào đây; có thể ghi thêm khoản thu/chi tay (ví dụ tiền điện nước, thuê mặt bằng).</li>
+    <li><b>Báo cáo</b>: doanh thu theo ngày/kênh/nhân viên, top sản phẩm bán chạy, top khách hàng, giá trị tồn kho, lãi gộp ước tính theo khoảng thời gian tùy chọn.</li>
+  </ul>
+      </section>
+      <section class="hd-sec" id="ke-toan">
+        <h2>Kế toán &amp; thuế</h2>
+<ul style="line-height:1.9;">
+    <li><b>Ước tính thuế hộ kinh doanh</b>: tự tính thuế GTGT/TNCN ước tính theo doanh thu năm và ngưỡng miễn thuế hiện hành (chỉ áp dụng đúng cho ngành bán lẻ hàng hóa thông thường — nếu có thêm ngành dịch vụ/sản xuất, số liệu chỉ mang tính tham khảo).</li>
+    <li><b>Sổ sách theo Thông tư 152/2025/TT-BTC</b>: tự sinh đúng mẫu sổ theo doanh thu và nhóm nộp thuế bạn chọn (S1a/S2a/S2b/S2c/S2d/S2e-HKD) — chọn đúng "Nhóm nộp thuế" ở đầu trang nếu doanh thu đã vượt ngưỡng miễn thuế.</li>
+    <li>Đây là số liệu <b>ước tính tham khảo</b>, luôn đối chiếu lại với cơ quan thuế/kế toán viên trước khi kê khai chính thức.</li>
+  </ul>
+      </section>
+      <section class="hd-sec" id="nhan-su">
+        <h2>Nhân sự (chấm công, lương)</h2>
+<ul style="line-height:1.9;">
+    <li><b>Thiết lập lương</b>: vào <b>Nhân viên và phân quyền</b> (Cấu hình) đặt Lương theo giờ và Tỷ lệ hoa hồng (% doanh số) cho từng nhân viên.</li>
+    <li><b>Chấm công</b>: chọn nhân viên + ngày, nhập giờ vào/giờ ra — hỗ trợ ca làm qua đêm (giờ ra nhỏ hơn giờ vào). Mỗi nhân viên chỉ có 1 bản ghi/ngày, ghi lại lần sau sẽ cập nhật đè lên.</li>
+    <li><b>Lịch làm việc</b>: xếp lịch ca làm cho từng nhân viên theo ngày (chỉ để theo dõi, không ảnh hưởng tính lương).</li>
+    <li><b>Bảng lương</b>: chọn tháng, hệ thống tự tính cho từng nhân viên: <b>Thực nhận = Tổng giờ công trong tháng × Lương/giờ + (Doanh số bán trong tháng − doanh thu đã trả hàng) × % hoa hồng</b>. Không có lương cứng cố định — ngày nào không chấm công thì ngày đó tính 0 giờ.</li>
+  </ul>
+      </section>
+      <section class="hd-sec" id="dieu-kien">
+        <h2>Chức năng cần chuẩn bị thêm mới chạy thật được</h2>
+<p class="muted" style="margin:0 0 10px;">
+    Nói trước để bạn khỏi bất ngờ giữa chừng. Mấy chức năng dưới đây <b>đã có sẵn trong phần mềm</b>
+    và dùng được ngay theo cách nhập tay — nhưng muốn <b>tự động</b> thì phải có thêm thứ ở bên
+    ngoài (hợp đồng, tài khoản dịch vụ), không phải cứ bật là chạy. Mỗi trang đều có ghi rõ lại.
+  </p>
+  <div style="overflow-x:auto;">
+  <table>
+    <thead><tr><th>Chức năng</th><th>Hiện dùng được gì</th><th>Cần thêm gì để tự động</th></tr></thead>
+    <tbody>
+      <tr>
+        <td><b>Vận chuyển</b></td>
+        <td>Ghi mã vận đơn, trạng thái giao, đối soát COD — nhập tay</td>
+        <td>Hợp đồng + API key của hãng vận chuyển (GHN, GHTK, ViettelPost...) và lập trình phần kết nối</td>
+      </tr>
+      <tr>
+        <td><b>Hóa đơn điện tử</b></td>
+        <td>Ước tính thuế hộ kinh doanh + các sổ theo thông tư (xuất được để nộp thuế)</td>
+        <td>Tài khoản nhà cung cấp hóa đơn điện tử được Tổng cục Thuế công nhận + lập trình kết nối</td>
+      </tr>
+      <tr>
+        <td><b>Marketing (SMS/Email)</b></td>
+        <td>Lưu nội dung chiến dịch và tệp khách hàng mục tiêu</td>
+        <td>SMS: brandname đăng ký với nhà mạng. Email: tên miền riêng đã cấu hình SPF/DKIM</td>
+      </tr>
+      <tr>
+        <td><b>Sàn TMĐT</b> (Shopee, Lazada, TikTok)</td>
+        <td>Thống kê doanh thu theo kênh — đơn nhập tay hoặc nhập từ file</td>
+        <td>Tài khoản người bán + quyền truy cập API của từng sàn (mỗi sàn duyệt riêng)</td>
+      </tr>
+      <tr>
+        <td><b>Đặt hàng online</b></td>
+        <td><b>Chạy thật ngay</b> — bật lên là có đường dẫn gửi khách</td>
+        <td>Chỉ thiếu thanh toán trước: khách đặt xong, cửa hàng gọi lại xác nhận và thu tiền khi giao</td>
+      </tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="muted" style="margin:10px 0 0;">
+    Cần hỗ trợ đấu nối những phần trên, liên hệ KT-SOFT: <b>0945289666</b>.
+  </p>
+      </section>
+      <section class="hd-sec" id="cau-hinh">
+        <h2>Cấu hình &amp; tài khoản</h2>
+<ul style="line-height:1.9;">
+    <li><b>Cấu hình</b>: tên cửa hàng, logo, màu thương hiệu, mẫu in hóa đơn, bật/tắt bán hàng online, cho phép tồn kho âm hay không.</li>
+    <li><b>Chi nhánh &amp; nhân viên</b>: thêm chi nhánh mới, tạo tài khoản nhân viên và phân quyền ADMIN/MANAGER/CASHIER theo từng chi nhánh.</li>
+    <li><b>Xuất dữ liệu của tôi</b>: tự tải về toàn bộ dữ liệu cửa hàng bạn dưới dạng file <code>.sql.gz</code> để lưu trữ riêng.</li>
+    <li><b>Yêu cầu gia hạn</b>: gửi yêu cầu gia hạn/nâng cấp gói khi sắp/đã hết hạn dùng thử.</li>
+    <li><b>Khóa màn hình</b>: tạm khóa máy khi rời quầy mà không cần đăng xuất hẳn.</li>
+  </ul>
+      </section>
+      <section class="hd-sec" id="faq">
+        <h2>Câu hỏi thường gặp</h2>
+<div style="display:grid;gap:14px;">
+    <div>
+      <b>Mất mạng giữa lúc bán hàng thì sao?</b>
+      <p class="muted" style="margin:4px 0 0;">Đơn vẫn được lưu tạm trên máy đang bán, có banner báo "đang offline", tự động đồng bộ lên hệ thống khi có mạng trở lại — không cần làm gì thêm.</p>
+    </div>
+    <div>
+      <b>Nhân viên (CASHIER) có thấy được số liệu của chi nhánh khác không?</b>
+      <p class="muted" style="margin:4px 0 0;">Không — CASHIER chỉ thấy đúng dữ liệu của chi nhánh mình đang gán. ADMIN/MANAGER có thể chọn xem "Tất cả chi nhánh" hoặc từng chi nhánh riêng.</p>
+    </div>
+    <div>
+      <b>Đổi giá vốn sản phẩm có ảnh hưởng đến báo cáo lãi của các đơn cũ không?</b>
+      <p class="muted" style="margin:4px 0 0;">Không — giá vốn được chốt lại ngay tại thời điểm bán, đổi giá vốn sau này chỉ ảnh hưởng đơn hàng mới.</p>
+    </div>
+    <div>
+      <b>Hết hạn dùng thử thì dữ liệu có bị mất không?</b>
+      <p class="muted" style="margin:4px 0 0;">Không — dữ liệu được giữ nguyên, chỉ tạm khóa truy cập cho tới khi gia hạn/nâng cấp.</p>
+    </div>
+    <div>
+      <b>Quên mật khẩu thì làm sao?</b>
+      <p class="muted" style="margin:4px 0 0;">Liên hệ chủ tài khoản ADMIN của cửa hàng để được cấp lại mật khẩu qua mục Chi nhánh &amp; nhân viên, hoặc gửi Yêu cầu gia hạn để KT-SOFT hỗ trợ.</p>
+    </div>
+  </div>
+</div>
+
+<div class="card" style="margin-bottom:16px;">
+  <h2 style="font-size:16px;font-weight:700;margin:0 0 10px;">Tính năng mới: đặt hàng qua QR, đối soát chuyển khoản, dữ liệu mẫu</h2>
+  <ul style="margin:0 0 0 18px;padding:0;font-size:14px;line-height:1.7;">
+    <li><b>Khách quét QR chọn hàng:</b> Cấu hình → Đặt hàng Online → in poster QR (chung hoặc riêng từng bàn/quầy). Khách quét, chọn hàng, đặt; đơn về <i>Đặt hàng (chờ xử lý)</i>. Khách có thể theo dõi đơn bằng mã đơn + số điện thoại.</li>
+    <li><b>Thanh toán QR ngân hàng:</b> khai báo tài khoản ở Cấu hình → Thanh toán. Sau khi đặt, khách thấy mã QR đúng số tiền, nội dung là mã đơn.</li>
+    <li><b>Tự đối soát chuyển khoản:</b> Tài chính → Đối soát chuyển khoản. Kết nối dịch vụ thông báo biến động số dư (SePay/Casso) bằng địa chỉ và khóa trên trang; tiền về là đơn tự được ghi thu. Giao dịch chưa khớp thì gán tay vào đơn.</li>
+    <li><b>QR tại quầy POS:</b> bấm "QR thanh toán" khi khách chuyển khoản; màn hình tự báo "đã nhận tiền" nếu đã kết nối đối soát tự động. Có thể hiện QR cho khách trên "Màn hình khách".</li>
+    <li><b>Nhắc khách chưa trả:</b> Bán hàng → Đơn online chờ thanh toán (quá 1 giờ): gọi, nhắn SMS soạn sẵn hoặc Zalo.</li>
+    <li><b>Chia nhiều hình thức thanh toán</b> trong một đơn ngay ở POS (tiền mặt + chuyển khoản…).</li>
+    <li><b>Dữ liệu mẫu:</b> Cấu hình → Dữ liệu mẫu để xem thử 1 tuần bán hàng; xong thì xóa sạch để bắt đầu dùng chính thức (xóa luôn cả dữ liệu bạn nhập thêm).</li>
+    <li><b>Sơ đồ chức năng</b> (menu Chức năng) cho thấy toàn bộ luồng làm việc theo 4 bước và chỉ những chức năng bạn được dùng.</li>
+  </ul>
+      </section>
+    </article>
+  </div>
+</section>
+
+<script>
+(function () {
+  var q = document.getElementById('hdQ'), n = document.getElementById('hdN');
+  var secs = [].slice.call(document.querySelectorAll('.hd-sec')), links = [].slice.call(document.querySelectorAll('#hdToc nav a'));
+  q.addEventListener('input', function () {
+    var t = q.value.trim().toLowerCase(), shown = 0;
+    secs.forEach(function (s, i) {
+      var hit = !t || s.textContent.toLowerCase().indexOf(t) >= 0;
+      s.style.display = hit ? '' : 'none';
+      if (links[i]) links[i].style.display = hit ? '' : 'none';
+      if (hit) shown++;
+    });
+    n.textContent = t ? (shown ? 'Có ' + shown + ' mục phù hợp' : 'Không thấy mục nào, thử từ khóa khác') : '';
+  });
+})();
+</script>
+
+<?php require_once __DIR__ . '/inc_footer.php'; ?>
