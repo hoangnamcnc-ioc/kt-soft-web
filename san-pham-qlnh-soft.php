@@ -110,9 +110,27 @@ $daDanhGia = !empty($_COOKIE['danhgia_qlnh-soft']);
     </p>
     <div class="changelog-item" style="border-left:3px solid var(--qlnh, #be123c); padding-left:16px; margin-bottom:22px;">
       <div style="display:flex; align-items:baseline; gap:10px; flex-wrap:wrap;">
-        <h3 style="margin:0;">Phiên bản 1.14.2 <span style="font-size:12px;font-weight:700;color:var(--qlnh);background:var(--qlnh-bg);padding:2px 8px;border-radius:10px;vertical-align:middle;">Mới nhất</span></h3>
-        <span class="muted" style="font-size:13px;">22/12/2026</span>
+        <h3 style="margin:0;">Phiên bản 1.14.3 <span style="font-size:12px;font-weight:700;color:var(--qlnh);background:var(--qlnh-bg);padding:2px 8px;border-radius:10px;vertical-align:middle;">Mới nhất</span></h3>
+        <span class="muted" style="font-size:13px;">25/12/2026</span>
       </div>
+      <p style="font-weight:600; margin:8px 0 4px;">Bán hàng khi mất mạng chắc chắn hơn, giữ nguyên số liệu kỳ cũ</p>
+      <ul class="feature-list" style="--card-accent: var(--qlnh);">
+        <li>Bán hàng khi mất mạng chắc chắn hơn: tính đúng giá theo giờ bán, đơn không bị kẹt vì món vừa hết, báo rõ nếu giá đã đổi trước khi gửi lại</li>
+        <li>Nhiều máy thao tác cùng lúc trên một bàn hoặc một đơn không còn ghi tiền hay trừ kho hai lần</li>
+        <li>Đổi mức lương không làm thay đổi bảng lương các ca đã làm; gỡ nhân viên khỏi chi nhánh vẫn giữ đúng số liệu thuế các tháng cũ</li>
+        <li>Không cho xóa hoặc đổi đơn vị nguyên liệu đã có phát sinh, tránh làm sai sổ kho cũ</li>
+        <li>Nhập thực đơn, nguyên liệu từ Excel phân biệt đúng các tên chỉ khác nhau ở dấu</li>
+        <li>Màn hình báo ngay khi chưa lưu được thay đổi</li>
+        <li>Cập nhật phiên bản an toàn hơn: mất điện giữa chừng thì lần mở sau tự làm tiếp, tự sao lưu trước khi nâng cấp</li>
+        <li>Thu ngân được báo ngay khi tổng tiền của bàn vừa đổi ở máy khác, tránh thu nhầm số cũ</li>
+        <li>Sửa bố cục trên điện thoại và máy tính bảng: không còn trang tràn ngang, bảng dễ đọc hơn, chữ rõ khi máy bật chế độ tối</li>
+        <li>Sửa biểu đồ doanh thu theo giờ hiển thị sai chiều cao</li>
+        <li>Cập nhật các thư viện để vá lỗ hổng bảo mật</li>
+      </ul>
+    </div>
+    <details class="changelog-item" style="border-left:3px solid var(--qlnh, #be123c); padding-left:16px; margin-bottom:22px;">
+      <summary><strong>Phiên bản 1.14.2</strong> <span class="muted" style="font-size:13px;">· 22/12/2026</span></summary>
+      <div class="changelog-body">
       <p style="font-weight:600; margin:8px 0 4px;">Sửa tờ khai thuế quý cho hộ dưới 1 tỷ, chặn bán món tạm hết</p>
       <ul class="feature-list" style="--card-accent: var(--qlnh);">
         <li>Sửa tờ khai quý 01/CNKD: hộ chưa vượt ngưỡng doanh thu 1 tỷ đồng không còn bị tính thuế TNCN trên toàn bộ doanh thu (trước đây tờ khai có thể hiện số phải nộp trong khi thực tế bằng 0)</li>
@@ -120,7 +138,8 @@ $daDanhGia = !empty($_COOKIE['danhgia_qlnh-soft']);
         <li>Thanh trên cùng không còn bị tràn ngang trên điện thoại khi có khách gọi qua mã QR</li>
         <li>Phiếu in ghi rõ từng khoản giảm giá: voucher, đổi điểm, ưu đãi sinh nhật, giảm giá khác</li>
       </ul>
-    </div>
+      </div>
+    </details>
     <details class="changelog-item" style="border-left:3px solid var(--qlnh, #be123c); padding-left:16px; margin-bottom:22px;">
       <summary><strong>Phiên bản 1.14.1</strong> <span class="muted" style="font-size:13px;">· 10/12/2026</span></summary>
       <div class="changelog-body">
@@ -419,7 +438,7 @@ $daDanhGia = !empty($_COOKIE['danhgia_qlnh-soft']);
       </p>
     </div>
     <div class="cta-row">
-      <a href="download.php?p=qlnh-soft" class="btn">⬇️ Tải bản 1.14.2 mới nhất</a>
+      <a href="download.php?p=qlnh-soft" class="btn">⬇️ Miễn phí 1 năm</a>
     </div>
   </div>
 </section>

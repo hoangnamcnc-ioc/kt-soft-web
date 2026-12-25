@@ -120,16 +120,66 @@ $daDanhGia = !empty($_COOKIE['danhgia_qlcf-soft']);
 
     <div class="changelog-item" style="border-left:3px solid var(--qlcf, #9a3412); padding-left:16px; margin-bottom:22px;">
       <div style="display:flex; align-items:baseline; gap:10px; flex-wrap:wrap;">
-        <h3 style="margin:0;">Phiên bản 0.5.3 <span style="font-size:12px;font-weight:700;color:var(--qlcf);background:var(--qlcf-bg);padding:2px 8px;border-radius:10px;vertical-align:middle;">Mới nhất</span></h3>
-        <span class="muted" style="font-size:13px;">22/12/2026</span>
+        <h3 style="margin:0;">Phiên bản 0.5.6 <span style="font-size:12px;font-weight:700;color:var(--qlcf);background:var(--qlcf-bg);padding:2px 8px;border-radius:10px;vertical-align:middle;">Mới nhất</span></h3>
+        <span class="muted" style="font-size:13px;">25/12/2026</span>
       </div>
+      <p style="font-weight:600; margin:8px 0 4px;">Thanh toán trên máy tính bảng, chạy nhanh khi dữ liệu nhiều, an toàn khi mất điện</p>
+      <ul class="feature-list" style="--card-accent: var(--qlcf);">
+        <li>Sửa lỗi không thanh toán được ở quầy khi mở phần mềm từ máy tính bảng hoặc máy khác trong quán</li>
+        <li>Điện thoại và máy tính bảng: hết lỗi chữ trắng trên nền trắng khi máy để chế độ tối, thanh đầu trang gọn, bảng và biểu mẫu không còn bị tràn</li>
+        <li>Quán dùng nhiều năm: màn hình pha chế và bàn giao ca mở nhanh, không quét lại toàn bộ đơn cũ</li>
+        <li>Mất điện lúc đang cập nhật hay sao lưu không làm hỏng dữ liệu; khôi phục được file sao lưu trên 10 MB</li>
+        <li>Giá đổi hoặc sang giờ vàng khi đang bán: máy bán hàng tự cập nhật giá và báo trước khi thu tiền</li>
+        <li>Đơn bán lúc mất mạng: báo rõ nếu máy không lưu được, ghi được vào ca mới khi ca cũ đã đóng, duyệt giảm giá bằng PIN quản lý</li>
+        <li>Màn hình pha chế: quán bán hơn 500 món một ngày vẫn thấy đủ món mới gọi</li>
+        <li>Tìm khách, đơn, nguyên liệu, món không cần gõ dấu hay viết hoa; email đăng nhập không phân biệt hoa thường</li>
+        <li>Gộp khách trùng giữ lại tiền đặt cọc; nhiều máy cùng thêm món, thu tiền, đóng ca không làm lệch tiền</li>
+      </ul>
+    </div>
+
+    <details class="changelog-item" style="border-left:3px solid #cbd5e1; padding-left:16px; margin-bottom:22px;">
+      <summary><strong>Phiên bản 0.5.5</strong> <span class="muted" style="font-size:13px;">24/12/2026</span></summary>
+      <div class="changelog-body">
+      <p style="font-weight:600; margin:8px 0 4px;">Khôi phục dữ liệu lớn, quán đông vẫn đủ món, giữ đúng tiền</p>
+      <ul class="feature-list" style="--card-accent: var(--qlcf);">
+        <li>Khôi phục từ file sao lưu tải lên: file lớn hơn 10 MB (quán dùng lâu) khôi phục được bình thường</li>
+        <li>Màn hình pha chế: quán bán hơn 500 món một ngày vẫn thấy đủ món mới gọi</li>
+        <li>Tìm khách, đơn, nguyên liệu, nhà cung cấp, món không cần gõ dấu hay viết hoa: gõ "anh" vẫn ra "Ánh"</li>
+        <li>Gộp khách trùng giữ lại tiền đặt cọc; nhiều máy cùng thêm món, thu tiền, đóng ca, xếp lịch không làm lệch tiền hay nhân đôi dữ liệu</li>
+        <li>Đơn bán lúc mất mạng gửi lại đúng giá khung giờ lúc bán; phiếu nhập cũ còn nợ luôn hiện để trả tiền; tìm được hoá đơn cũ</li>
+        <li>Nguyên liệu đã dùng để bán không bị xoá mất lịch sử kho; bỏ nhân viên còn giờ công khỏi chi nhánh thì phần mềm hỏi lại</li>
+        <li>Email đăng nhập không phân biệt hoa thường; thao tác bị từ chối luôn có thông báo lý do</li>
+        <li>Số tiền mỗi lần ghi tối đa 2 tỷ đồng; trang lỗi và thông báo mất kết nối bằng tiếng Việt; tệp Excel hiện đúng số lẻ</li>
+      </ul>
+      </div>
+    </details>
+
+    <details class="changelog-item" style="border-left:3px solid #cbd5e1; padding-left:16px; margin-bottom:22px;">
+      <summary><strong>Phiên bản 0.5.4</strong> <span class="muted" style="font-size:13px;">24/12/2026</span></summary>
+      <div class="changelog-body">
+      <p style="font-weight:600; margin:8px 0 4px;">Giữ đúng tiền khi nhiều máy cùng bán</p>
+      <ul class="feature-list" style="--card-accent: var(--qlcf);">
+        <li>Gộp khách trùng: tiền đặt cọc, lịch sử cọc và hoá đơn được chuyển sang hồ sơ giữ lại (trước đây bị mất)</li>
+        <li>Nhiều máy cùng thao tác: thêm món, thu tiền, gộp bàn, huỷ đơn, mở ca, đóng ca, đặt bàn cùng lúc không làm lệch tiền hay kho; thu ngân được báo khi đơn vừa thay đổi</li>
+        <li>Bấm trùng không còn ghi hai lần lương, chi phí định kỳ, hoá đơn, nguyên liệu, yêu cầu đổi ca</li>
+        <li>Số tiền mỗi lần ghi tối đa 2 tỷ đồng: nhập lớn hơn được báo rõ, không còn làm hỏng trang kế toán</li>
+        <li>Mất kết nối máy chủ thì hiện thông báo; trang lỗi bằng tiếng Việt</li>
+        <li>Tệp Excel hiện đúng số lẻ (tỷ lệ 1,5%, 0,5 kg); tên tệp xuất đơn đúng ngày</li>
+      </ul>
+      </div>
+    </details>
+
+    <details class="changelog-item" style="border-left:3px solid #cbd5e1; padding-left:16px; margin-bottom:22px;">
+      <summary><strong>Phiên bản 0.5.3</strong> <span class="muted" style="font-size:13px;">22/12/2026</span></summary>
+      <div class="changelog-body">
       <p style="font-weight:600; margin:8px 0 4px;">An toàn hơn, sau đợt kiểm thử toàn diện</p>
       <ul class="feature-list" style="--card-accent: var(--qlcf);">
         <li>Trang web của phần mềm không còn bị trang lạ nhúng vào để lừa bấm; không gửi đường dẫn có mã đơn, mã bàn sang trang khác</li>
         <li>Kế toán mở Sổ quỹ chỉ thấy sổ quỹ toàn chi nhánh, không còn hiện thông báo "chưa mở ca" dành cho thu ngân</li>
         <li>Đã kiểm thử lại toàn bộ: 6 vai trò, ghi nợ, tiền cọc, tách bill, gộp bàn, gọi món qua QR, nhập hàng, khoá sổ, nhận chuyển khoản tự động, lịch làm việc và đổi ca, đổi mật khẩu, hai chi nhánh</li>
       </ul>
-    </div>
+      </div>
+    </details>
 
     <details class="changelog-item" style="border-left:3px solid #cbd5e1; padding-left:16px; margin-bottom:22px;">
       <summary><strong>Phiên bản 0.5.2</strong> <span class="muted" style="font-size:13px;">22/12/2026</span></summary>
@@ -380,7 +430,7 @@ $daDanhGia = !empty($_COOKIE['danhgia_qlcf-soft']);
       </p>
     </div>
     <div class="cta-row">
-      <a href="download.php?p=qlcf-soft" class="btn">⬇️ Tải bản mới nhất</a>
+      <a href="download.php?p=qlcf-soft" class="btn">⬇️ Miễn phí 1 năm</a>
     </div>
   </div>
 </section>
