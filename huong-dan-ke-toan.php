@@ -39,7 +39,7 @@ require_once __DIR__ . '/inc_header.php';
     <article class="hd-body" id="hdBody">
       <section class="hd-sec" id="gioi-thieu-chung">
         <h2>Giới thiệu chung</h2>
-<p>Phiên bản: <b>1.2.19</b></p>
+<p>Phiên bản: <b>1.2.21</b></p>
 <p>KT-SOFT là phần mềm kế toán dành cho doanh nghiệp vừa và nhỏ, lập sổ sách và báo
 cáo theo <b>Thông tư 133/2016/TT-BTC</b>.</p>
 <p>Các nhóm chức năng chính:</p>

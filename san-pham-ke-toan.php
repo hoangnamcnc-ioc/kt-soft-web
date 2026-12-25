@@ -113,9 +113,25 @@ $daDanhGia = !empty($_COOKIE['danhgia_ke-toan']);
 
     <div class="changelog-item" style="border-left:3px solid var(--ketoan, #d97706); padding-left:16px; margin-bottom:22px;">
       <div style="display:flex; align-items:baseline; gap:10px; flex-wrap:wrap;">
-        <h3 style="margin:0;">Phiên bản 1.2.19</h3>
-        <span class="muted" style="font-size:13px;">30/10/2026</span>
+        <h3 style="margin:0;">Phiên bản 1.2.21</h3>
+        <span class="muted" style="font-size:13px;">25/12/2026</span>
       </div>
+      <p style="font-weight:600; margin:8px 0 4px;">Sửa sổ sách, báo cáo theo Thông tư 133; màn hình gọn và dễ dùng hơn</p>
+      <ul class="feature-list" style="--card-accent: var(--ketoan);">
+        <li>Số dư đầu kỳ, bảng cân đối số phát sinh, lưu chuyển tiền tệ, kết quả kinh doanh và hệ thống tài khoản được sửa theo Thông tư 133; sổ chi tiết khớp sổ cái</li>
+        <li>Bảng kê thuế GTGT tách riêng từng mức thuế suất trên cùng một hóa đơn; hóa đơn bổ sung điều chỉnh cả tiền thuế</li>
+        <li>Sửa lại chứng từ không còn làm đổi số liệu; lỗi giữa chừng thì hoàn lại toàn bộ, không để lại chứng từ ghi dở</li>
+        <li>Chặn phiếu ghi lùi ngày làm âm kho, trùng số chứng từ, số lượng và đơn giá không hợp lệ</li>
+        <li>Xóa được chứng từ tự động (khấu hao, phân bổ, kết chuyển) để lập lại</li>
+        <li>Đối chiếu ngân hàng nhập được sao kê có hai cột Ghi nợ và Ghi có</li>
+        <li>Màn hình vừa với laptop, kể cả khi dùng cỡ chữ lớn; ô nhập có nhãn, nút bấm và ngày tháng theo kiểu Việt Nam</li>
+        <li>Lăn chuột không còn vô tình làm đổi số, ngày hoặc lựa chọn trong phiếu</li>
+        <li>Báo cáo và màn hình Tổng quan nhanh hơn nhiều khi có hàng chục nghìn chứng từ</li>
+      </ul>
+      <p class="muted" style="font-size:13px;">Một số báo cáo sẽ có số liệu khác bản cũ do đã sửa cách tính. Nên sao lưu dữ liệu trước khi cập nhật và đối chiếu lại báo cáo của kỳ đang làm.</p>
+    </div>
+    <details class="changelog-item" style="border-left:3px solid var(--ketoan, #d97706); padding-left:16px; margin-bottom:22px;">
+      <summary><strong>Phiên bản 1.2.19</strong> <span class="muted" style="font-size:13px;">30/10/2026</span></summary>
       <p style="font-weight:600; margin:8px 0 4px;">Nhập liệu liền mạch hơn, gọn hơn</p>
       <ul class="feature-list" style="--card-accent: var(--ketoan);">
         <li>Khách hàng, nhà cung cấp, hàng hóa mới thêm ở bất kỳ đâu (menu Danh mục, nhập từ Excel) tự hiện trong các phiếu đang mở khi chuyển màn hình, không phải khởi động lại phần mềm</li>
@@ -123,7 +139,7 @@ $daDanhGia = !empty($_COOKIE['danhgia_ke-toan']);
         <li>Gộp chức năng trùng: phần hành "Nhập chứng từ" chỉ còn phiếu kế toán; phiếu thu, chi nằm ở "Kế toán tiền mặt, tiền gửi"; danh sách phiếu nhập/xuất kho nằm cạnh nghiệp vụ kho</li>
         <li>Khóa sổ và cấu hình Hóa đơn điện tử Viettel chỉ dành cho quản trị viên</li>
       </ul>
-    </div>
+    </details>
     <details class="changelog-item" style="border-left:3px solid var(--ketoan, #d97706); padding-left:16px; margin-bottom:22px;">
       <summary><strong>Phiên bản 1.2.17</strong> <span class="muted" style="font-size:13px;">29/10/2026</span></summary>
       <p style="font-weight:600; margin:8px 0 4px;">Thêm nhanh danh mục ngay khi nhập chứng từ</p>
@@ -441,7 +457,7 @@ $daDanhGia = !empty($_COOKIE['danhgia_ke-toan']);
       có thêm 1 bản sao lưu tay, phòng trường hợp máy tính gặp sự cố khi đang cài.
     </p>
     <div class="cta-row">
-      <a href="download.php?p=ke-toan" class="btn" style="background:var(--ketoan);">⬇️ Tải bản 1.2.19 mới nhất</a>
+      <a href="download.php?p=ke-toan" class="btn" style="background:var(--ketoan);">⬇️ Tải bản 1.2.21 mới nhất</a>
     </div>
   </div>
 </section>
