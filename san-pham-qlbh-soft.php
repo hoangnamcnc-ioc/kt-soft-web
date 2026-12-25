@@ -108,9 +108,32 @@ $daDanhGia = !empty($_COOKIE['danhgia_qlbh-soft']);
 
     <div class="changelog-item" style="border-left:3px solid var(--qlbhsoft, #2563eb); padding-left:16px; margin-bottom:22px;">
       <div style="display:flex; align-items:baseline; gap:10px; flex-wrap:wrap;">
-        <h3 style="margin:0;">Phiên bản 2.0.0</h3>
-        <span class="muted" style="font-size:13px;">22/12/2026</span>
+        <h3 style="margin:0;">Phiên bản 2.1.0</h3>
+        <span class="muted" style="font-size:13px;">25/12/2026</span>
       </div>
+      <p style="font-weight:600; margin:8px 0 4px;">Bán hàng nhanh và chắc hơn: đúng giá, không trùng đơn, tiền két và tồn kho chính xác</p>
+      <ul class="feature-list" style="--card-accent: var(--qlbhsoft);">
+        <li><span><b>Giao diện gọn hơn</b>: nút Thanh toán luôn nhìn thấy trên màn bán hàng; menu quản lý nằm trên một dòng ở laptop; form dài luôn thấy nút Lưu; trang đăng ký và đăng nhập được sắp xếp lại</span></li>
+        <li><span><b>Đặt mã PIN khóa nhanh</b>: sửa hộp thoại bị trong suốt, khó đọc</span></li>
+        <li><span><b>Máy bán hàng tính đúng giá ngay trên giỏ</b>: giá nhóm khách, giảm giá cận hạn, đơn đặt trước đều khớp với hóa đơn; giá đổi giữa chừng thì máy báo lại trước khi thu tiền</span></li>
+        <li><span><b>Bán lẻ số thập phân</b>: cho hàng tính theo kg, lít</span></li>
+        <li><span><b>In lại hóa đơn</b>: ngay tại máy bán và trang quản lý</span></li>
+        <li><span><b>Không trùng, không mất đơn</b>: bấm đúp hoặc rớt mạng không tạo hai đơn; khách đã chuyển khoản thì không phải quét QR lần hai; đóng hóa đơn còn hàng phải xác nhận</span></li>
+        <li><span><b>Kiểm kho khi đang bán</b>: hàng vừa có bán trong lúc đếm được báo đếm lại, không ghi đè tồn kho</span></li>
+        <li><span><b>Lãi tính theo giá vốn lúc bán</b>: nhập hàng giá mới không làm đổi lãi của các tháng trước</span></li>
+        <li><span><b>Trả hàng nhà cung cấp và giao hàng thu hộ</b>: chọn cách nhận lại tiền; hỏi lại khi đặt thu hộ cho đơn đã thu tiền; không hủy đơn đã giao mà chưa đối soát</span></li>
+        <li><span><b>Tiền két theo từng kho</b>: cửa hàng có nhiều kho thì báo cáo cuối ngày và biên bản giao ca chỉ tính két của kho đang làm việc</span></li>
+        <li><span><b>File Excel dễ đọc</b>: tên báo cáo, tên cột đều có dấu; sổ doanh thu ghi mỗi hóa đơn một dòng; sổ kế toán in ra có đầu trang và chỗ ký</span></li>
+        <li><span><b>Lãi lỗ rõ hơn</b>: túi đựng, vật tư, quà tặng tách riêng, không còn bị tính là hàng hao hụt</span></li>
+        <li><span><b>Nhiều kho</b>: không ngừng dùng được kho đang có ca bán mở</span></li>
+        <li><span><b>Hàng hết hạn</b>: không còn hiện là còn bán trong thực đơn khách và đơn đặt trước</span></li>
+        <li><span><b>Phân quyền</b>: thủ kho không lập phiếu thu chi; đơn online lấy giá bán hiện hành, không gõ tay</span></li>
+      </ul>
+    </div>
+
+    <details class="changelog-item" style="border-left:3px solid var(--qlbhsoft, #2563eb); padding-left:16px; margin-bottom:22px;">
+      <summary><strong>Phiên bản 2.0.0</strong> <span class="muted" style="font-size:13px;">22/12/2026</span></summary>
+      <div class="changelog-body">
       <p style="font-weight:600; margin:8px 0 4px;">Bản ổn định: sửa lỗi tiền, kho, công nợ và tăng cường bảo mật</p>
       <ul class="feature-list" style="--card-accent: var(--qlbhsoft);">
         <li><span><b>Bảo mật đăng nhập</b>: khóa tài khoản hoặc đổi mật khẩu thì nhân viên bị đăng xuất ngay, đổi vai trò áp dụng ngay; quản lý không tự khóa hay tự hạ quyền mình, cửa hàng luôn còn ít nhất một quản lý</span></li>
@@ -120,7 +143,8 @@ $daDanhGia = !empty($_COOKIE['danhgia_qlbh-soft']);
         <li><span><b>Sao lưu và khôi phục ổn định hơn</b>: sao lưu nhiều lần liên tiếp không lỗi, khôi phục chạy đúng</span></li>
         <li><span><b>Chặn dữ liệu sai định dạng</b> ở mọi chức năng, các chức năng xuất file không còn bị treo khi gặp lỗi</span></li>
       </ul>
-    </div>
+      </div>
+    </details>
 
     <details class="changelog-item" style="border-left:3px solid var(--qlbhsoft, #2563eb); padding-left:16px; margin-bottom:22px;">
       <summary><strong>Phiên bản 1.9.9</strong> <span class="muted" style="font-size:13px;">10/12/2026</span></summary>
@@ -643,8 +667,8 @@ $daDanhGia = !empty($_COOKIE['danhgia_qlbh-soft']);
       </p>
     </div>
     <div class="cta-row">
-      <a href="download.php?p=qlbh-soft" class="btn">⬇️ Tải bản 2.0.0 mới nhất</a>
-      <p class="muted" style="font-size:12px;margin-top:10px;word-break:break-all;">Mã kiểm tra SHA-256 của bộ cài 2.0.0: <code>b98fde230cdb2aef855e6dcfa87a7025bfd389072732853fd6735158d05b0cf5</code><br>
+      <a href="download.php?p=qlbh-soft" class="btn">⬇️ Tải bản 2.1.0 mới nhất</a>
+      <p class="muted" style="font-size:12px;margin-top:10px;word-break:break-all;">Mã kiểm tra SHA-256 của bộ cài 2.1.0: <code>8ca4d1e8f314617d4fbaec4c7c85ae242d6505c7a407e5db68743ce378c65868</code><br>
       Nếu Windows Defender báo nhầm (phần mềm chưa ký số nên đôi khi bị đánh dấu "Trojan:Win32/Wacatac" do máy học đoán), bạn có thể đối chiếu mã trên để yên tâm file đúng của KT-SOFT.</p>
     </div>
   </div>
