@@ -113,9 +113,25 @@ $daDanhGia = !empty($_COOKIE['danhgia_ke-toan']);
 
     <div class="changelog-item" style="border-left:3px solid var(--ketoan, #d97706); padding-left:16px; margin-bottom:22px;">
       <div style="display:flex; align-items:baseline; gap:10px; flex-wrap:wrap;">
-        <h3 style="margin:0;">Phiên bản 1.2.21</h3>
-        <span class="muted" style="font-size:13px;">25/12/2026</span>
+        <h3 style="margin:0;">Phiên bản 1.2.22</h3>
+        <span class="muted" style="font-size:13px;">27/12/2026</span>
       </div>
+      <p style="font-weight:600; margin:8px 0 4px;">Báo cáo tài chính đủ mã số và cột so sánh; nhập số liệu an toàn hơn</p>
+      <ul class="feature-list" style="--card-accent: var(--ketoan);">
+        <li>Báo cáo tình hình tài chính (B01a, B01b), kết quả kinh doanh (B02) và lưu chuyển tiền tệ (B03) có đủ chỉ tiêu, mã số và cột số liệu so sánh</li>
+        <li>Lưu chuyển tiền tệ: tiền gửi có kỳ hạn chuyển sang hoạt động đầu tư, chia lợi nhuận chuyển sang hoạt động tài chính</li>
+        <li>Gõ số lẻ bằng dấu phẩy hoặc dấu chấm đều hiểu đúng, không phụ thuộc cài đặt vùng của Windows; dán được số kèm khoảng trắng hoặc chữ đ</li>
+        <li>Số chứng từ tự động theo tháng của ngày chứng từ: tháng 1 nhập bù phiếu tháng 12 vẫn ra số tháng 12</li>
+        <li>Phiếu bị trả về chờ duyệt giữ nguyên số chứng từ; nhắc phiếu còn chờ duyệt trước khi kết chuyển và khóa sổ</li>
+        <li>Hỏi lại trước khi thoát lúc còn số liệu chưa lưu và trước khi xóa danh mục; phím Enter không còn bấm nhầm nút Xóa</li>
+        <li>Khoảng ngày bị ngược (từ ngày sau đến ngày) được tô đỏ; lịch chọn ngày hiển thị tiếng Việt</li>
+        <li>Xuất PDF không còn bị treo khi máy in mạng không phản hồi; phiếu thu, chi có thêm địa chỉ</li>
+        <li>Hiển thị rõ ô tích và mũi tên khi Windows đang để chế độ tối</li>
+      </ul>
+      <p class="muted" style="font-size:13px;">Một số báo cáo sẽ có số liệu khác bản cũ do đã sửa cách phân loại. Chứng từ đã lưu không tự thay đổi; nên xem lại phiếu cũ có số lượng hoặc đơn giá lẻ. Nên sao lưu dữ liệu trước khi cập nhật.</p>
+    </div>
+    <details class="changelog-item" style="border-left:3px solid var(--ketoan, #d97706); padding-left:16px; margin-bottom:22px;">
+      <summary><strong>Phiên bản 1.2.21</strong> <span class="muted" style="font-size:13px;">25/12/2026</span></summary>
       <p style="font-weight:600; margin:8px 0 4px;">Sửa sổ sách, báo cáo theo Thông tư 133; màn hình gọn và dễ dùng hơn</p>
       <ul class="feature-list" style="--card-accent: var(--ketoan);">
         <li>Số dư đầu kỳ, bảng cân đối số phát sinh, lưu chuyển tiền tệ, kết quả kinh doanh và hệ thống tài khoản được sửa theo Thông tư 133; sổ chi tiết khớp sổ cái</li>
@@ -129,7 +145,7 @@ $daDanhGia = !empty($_COOKIE['danhgia_ke-toan']);
         <li>Báo cáo và màn hình Tổng quan nhanh hơn nhiều khi có hàng chục nghìn chứng từ</li>
       </ul>
       <p class="muted" style="font-size:13px;">Một số báo cáo sẽ có số liệu khác bản cũ do đã sửa cách tính. Nên sao lưu dữ liệu trước khi cập nhật và đối chiếu lại báo cáo của kỳ đang làm.</p>
-    </div>
+    </details>
     <details class="changelog-item" style="border-left:3px solid var(--ketoan, #d97706); padding-left:16px; margin-bottom:22px;">
       <summary><strong>Phiên bản 1.2.19</strong> <span class="muted" style="font-size:13px;">30/10/2026</span></summary>
       <p style="font-weight:600; margin:8px 0 4px;">Nhập liệu liền mạch hơn, gọn hơn</p>
@@ -457,7 +473,7 @@ $daDanhGia = !empty($_COOKIE['danhgia_ke-toan']);
       có thêm 1 bản sao lưu tay, phòng trường hợp máy tính gặp sự cố khi đang cài.
     </p>
     <div class="cta-row">
-      <a href="download.php?p=ke-toan" class="btn" style="background:var(--ketoan);">⬇️ Tải bản 1.2.21 mới nhất</a>
+      <a href="download.php?p=ke-toan" class="btn" style="background:var(--ketoan);">⬇️ Tải bản 1.2.22 mới nhất</a>
     </div>
   </div>
 </section>
