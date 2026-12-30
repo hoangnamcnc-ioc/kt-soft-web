@@ -110,9 +110,28 @@ $daDanhGia = !empty($_COOKIE['danhgia_qlnh-soft']);
     </p>
     <div class="changelog-item" style="border-left:3px solid var(--qlnh, #be123c); padding-left:16px; margin-bottom:22px;">
       <div style="display:flex; align-items:baseline; gap:10px; flex-wrap:wrap;">
-        <h3 style="margin:0;">Phiên bản 1.14.3 <span style="font-size:12px;font-weight:700;color:var(--qlnh);background:var(--qlnh-bg);padding:2px 8px;border-radius:10px;vertical-align:middle;">Mới nhất</span></h3>
-        <span class="muted" style="font-size:13px;">25/12/2026</span>
+        <h3 style="margin:0;">Phiên bản 1.14.5 <span style="font-size:12px;font-weight:700;color:var(--qlnh);background:var(--qlnh-bg);padding:2px 8px;border-radius:10px;vertical-align:middle;">Mới nhất</span></h3>
+        <span class="muted" style="font-size:13px;">30/12/2026</span>
       </div>
+      <p style="font-weight:600; margin:8px 0 4px;">Bản sửa lỗi quan trọng, nên cập nhật: món, kho, tiền cọc, màn hình bếp; quy định thuế 2026–2027</p>
+      <ul class="feature-list" style="--card-accent: var(--qlnh);">
+        <li>Bấm "Tạm hết" hoặc "Có hàng", nhập thực đơn từ Excel không còn làm đổi quầy/bếp, lượt ra món, nhóm hay giá của món</li>
+        <li>Số lượng có phần lẻ và đơn vị quy đổi được hiểu đúng: gõ 1,5 hay 1.5 đều là một rưỡi; ô tiền tự chấm hàng nghìn, gõ 50.000 là năm mươi nghìn</li>
+        <li>Tiền cọc đặt bàn không còn trừ nhầm vào hóa đơn của khách vãng lai; sửa được lượt đặt, chặn hai lượt đặt trùng bàn</li>
+        <li>Màn hình bếp hiện đủ món trong ngày, tính đúng thời gian chờ; phục vụ tự báo đã mang món ra</li>
+        <li>Nhập hàng: thấy đủ phiếu còn nợ cũ, ghi số hóa đơn, ngày nhận, tiền nhà cung cấp trả lại khi hủy phiếu</li>
+        <li>Thuế và sổ sách cập nhật theo quy định 2026–2027: giảm 20% mức tỷ lệ GTGT đến hết 31/12/2026, lịch hạn nộp dời khi trùng ngày nghỉ, tiền cọc dư và đơn hủy vào đúng sổ</li>
+        <li>Bảng lương nhắc khi lương giờ thấp hơn mức tối thiểu từ 01/01/2027; điền chi phí lương không tính hai lần phần đã ứng từ két</li>
+        <li>Bấm đúp hay mất mạng giữa chừng không còn ghi hai lần; màn hình báo rõ khi không tải được dữ liệu và có nút thử lại</li>
+        <li>Đổi chi nhánh không còn lẫn dữ liệu chi nhánh cũ; hỏi lại trước khi bỏ món đang sửa</li>
+        <li>Khôi phục dữ liệu hiện rõ khi đang chờ và hủy được; nhật ký ghi thêm việc đổi giá, voucher, tài khoản ngân hàng, quyền nhân viên</li>
+        <li>Nhẹ hơn cho máy chủ của quán khi nhiều máy cùng dùng; bộ cài gọn hơn</li>
+      </ul>
+      <p style="margin:8px 0 4px;"><strong>Sau khi cập nhật, nên xem lại:</strong> quầy/bếp, lượt ra món, nhóm và giá của các món từng bấm "Tạm hết" hoặc cập nhật bằng Excel; công thức có số lẻ và đơn vị quy đổi (hệ số kg/lít sai sẽ hiện màu đỏ); các hóa đơn có trừ tiền cọc đặt bàn.</p>
+    </div>
+    <details class="changelog-item" style="border-left:3px solid var(--qlnh, #be123c); padding-left:16px; margin-bottom:22px;">
+      <summary><strong>Phiên bản 1.14.3</strong> <span class="muted" style="font-size:13px;">· 25/12/2026</span></summary>
+      <div class="changelog-body">
       <p style="font-weight:600; margin:8px 0 4px;">Bán hàng khi mất mạng chắc chắn hơn, giữ nguyên số liệu kỳ cũ</p>
       <ul class="feature-list" style="--card-accent: var(--qlnh);">
         <li>Bán hàng khi mất mạng chắc chắn hơn: tính đúng giá theo giờ bán, đơn không bị kẹt vì món vừa hết, báo rõ nếu giá đã đổi trước khi gửi lại</li>
@@ -127,7 +146,8 @@ $daDanhGia = !empty($_COOKIE['danhgia_qlnh-soft']);
         <li>Sửa biểu đồ doanh thu theo giờ hiển thị sai chiều cao</li>
         <li>Cập nhật các thư viện để vá lỗ hổng bảo mật</li>
       </ul>
-    </div>
+      </div>
+    </details>
     <details class="changelog-item" style="border-left:3px solid var(--qlnh, #be123c); padding-left:16px; margin-bottom:22px;">
       <summary><strong>Phiên bản 1.14.2</strong> <span class="muted" style="font-size:13px;">· 22/12/2026</span></summary>
       <div class="changelog-body">
