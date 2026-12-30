@@ -120,9 +120,57 @@ $daDanhGia = !empty($_COOKIE['danhgia_qlcf-soft']);
 
     <div class="changelog-item" style="border-left:3px solid var(--qlcf, #9a3412); padding-left:16px; margin-bottom:22px;">
       <div style="display:flex; align-items:baseline; gap:10px; flex-wrap:wrap;">
-        <h3 style="margin:0;">Phiên bản 0.5.6 <span style="font-size:12px;font-weight:700;color:var(--qlcf);background:var(--qlcf-bg);padding:2px 8px;border-radius:10px;vertical-align:middle;">Mới nhất</span></h3>
-        <span class="muted" style="font-size:13px;">25/12/2026</span>
+        <h3 style="margin:0;">Phiên bản 0.5.8 <span style="font-size:12px;font-weight:700;color:var(--qlcf);background:var(--qlcf-bg);padding:2px 8px;border-radius:10px;vertical-align:middle;">Mới nhất</span></h3>
+        <span class="muted" style="font-size:13px;">29/12/2026</span>
       </div>
+      <p style="font-weight:600; margin:8px 0 4px;">Đúng quy định thuế 2026, 2027; thêm Doanh thu khác; nhập liệu an toàn hơn</p>
+      <ul class="feature-list" style="--card-accent: var(--qlcf);">
+        <li>Thuế tính theo từng quý và từng địa điểm: năm trước trên 1 tỷ thì khai từ quý 1, còn lại khai từ quý doanh thu lũy kế vượt 1 tỷ; từ năm 2027 được chọn tính theo % doanh thu đến 10 tỷ đồng, hết giảm 20% GTGT</li>
+        <li>Doanh thu khác: ghi thưởng của nhà cung cấp, bồi thường, bán phế liệu vào sổ doanh thu và tờ khai; bán tài sản cũ tự tính vào doanh thu</li>
+        <li>Lương: phân biệt loại hợp đồng, mức đóng bảo hiểm, lương tối thiểu năm 2027; lương và khoản chi không đủ điều kiện được trừ thì tách riêng</li>
+        <li>Mã số thuế 12 số (số định danh cá nhân); phiếu nhập ghi được số hoá đơn; hoá đơn nháp sửa được người mua</li>
+        <li>Cảnh báo quỹ tiền mặt, tài khoản bị âm theo sổ; dự báo ngưỡng so sánh hai cách tính thuế</li>
+        <li>Ô ngày gõ năm hai số (26) hiểu là 2026; ô số lượng nhận 1.000 và 1,5 theo cách viết Việt Nam</li>
+        <li>Máy bán hàng: món đầu tiên có sẵn size, đường, đá mặc định, không còn ghi thiếu lựa chọn</li>
+        <li>Trả nợ nhà cung cấp, ghi chi phí lương, ghi đã nộp thuế: dùng hộp nhập rõ ràng, bấm Huỷ là không ghi gì (trước đây có chỗ vẫn ghi trả tiền mặt)</li>
+        <li>Ô nhập tiền tự hiện dấu chấm (1.500.000), gõ 5.000 không còn bị hiểu thành 5 đồng</li>
+        <li>Bấm nút Lưu nhiều lần liên tiếp chỉ ghi một lần: phiếu nhập, sổ quỹ, chi phí, hoá đơn, đặt cọc, chỉnh kho...</li>
+        <li>Báo cáo doanh thu: tách bill không còn làm giá vốn bị tính hai lần (lãi gộp trước đây hiện thấp hơn thật); gợi ý đặt hàng cũng tính đúng lượng đã dùng</li>
+        <li>Huỷ phiếu nhập gõ nhầm giá: giá vốn trở lại như trước, và nhắc rõ khoản tiền đã trả cần xử lý</li>
+        <li>Mở ca ở nhiều chi nhánh: thu nợ, nhận / hoàn cọc bằng tiền mặt phải chọn két chi nhánh nào; trước đây tiền tự vào két mở sau cùng, làm lệch két khi đóng ca</li>
+        <li>Tách bill xong bàn còn món: gọi thêm, giảm giá, tách tiếp, in tạm tính được ngay, không phải ra vào lại bàn</li>
+        <li>Thực đơn mã QR trên điện thoại vừa khít màn hình, món chưa xếp nhóm nằm cuối; danh sách đơn lọc được đơn đang mở và đơn trừ cọc</li>
+        <li>Quán nhiều chi nhánh: lập hoá đơn theo mã đơn bị trùng thì hỏi chọn đúng đơn, không tự chọn</li>
+        <li>Hai khách trùng tên nhận hai mã voucher sinh nhật khác nhau</li>
+        <li>Quy tắc giá theo thứ và khung giờ qua nửa đêm (vd thứ 6, 22:00–02:00) tính đúng theo ngày bắt đầu</li>
+        <li>Sửa voucher không còn bị lùi ngày bắt đầu một ngày; chi tiết đơn hiện ghi chú của từng món</li>
+        <li>Mã PIN quản lý được che khi nhập; lăn chuột không còn làm đổi số trong ô</li>
+        <li>Máy chủ gặp lỗi thì báo rõ chưa tải được dữ liệu, không hiện như sổ trống</li>
+        <li>Điện thoại: bấm Thêm / Sửa là cuộn tới form, nút dễ bấm hơn, dải nhắc việc gọn lại</li>
+        <li>Nguyên liệu chỉ khác dấu (Dừa và Dứa, Bơ và Bò) là hai loại riêng, phiếu nhập Excel không cộng nhầm kho và không tự đổi đơn vị</li>
+        <li>Mất mạng khi đang mở công thức hoặc cài đặt thanh toán: không còn nguy cơ lưu đè dữ liệu đang có; ghi chú dài của khách gọi món qua mã QR không bị cắt</li>
+      </ul>
+    </div>
+
+    <details class="changelog-item" style="border-left:3px solid #cbd5e1; padding-left:16px; margin-bottom:22px;">
+      <summary><strong>Phiên bản 0.5.7</strong> <span class="muted" style="font-size:13px;">25/12/2026</span></summary>
+      <div class="changelog-body">
+      <p style="font-weight:600; margin:8px 0 4px;">Không còn nhập nhầm kho giữa Dừa và Dứa, nhập Excel và sửa công thức an toàn hơn</p>
+      <ul class="feature-list" style="--card-accent: var(--qlcf);">
+        <li>Nguyên liệu chỉ khác dấu (Dừa và Dứa, Bơ và Bò) là hai loại riêng: thêm được cả hai, phiếu nhập Excel không cộng nhầm kho; gõ thiếu dấu mà chưa rõ loại nào thì phần mềm hỏi lại</li>
+        <li>Nhập Excel không tự đổi đơn vị của nguyên liệu đang có (g sang kg, ml sang lít), tránh sai tồn kho và giá vốn</li>
+        <li>Đọc đúng file Excel có dòng trống, ô rỗng; báo đúng số dòng bị lỗi</li>
+        <li>Đổi món nhanh hoặc mất mạng khi đang mở công thức: không còn nguy cơ lưu công thức món này đè lên món khác</li>
+        <li>Cài đặt tài khoản ngân hàng và webhook: tải lỗi thì báo rõ, không hiện ô trống để bấm Lưu làm mất tài khoản đang dùng</li>
+        <li>Ghi chú dài của khách gọi món qua mã QR không còn bị cắt; yêu cầu gọi món không bị kẹt khi xác nhận gặp lỗi</li>
+        <li>Đơn hàng, khách hàng, báo cáo, bảng lương: mất kết nối thì báo rõ, đổi ngày nhanh không hiện nhầm số liệu của kỳ trước</li>
+      </ul>
+      </div>
+    </details>
+
+    <details class="changelog-item" style="border-left:3px solid #cbd5e1; padding-left:16px; margin-bottom:22px;">
+      <summary><strong>Phiên bản 0.5.6</strong> <span class="muted" style="font-size:13px;">25/12/2026</span></summary>
+      <div class="changelog-body">
       <p style="font-weight:600; margin:8px 0 4px;">Thanh toán trên máy tính bảng, chạy nhanh khi dữ liệu nhiều, an toàn khi mất điện</p>
       <ul class="feature-list" style="--card-accent: var(--qlcf);">
         <li>Sửa lỗi không thanh toán được ở quầy khi mở phần mềm từ máy tính bảng hoặc máy khác trong quán</li>
@@ -135,7 +183,8 @@ $daDanhGia = !empty($_COOKIE['danhgia_qlcf-soft']);
         <li>Tìm khách, đơn, nguyên liệu, món không cần gõ dấu hay viết hoa; email đăng nhập không phân biệt hoa thường</li>
         <li>Gộp khách trùng giữ lại tiền đặt cọc; nhiều máy cùng thêm món, thu tiền, đóng ca không làm lệch tiền</li>
       </ul>
-    </div>
+      </div>
+    </details>
 
     <details class="changelog-item" style="border-left:3px solid #cbd5e1; padding-left:16px; margin-bottom:22px;">
       <summary><strong>Phiên bản 0.5.5</strong> <span class="muted" style="font-size:13px;">24/12/2026</span></summary>
