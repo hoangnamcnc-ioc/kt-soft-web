@@ -113,9 +113,26 @@ $daDanhGia = !empty($_COOKIE['danhgia_ke-toan']);
 
     <div class="changelog-item" style="border-left:3px solid var(--ketoan, #d97706); padding-left:16px; margin-bottom:22px;">
       <div style="display:flex; align-items:baseline; gap:10px; flex-wrap:wrap;">
-        <h3 style="margin:0;">Phiên bản 1.2.22</h3>
-        <span class="muted" style="font-size:13px;">27/12/2026</span>
+        <h3 style="margin:0;">Phiên bản 1.2.23</h3>
+        <span class="muted" style="font-size:13px;">30/12/2026</span>
       </div>
+      <p style="font-weight:600; margin:8px 0 4px;">Sẵn sàng cho quy định mới từ 01/01/2027; thêm Thuyết minh báo cáo tài chính và nhiều nghiệp vụ</p>
+      <ul class="feature-list" style="--card-accent: var(--ketoan);">
+        <li>Cập nhật quy định áp dụng từ năm 2027: thuế GTGT 8% trở lại 10% từ 01/01/2027, lương tối thiểu vùng mới, mức đóng quỹ tai nạn lao động từ 01/02/2027; phần mềm tự áp dụng theo ngày chứng từ, kỳ lương và hỏi lại khi chọn 8% ngoài thời gian giảm thuế</li>
+        <li>Thêm Bản thuyết minh báo cáo tài chính (B09-DNN) cho doanh nghiệp theo Thông tư 133: số liệu lấy từ sổ, phần chữ có sẵn gợi ý, xuất PDF và Excel</li>
+        <li>Mua hàng nhập khẩu: thuế nhập khẩu cộng vào giá nhập kho, thuế GTGT hàng nhập khẩu theo tờ khai hải quan</li>
+        <li>Tách hàng không chịu thuế GTGT với thuế suất 0%; tổng hợp số liệu theo chỉ tiêu tờ khai 01/GTGT; nhắc khoản trả tiền mặt từ 5 triệu đồng khi mua hàng</li>
+        <li>Công trình nghiệm thu được từng phần; lương, khấu hao, hóa đơn đã ghi TK 154 được tính cho công trình, lệnh sản xuất mà không ghi sổ hai lần</li>
+        <li>Tài sản cố định: ghi nâng cấp, thay đổi nguyên giá và thời gian khấu hao, tự tính lại mức khấu hao; bán thanh lý có tiền thu</li>
+        <li>Đầu năm chuyển lợi nhuận năm trước từ TK 4212 sang TK 4211; bổ sung tài khoản theo danh mục Thông tư 133; sổ sách và phiếu in đúng số hiệu mẫu</li>
+        <li>Kiểm tra dữ liệu đối chiếu thêm thẻ tài sản, chi phí trả trước, tồn kho và chi phí dở dang với sổ cái</li>
+        <li>Gợi ý thuế suất, đơn giá theo hóa đơn gần nhất; tìm chứng từ theo số hóa đơn hoặc số tiền; chọn nhanh tháng, quý, năm trên báo cáo</li>
+        <li>Nhận dữ liệu chi nhánh báo rõ chứng từ trùng số nhưng khác số tiền</li>
+      </ul>
+      <p class="muted" style="font-size:13px;">Chứng từ đã lưu không tự thay đổi. Sau khi cập nhật nên vào Hệ thống &gt; Kiểm tra dữ liệu để xem các khoản cần đối chiếu; hóa đơn hàng không chịu thuế lập trước đây đang ghi 0% thì mở lại, chọn KCT rồi lưu. Nên sao lưu dữ liệu trước khi cập nhật.</p>
+    </div>
+    <details class="changelog-item" style="border-left:3px solid var(--ketoan, #d97706); padding-left:16px; margin-bottom:22px;">
+      <summary><strong>Phiên bản 1.2.22</strong> <span class="muted" style="font-size:13px;">27/12/2026</span></summary>
       <p style="font-weight:600; margin:8px 0 4px;">Báo cáo tài chính đủ mã số và cột so sánh; nhập số liệu an toàn hơn</p>
       <ul class="feature-list" style="--card-accent: var(--ketoan);">
         <li>Báo cáo tình hình tài chính (B01a, B01b), kết quả kinh doanh (B02) và lưu chuyển tiền tệ (B03) có đủ chỉ tiêu, mã số và cột số liệu so sánh</li>
@@ -129,7 +146,7 @@ $daDanhGia = !empty($_COOKIE['danhgia_ke-toan']);
         <li>Hiển thị rõ ô tích và mũi tên khi Windows đang để chế độ tối</li>
       </ul>
       <p class="muted" style="font-size:13px;">Một số báo cáo sẽ có số liệu khác bản cũ do đã sửa cách phân loại. Chứng từ đã lưu không tự thay đổi; nên xem lại phiếu cũ có số lượng hoặc đơn giá lẻ. Nên sao lưu dữ liệu trước khi cập nhật.</p>
-    </div>
+    </details>
     <details class="changelog-item" style="border-left:3px solid var(--ketoan, #d97706); padding-left:16px; margin-bottom:22px;">
       <summary><strong>Phiên bản 1.2.21</strong> <span class="muted" style="font-size:13px;">25/12/2026</span></summary>
       <p style="font-weight:600; margin:8px 0 4px;">Sửa sổ sách, báo cáo theo Thông tư 133; màn hình gọn và dễ dùng hơn</p>
@@ -473,7 +490,7 @@ $daDanhGia = !empty($_COOKIE['danhgia_ke-toan']);
       có thêm 1 bản sao lưu tay, phòng trường hợp máy tính gặp sự cố khi đang cài.
     </p>
     <div class="cta-row">
-      <a href="download.php?p=ke-toan" class="btn" style="background:var(--ketoan);">⬇️ Tải bản 1.2.22 mới nhất</a>
+      <a href="download.php?p=ke-toan" class="btn" style="background:var(--ketoan);">⬇️ Tải bản 1.2.23 mới nhất</a>
     </div>
   </div>
 </section>
